@@ -43,6 +43,14 @@
 
     TODO
 
+9. What content do you envision your site including?
+
+    TODO
+
+10. To what extent will you be able to provide us with this content?
+
+    TODO
+
 
 TODO: Revise this questionnaire. Add/remove questions. etc.
 TODO: Make sure the site's scope is the right "size" for this project: not too big, not too small.
