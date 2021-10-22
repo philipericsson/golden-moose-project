@@ -27,7 +27,8 @@ Working together as a team is critical for your success on this project. Conflic
 
 4. How will we communicate and work with our client?
 
-    TODO
+    Communication with client will occur primarily over email.
+    Client is located in Zimbabwe, we will therefore schedule Zoom calls to interact "face-to-face."
 
 5. What roles will we create? Include a description of exactly what each role is responsible for. (**NO "CODER" OR "DESIGNER" ROLES!**)
 
