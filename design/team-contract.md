@@ -22,7 +22,8 @@ Working together as a team is critical for your success on this project. Conflic
 
 3. By what means and how frequently will we meet or communicate?
 
-    TODO
+    Communicate the work you do remotely via our group chat so other members get reminded that they should fetch and pull.
+    Meet a few times a week when needed to coordinate and work together.
 
 4. How will we communicate and work with our client?
 
