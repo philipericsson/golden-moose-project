@@ -10,11 +10,15 @@ Working together as a team is critical for your success on this project. Conflic
 
 1. To what goals do we all commit?
 
-    TODO
+    Doing our best in meeting the client's expectations.
+    Getting as high a grade as possible on the assignment.
+    Having all work done by deadlines.
 
 2. What are our “ground rules”? (Don't make an exhaustive list—stick with just a few.)
 
-    TODO
+    Respect each other.
+    Communicate frequently both with what work you are doing and what issues you are having.
+    Take responsibility for your share of work.
 
 3. By what means and how frequently will we meet or communicate?
 
