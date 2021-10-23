@@ -44,7 +44,9 @@ Working together as a team is critical for your success on this project. Conflic
 
 7. What do we do when we disagree? What approach to conflict to we all agree to uphold?
 
-    TODO
+    Communicate with team members via group chat, or set up in-person/remote meetings to talk through the issue.
+    Give everyone a chance to speak out their opinion; respect each other.
+    If necessary, refer to our Team Contract, review our goals and ground rules. 
 
 8. What are our procedures for re-visiting this contract?
 
