@@ -37,8 +37,7 @@ Working together as a team is critical for your success on this project. Conflic
 
     Team Leader: communicate with our client
     Organizer: keep up with team deadlines and milestone deadlines
-    Code Specialist: help teammates with coding issues
-    Design Specialist: help teammates with designing issues
+    Note Taker: take thorough notes during meetings
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
 
