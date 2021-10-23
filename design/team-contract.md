@@ -18,6 +18,7 @@ Working together as a team is critical for your success on this project. Conflic
 
     Respect each other.
     Communicate frequently both with what work you are doing and what issues you are having.
+    Be on time for meetings and let other members know ahead if you cannot come.
     Take responsibility for your share of work.
 
 3. By what means and how frequently will we meet or communicate?
@@ -32,7 +33,10 @@ Working together as a team is critical for your success on this project. Conflic
 
 5. What roles will we create? Include a description of exactly what each role is responsible for. (**NO "CODER" OR "DESIGNER" ROLES!**)
 
-    TODO
+    Team Leader: communicate with our client
+    Organizer: keep up with team deadlines and milestone deadlines
+    Code Specialist: help teammates with coding issues
+    Design Specialist: help teammates with designing issues
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
 
