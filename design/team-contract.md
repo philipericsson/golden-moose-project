@@ -40,13 +40,15 @@ Working together as a team is critical for your success on this project. Conflic
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
 
-    TODO
+    State clearly in our design journey who is responsible for what.
+    "Are you having any difficulty with your work?"
+    "We agreed earlier that you would be responsible for X, but what you did only covers Y. How do you think you could improve your work?"
 
 7. What do we do when we disagree? What approach to conflict to we all agree to uphold?
 
     Communicate with team members via group chat, or set up in-person/remote meetings to talk through the issue.
     Give everyone a chance to speak out their opinion; respect each other.
-    If necessary, refer to our Team Contract, review our goals and ground rules. 
+    If necessary, refer to our Team Contract, review our goals and ground rules.
 
 8. What are our procedures for re-visiting this contract?
 
@@ -54,7 +56,7 @@ Working together as a team is critical for your success on this project. Conflic
 
 9. What else do we want to include in this contract? (Think about a *fun* clause... not everything is always about work! Sometimes you need to celebrate your accomplishments!)
 
-    TODO
+    Get ourselves a treat (e.g., a snack) after accomplishing each milestone!
 
 
 ## Using your Contract
