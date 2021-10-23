@@ -6,7 +6,7 @@ Working together as a team is critical for your success on this project. Conflic
 
 ## Contract
 
-**Your group contract/working agreement should probably include these elements. Feel free to remoce or add other terms, too.**
+**Your group contract/working agreement should probably include these elements. Feel free to remove or add other terms, too.**
 
 1. To what goals do we all commit?
 
@@ -54,7 +54,7 @@ Working together as a team is critical for your success on this project. Conflic
 
 8. What are our procedures for re-visiting this contract?
 
-    TODO
+    If our team experiences some form of conflict, we will coordinate a time to meet up and review our team contract to resolve any conflicts/remind ourselves of our rules.
 
 9. What else do we want to include in this contract? (Think about a *fun* clause... not everything is always about work! Sometimes you need to celebrate your accomplishments!)
 
