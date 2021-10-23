@@ -18,13 +18,15 @@ Working together as a team is critical for your success on this project. Conflic
 
     Respect each other.
     Communicate frequently both with what work you are doing and what issues you are having.
-    Be on time for meetings and let other members know ahead if you cannot come.
+    Be on time for meetings.
     Take responsibility for your share of work.
 
 3. By what means and how frequently will we meet or communicate?
 
     Communicate the work you do remotely via our group chat so other members get reminded that they should fetch and pull.
+    Respond to group chat messages in 6 hours.
     Meet a few times a week when needed to coordinate and work together.
+    Notify team members at least 12 hours ahead if you cannot come to meetings.
 
 4. How will we communicate and work with our client?
 
