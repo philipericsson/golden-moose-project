@@ -10,7 +10,7 @@ Working together as a team is critical for your success on this project. Conflic
 
 1. To what goals do we all commit?
 
-    The team is aligned on the objective of achieving the highest grades possible on the project. This means that we are willing to put in extra hours outside of meeting times to satisfy the client's expectations. In addition, we also strive to be responsive to feedback and build on such feedback to refine our deliverables. We are all committed to finish our deliverables based on our internal schedule and submit our work well before the deadlines (at least an hour before).
+    The team is aligned on the objective of achieving the highest grades possible on the project. This means that we are willing to put in extra hours outside of meeting times to satisfy the client's expectations. In addition, we also strive to be responsive to feedback and build on such feedback to refine our deliverables. We are all committed to finish our deliverables based on our internal schedule and submit our work well before the deadlines (at least an hour prior to the due times).
 
 2. What are our “ground rules”? (Don't make an exhaustive list—stick with just a few.)
 
@@ -25,7 +25,7 @@ Working together as a team is critical for your success on this project. Conflic
     Respond to group chat messages in 6 hours.
     Meet a few times a week when needed to coordinate and work together.
     Notify team members at least 12 hours ahead if you cannot come to meetings.
-    
+
 
 4. How will we communicate and work with our client?
 
@@ -52,7 +52,7 @@ Working together as a team is critical for your success on this project. Conflic
 
 8. What are our procedures for re-visiting this contract?
 
-    TODO
+    After completing each milestone, we should reflect on how well this team contract works with our team and reflect on changes we should implement as we move further with the project.
 
 9. What else do we want to include in this contract? (Think about a *fun* clause... not everything is always about work! Sometimes you need to celebrate your accomplishments!)
 
