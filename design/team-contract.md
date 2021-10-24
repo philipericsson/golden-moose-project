@@ -40,12 +40,15 @@ Working together as a team is critical for your success on this project. Conflic
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
 
+    *Stephen*: Should we set internal schedules and milestones to keep track of different parts of the group project?
+
     State clearly in our design journey who is responsible for what.
     "Are you having any difficulty with your work?"
     "We agreed earlier that you would be responsible for X, but what you did only covers Y. How do you think you could improve your work?"
 
 7. What do we do when we disagree? What approach to conflict to we all agree to uphold?
 
+    *Stephen*: Should we do consensus vote or majority vote?
     Communicate with team members via group chat, or set up in-person/remote meetings to talk through the issue.
     Give everyone a chance to speak out their opinion; respect each other.
     If necessary, refer to our Team Contract, review our goals and ground rules.
