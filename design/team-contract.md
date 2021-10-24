@@ -24,6 +24,7 @@ Working together as a team is critical for your success on this project. Conflic
     Respond to group chat messages in 3 hours between 9AM and 11PM.
     Meet at least two times a week to coordinate and work together.
     Notify team members at least 12 hours ahead if you cannot come to meetings.
+    Create a Google Drive folder to keep our meeting notes and our timeline.
 
 4. How will we communicate and work with our client?
 
@@ -35,6 +36,7 @@ Working together as a team is critical for your success on this project. Conflic
 
     Team Leader: communicate with our client
     Organizer: keep up with team deadlines and milestone deadlines
+    Reviewer: review our work according to the rubric before submission
     Note Taker: take thorough notes during meetings
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
