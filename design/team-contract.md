@@ -9,7 +9,7 @@ Working together as a team is critical for your success on this project. Conflic
 
 1. To what goals do we all commit?
 
-    The team is aligned on the objective of achieving the highest grades possible on the project. This means that we are willing to put in extra hours outside of meeting times to satisfy the client's expectations. In addition, we also strive to be responsive to feedback and build on such feedback to refine our deliverables. We are all committed to finish our deliverables based on our internal schedule and submit our work well before the deadlines (at least an hour prior to the due times).
+    The team is aligned on the objective of achieving the highest grades possible on the project. This means that we are willing to put in extra hours outside of meeting times to satisfy the client's expectations. In addition, we also strive to be responsive to feedback and build on such feedback to refine our deliverables. We are all committed to finish our deliverables based on our internal schedule and submit our work well before the deadlines (at least a day prior to the due times).
 
 2. What are our “ground rules”? (Don't make an exhaustive list—stick with just a few.)
 
