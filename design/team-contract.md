@@ -21,15 +21,15 @@ Working together as a team is critical for your success on this project. Conflic
 3. By what means and how frequently will we meet or communicate?
 
     Communicate the work you do remotely via our group chat so other members get reminded that they should fetch and pull.
-    Respond to group chat messages in 6 hours.
-    Meet a few times a week when needed to coordinate and work together.
+    Respond to group chat messages in 3 hours between 9AM and 11PM.
+    Meet at least two times a week to coordinate and work together.
     Notify team members at least 12 hours ahead if you cannot come to meetings.
-
 
 4. How will we communicate and work with our client?
 
     Communication with client will occur primarily over email.
-    Client is located in Zimbabwe, we will therefore schedule Zoom calls to interact "face-to-face."
+    Client is located in Zimbabwe (time difference: 6 hours ahead of us), we will therefore schedule Zoom calls to interact "face-to-face."
+    We will meet the client via Zoom once a week to communicate any progress or problems we have.
 
 5. What roles will we create? Include a description of exactly what each role is responsible for. (**NO "CODER" OR "DESIGNER" ROLES!**)
 
