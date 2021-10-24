@@ -6,13 +6,15 @@ Working together as a team is critical for your success on this project. Conflic
 
 ## Contract
 
+<<<<<<< HEAD
 **Your group contract/working agreement should probably include these elements. Feel free to remove or add other terms, too.**
+=======
+**Your group contract/working agreement should probably include these elements. Feel free to remote or add other terms, too.**
+>>>>>>> f428ade6de1ec09ab140be64f15838505dc4d0d9
 
 1. To what goals do we all commit?
 
-    Doing our best in meeting the client's expectations.
-    Getting as high a grade as possible on the assignment.
-    Having all work done by deadlines.
+    The team is aligned on the objective of achieving the highest grades possible on the project. This means that we are willing to put in extra hours outside of meeting times to satisfy the client's expectations. In addition, we also strive to be responsive to feedback and build on such feedback to refine our deliverables. We are all committed to finish our deliverables based on our internal schedule and submit our work well before the deadlines (at least an hour prior to the due times).
 
 2. What are our “ground rules”? (Don't make an exhaustive list—stick with just a few.)
 
@@ -28,6 +30,7 @@ Working together as a team is critical for your success on this project. Conflic
     Meet a few times a week when needed to coordinate and work together.
     Notify team members at least 12 hours ahead if you cannot come to meetings.
 
+
 4. How will we communicate and work with our client?
 
     Communication with client will occur primarily over email.
@@ -37,10 +40,11 @@ Working together as a team is critical for your success on this project. Conflic
 
     Team Leader: communicate with our client
     Organizer: keep up with team deadlines and milestone deadlines
-    Code Specialist: help teammates with coding issues
-    Design Specialist: help teammates with designing issues
+    Note Taker: take thorough notes during meetings
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
+
+    *Stephen*: Should we set internal schedules and milestones to keep track of different parts of the group project?
 
     State clearly in our design journey who is responsible for what.
     "Are you having any difficulty with your work?"
@@ -48,6 +52,7 @@ Working together as a team is critical for your success on this project. Conflic
 
 7. What do we do when we disagree? What approach to conflict to we all agree to uphold?
 
+    *Stephen*: Should we do consensus vote or majority vote?
     Communicate with team members via group chat, or set up in-person/remote meetings to talk through the issue.
     Give everyone a chance to speak out their opinion; respect each other.
     If necessary, refer to our Team Contract, review our goals and ground rules.
@@ -55,6 +60,9 @@ Working together as a team is critical for your success on this project. Conflic
 8. What are our procedures for re-visiting this contract?
 
     If our team experiences some form of conflict, we will coordinate a time to meet up and review our team contract to resolve any conflicts/remind ourselves of our rules.
+
+    After completing each milestone, we should reflect on how well this team contract works with our team and reflect on changes we should implement as we move further with the project.
+
 
 9. What else do we want to include in this contract? (Think about a *fun* clause... not everything is always about work! Sometimes you need to celebrate your accomplishments!)
 
