@@ -5,12 +5,7 @@ Working together as a team is critical for your success on this project. Conflic
 **You will need to learn to work in groups and resolve conflicts on your own.** These skills will be expected of you by your employer after graduation. Use this project as an opportunity to develop these skills. Lastly, you might want to take note of the issues you encounter and how you solved them. I'm almost certain that you will be asked during an interview about a time you had and conflict and what you did to resolve it.
 
 ## Contract
-
-<<<<<<< HEAD
-**Your group contract/working agreement should probably include these elements. Feel free to remove or add other terms, too.**
-=======
 **Your group contract/working agreement should probably include these elements. Feel free to remote or add other terms, too.**
->>>>>>> f428ade6de1ec09ab140be64f15838505dc4d0d9
 
 1. To what goals do we all commit?
 
