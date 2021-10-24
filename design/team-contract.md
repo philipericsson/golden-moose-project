@@ -25,6 +25,7 @@ Working together as a team is critical for your success on this project. Conflic
     Respond to group chat messages in 6 hours.
     Meet a few times a week when needed to coordinate and work together.
     Notify team members at least 12 hours ahead if you cannot come to meetings.
+    
 
 4. How will we communicate and work with our client?
 
