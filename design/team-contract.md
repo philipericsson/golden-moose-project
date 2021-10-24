@@ -54,7 +54,7 @@ Working together as a team is critical for your success on this project. Conflic
     Communicate with team members via group chat, or set up in-person/remote meetings to talk through the issue.
     Give everyone a chance to speak out their opinion; respect each other.
     If necessary, refer to our Team Contract, review our goals and ground rules.
-    Consensus vote.
+    We will adhere to consensus vote for all decision-making process. If team members disagree on particular decisions, everyone should have a chance to elaborate on their thoughts and opinions before we vote again to determine our actions.
 
 8. What are our procedures for re-visiting this contract?
 
