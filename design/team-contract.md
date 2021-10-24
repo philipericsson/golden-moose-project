@@ -22,7 +22,7 @@ Working together as a team is critical for your success on this project. Conflic
 
     Communicate the work you do remotely via our group chat so other members get reminded that they should fetch and pull.
     Respond to group chat messages in 3 hours between 9AM and 11PM.
-    Meet at least two times a week to coordinate and work together.
+    Meet at least two times a week to coordinate and work together. (Wednesday 4:30PM to 5:30PM)
     Notify team members at least 12 hours ahead if you cannot come to meetings.
     Create a Google Drive folder to keep our meeting notes and our timeline.
 
