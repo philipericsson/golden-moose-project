@@ -51,6 +51,8 @@
 
     TODO
 
+11. What do you like and dislike about the current website?
+
 
 TODO: Revise this questionnaire. Add/remove questions. etc.
 TODO: Make sure the site's scope is the right "size" for this project: not too big, not too small.
