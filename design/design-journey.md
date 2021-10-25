@@ -100,7 +100,8 @@ TODO
 > Make a plan of when you will complete all parts of this assignment.
 > This plan is for your team. There is no required format. Format it so that it works for you!
 
-TODO
+![Plan Page 1](plan1.png)
+![Plan Page 2](plan2.png)
 
 
 
