@@ -32,6 +32,7 @@
 5. When visiting your site, what actions do you want your visitors to take?
 
     Understanding their mission and impact.
+    TODO: Some examples?
 
 6. What are your goals for this site?
 
@@ -50,6 +51,7 @@
 
     Photos, videos, and donation page.
     TODO: MAYBE TRY AND GET A LITTLE MORE INFO HERE.
+    e.g., What are the photos and videos about?
 
 10. To what extent will you be able to provide us with this content?
 
