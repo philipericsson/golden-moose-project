@@ -13,45 +13,53 @@
 
 1. Describe your organization and its purpose.
 
-    TODO
+    CASL Trust is a community based not-for-profit organization in Zimbabwe. They deal with climate change, environment management, and sustainable agriculture. Their aim is to empower smallholder farmers and rural communities in Zimbabwe.
 
 2. What makes your organization and its services special or unique?
 
-    TODO
+    They are a multi-award winning organization spearheading sustainable solutions to problems facing their community.
 
 3. Why are you looking for a new website or updating your existing site?
 
-    TODO
+    They are looking to update their existing site.
+    TODO: ASK MORE ABOUT WHY...
 
 4. Who do you want to visit your site? Who is your site's target audience?
 
-    TODO
+    Potential funders, partners and their beneficiaries.
+    TODO: GO MORE INTO WHO THESE PEOPLE ACTUALLY ARE (who are potential partners, who are beneficiaries?)
 
 5. When visiting your site, what actions do you want your visitors to take?
 
-    TODO
+    Understanding their mission and impact.
 
 6. What are your goals for this site?
 
-    TODO
+    To increase website visits, to communicate their projects, mission and impact clearly.
 
 7. Is there a "feel" that you want for your site? Are there colors or imagery that you have in mind?
 
-    TODO
+    Images of our project and partners.
+    TODO: GO MORE INTO THE ACTUAL "FEEL"
 
 8. What are your three favorite competitors or similar organizations' sites? Why?
 
-    TODO
+    Doesn't have any in mind.
 
 9. What content do you envision your site including?
 
-    TODO
+    Photos, videos, and donation page.
+    TODO: MAYBE TRY AND GET A LITTLE MORE INFO HERE.
 
 10. To what extent will you be able to provide us with this content?
 
-    TODO
+    Will be able to provide photos and videos.
+    TODO: ASK ABOUT OTHER CONTENT LIKE TEXT, INFORMATION...
 
 11. What do you like and dislike about the current website?
+
+    His current site is not interactive.
+    TODO: ASK WHAT HE MEANS BY "NOT INTERACTIVE". WHAT DOES HE LIKE ABOUT HIS CURRENT SITE?
 
 
 TODO: Revise this questionnaire. Add/remove questions. etc.
