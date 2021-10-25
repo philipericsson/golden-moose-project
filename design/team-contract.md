@@ -34,7 +34,7 @@ Working together as a team is critical for your success on this project. Conflic
 
 5. What roles will we create? Include a description of exactly what each role is responsible for. (**NO "CODER" OR "DESIGNER" ROLES!**)
 
-    Team Leader: communicate with our client
+    Communicator: communicate with our client
     Organizer: keep up with team deadlines and milestone deadlines
     Reviewer: review our work according to the rubric before submission
     Note Taker: take thorough notes during meetings
