@@ -74,7 +74,7 @@ TODO: Make sure the site's scope is the right "size" for this project: not too b
 
 Our client is CASL Trust, a community-based not-for-profit organization in Zimbabwe. They deal with climate change, environment management, and sustainable agriculture. CASL Trust is a multi-award winning organization spearheading sustainable solutions to problems facing their community. They aim to eradicate hunger, poverty and sustain the rural smallholder agriculture sector through climate-smart community participatory initiatives with environment protection as a key component in all their programming.
 
-CASL Trust meets the client rules in the project requirements. First of all, it is an organization that is in need of a new website. Secondly, no team member on our team is a member of CASL Trust. Thirdly, no team member has a close relationship with our client. 
+CASL Trust meets the client rules in the project requirements. First of all, it is an organization that is in need of a new website. Secondly, no team member on our team is a member of CASL Trust. Thirdly, no team member has a close relationship with our client.
 
 
 ## Client Website (Milestone 1)
@@ -104,8 +104,27 @@ TODO
 ## First Client Meeting Minutes/Notes (Milestone 1)
 > Include your notes/minutes from the client meeting.
 
-TODO
+(Due to unstable internet connection in Zimbabwe, we were unable to meet our client Respect during our first scheduled meeting time. Respect has better access to WhatsApp, thus we formed a WhatsApp group to communicate with him. During the meeting, we talked with Yue Li instead to gather some information about our client.)
 
+- Who are potential partners, who are beneficiaries of CASL Trust?
+Partners: see on their current website, some are local organizations, some are international collaborations (e.g., Cornell CALS)
+Beneficiaries: not clear, double check with Respect
+
+- Could you give us some examples of the mission and impact of CASL Trust that you would like your audience to understand?
+See the slides provided in INFO1300 course modules
+Copied from slide 14 “our mission”:
+To focus on the attainment of a hunger and poverty free community through sustainable agriculture and environment management.
+We aim to eradicate hunger, poverty and sustain the rural smallholder agriculture sector through climate-smart community participatory initiatives with environment protection as a key component in all our programming.
+
+Questions we sent to Respect through group chat:
+1.   Why do you want to update your existing site?
+2.   Who are your site’s/projects’ potential funders, partners and beneficiaries?
+3.   What exactly do you want your visitors to understand upon visiting your site? E.g., specific examples of your projects’ mission and impact
+4.   Is there a "feel" that you want for your site (e.g., warm, professional, minimalistic, natural)? What is your visual design preference for the sight? Are there colors that you have in mind?
+5.   What content do you envision your site including? For the photos, videos, and donation page that you would like to include in your site: what are the photos and videos about? Could you provide more information on exactly what information they convey?
+6.   Would you provide content other than photos and videos, like text and information?
+7.   What do you like about the current website?
+8.   Why do you dislike it that the current website is not interactive? How does the lack of interactivity negatively affect your site?
 
 
 # Plan/Schedule (Milestone 1)
