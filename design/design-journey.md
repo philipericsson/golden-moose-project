@@ -64,10 +64,6 @@
     TODO: ASK WHAT HE MEANS BY "NOT INTERACTIVE". WHAT DOES HE LIKE ABOUT HIS CURRENT SITE?
 
 
-TODO: Revise this questionnaire. Add/remove questions. etc.
-TODO: Make sure the site's scope is the right "size" for this project: not too big, not too small.
-
-
 ## Client Description (Milestone 1)
 > Tell us about your client. Who is your client?
 > Explain why your client meets the client rules in the project requirements.
@@ -98,7 +94,6 @@ TODO
 - Goal A: Convey CASL Trust's projects, mission and impact to site's audience.
 - Goal B: Attract potential funders and partners.
 - Goal C: Communicate with beneficiaries how they can utilize CASL Trust.
-- ...
 
 
 ## First Client Meeting Minutes/Notes (Milestone 1)
@@ -133,7 +128,6 @@ Questions we sent to Respect through group chat:
 
 ![Plan Page 1](plan1.png)
 ![Plan Page 2](plan2.png)
-
 
 
 # Site Design/Plan (Milestone 2)
