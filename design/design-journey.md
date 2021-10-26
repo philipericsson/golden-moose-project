@@ -72,7 +72,9 @@ TODO: Make sure the site's scope is the right "size" for this project: not too b
 > Tell us about your client. Who is your client?
 > Explain why your client meets the client rules in the project requirements.
 
-Our client is CASL Trust, a community-based not-for-profit organization in Zimbabwe. They deal with climate change, environment management, and sustainable agriculture. CASL Trust is a multi-award winning organization spearheading sustainable solutions to problems facing their community. They aim to eradicate hunger, poverty and sustain the rural smallholder agriculture sector through climate-smart community participatory initiatives with environment protection as a key component in all their programming. 
+Our client is CASL Trust, a community-based not-for-profit organization in Zimbabwe. They deal with climate change, environment management, and sustainable agriculture. CASL Trust is a multi-award winning organization spearheading sustainable solutions to problems facing their community. They aim to eradicate hunger, poverty and sustain the rural smallholder agriculture sector through climate-smart community participatory initiatives with environment protection as a key component in all their programming.
+
+CASL Trust meets the client rules in the project requirements. First of all, it is an organization that is in need of a new website. Secondly, no team member on our team is a member of CASL Trust. Thirdly, no team member has a close relationship with our client. 
 
 
 ## Client Website (Milestone 1)
