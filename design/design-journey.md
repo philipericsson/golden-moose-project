@@ -95,9 +95,9 @@ TODO
 > What kind of website do they want? What are their goals for the site?
 > There is no required number of goals. You need as many goals as necessary to reflect your client's desires.
 
-- Goal A: TODO
-- Goal B: TODO
-- Goal C: TODO
+- Goal A: Convey CASL Trust's projects, mission and impact to site's audience.
+- Goal B: Attract potential funders and partners.
+- Goal C: Communicate with beneficiaries how they can utilize CASL Trust.
 - ...
 
 
