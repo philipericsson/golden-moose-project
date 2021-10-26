@@ -81,7 +81,25 @@ CASL Trust meets the client rules in the project requirements. First of all, it 
 > Tell us about the website that your client wants. Tell us the purpose of the website and what it is all about.
 > NOTE: **If you are redesigning an existing website, give us the current URL and some screenshots of the current site.** (FireFox makes it easy to take a full screenshot of a page.) Tell us how you plan to update the site in a significant way that meets the project's requirements.
 
-TODO
+CASL Trust already has an existing website that they want us to modify and tweak to communicate their mission and projects more clearly on the site. Our client wants us to emphasize the impact that the organization has had on the Zimbabwe community. Our client also expressed that he wants us to implement more interactivity since their current website isn't interactive enough. In terms of visual design, he wants to use images to showcase the organizations' programs and partners.
+
+
+Our client, Respect, identifies partners (which contains both local organization and international collaborators) and potential funders as the site's audience. In this case, it will be important to showcase both the mission and the impact of CASL trust. The website should display projects that students have worked on with CASL trust. Moreover, we would want to dedicate an entire page to explaining the mission + origin of CASL trust, so visitors of the site understand the function and meaning of this organization.
+
+##### Home Page
+![CASL Home Page](/design/images/CASL-Homepage.png)
+
+##### About Us
+![CASL About Us](/design/images/CASL-AboutUs.png)
+
+##### Community Solution
+![CASL Community Solution](/design/images/CASL-CommunitySolutions.png)
+
+##### Gallery
+![CASL Gallery](/design/images/CASL-Gallery.png)
+
+##### Contact Us
+![CASL Contact Us](/design/images/CASL-ContactUs.png)
 
 
 ## Client Website Scope (Milestone 1)
