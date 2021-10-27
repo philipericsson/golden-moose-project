@@ -120,7 +120,9 @@ With the aformentioned plan, we will have 6 pages in total with 4 substantial pa
 - Goal C: Communicate with beneficiaries how they can utilize CASL Trust.
 
 We gathered these goals from the meeting with our client, Respect Musiyiwa of CASL Trust, and asking him the questions from our questionnaire stated above. It was clear from his answers to questions 3, and 5 that he wants the site to convey the non-profit's projects, mission and the impact they are making. He does not currently feel that it is doing this in an interactive and meaningful way.
+
 It was clear from his answer to question 4 that he wants to portray the projects, mission and impact in such a way that he can attract potential funders and partners. This will be important for him to be able to continue to push his organization forward. These kinds of visitors can provide invaluable resources like capital and knowledge if they understand and agree with CASL Trust's projects and mission. This is why portraying these things clearly is incredibly important.
+
 Lastly, it was clear from his answer to question 4 that Respect Musiyiwa also wants to be able to communicate with potential beneficiaries of his non-profit. After all, what is the point of all the work if the people who it will help do not know that you are a resource? This is why it is important to develop the site in such a way where there are resources where potential beneficiaries can understand how to get involved.
 
 
