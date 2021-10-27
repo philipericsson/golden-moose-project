@@ -143,15 +143,26 @@ Copied from slide 14 “our mission”:
 To focus on the attainment of a hunger and poverty free community through sustainable agriculture and environment management.
 We aim to eradicate hunger, poverty and sustain the rural smallholder agriculture sector through climate-smart community participatory initiatives with environment protection as a key component in all our programming.
 
-Questions we sent to Respect through group chat:
+Q&A with Respect in group chat:
 1.   Why do you want to update your existing site?
+It's not interactive and appealing well.
 2.   Who are your site’s/projects’ potential funders, partners and beneficiaries?
-3.   What exactly do you want your visitors to understand upon visiting your site? E.g., specific examples of your projects’ mission and impact
+Potential funders include Foreign embassy, UN Agencies and International Non-governmental Organisations.
+3.   What exactly do you want your visitors to understand upon visiting your site? E.g., specific examples of your projects’ mission and impact Examples of our projects include ;
+- Agribusiness Innovation and Incubation Hub
+- Farmer Training Courses
+- Tree planting
 4.   Is there a "feel" that you want for your site (e.g., warm, professional, minimalistic, natural)? What is your visual design preference for the sight? Are there colors that you have in mind?
+We need a professional website. With orange and green colors
 5.   What content do you envision your site including? For the photos, videos, and donation page that you would like to include in your site: what are the photos and videos about? Could you provide more information on exactly what information they convey?
+- Templates for farmer training, that can accommodate voice, photos, videos and text.
+- Description of our community projects
 6.   Would you provide content other than photos and videos, like text and information?
+Training course material.
 7.   What do you like about the current website?
+It can open fast.
 8.   Why do you dislike it that the current website is not interactive? How does the lack of interactivity negatively affect your site?
+We need a website that can help visitors to get all the information and online support they need.
 
 
 # Plan/Schedule (Milestone 1)
