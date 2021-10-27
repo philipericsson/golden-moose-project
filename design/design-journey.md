@@ -139,7 +139,9 @@ Copied from slide 14 “our mission”:
 To focus on the attainment of a hunger and poverty free community through sustainable agriculture and environment management.
 We aim to eradicate hunger, poverty and sustain the rural smallholder agriculture sector through climate-smart community participatory initiatives with environment protection as a key component in all our programming.
 
-Q&A with Respect in group chat:
+Following up our attempt to interview Respect, we later got the following updates from our client on Whatsapp that further elaborates on his previous answers to our questionnaires:
+
+Respect's elaboration on Whatsapp:
 1.   Why do you want to update your existing site?
 It's not interactive and appealing well.
 2.   Who are your site’s/projects’ potential funders, partners and beneficiaries?
