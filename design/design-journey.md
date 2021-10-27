@@ -22,7 +22,8 @@
 3. Why are you looking for a new website or updating your existing site?
 
     They are looking to update their existing site.
-    TODO: ASK MORE ABOUT WHY...
+
+#TODO: ASK MORE ABOUT WHY...
 
 4. Who do you want to visit your site? Who is your site's target audience?
 
@@ -32,7 +33,8 @@
 5. When visiting your site, what actions do you want your visitors to take?
 
     Understanding their mission and impact.
-    TODO: Some examples?
+
+#TODO: Some examples?
 
 6. What are your goals for this site?
 
@@ -41,7 +43,8 @@
 7. Is there a "feel" that you want for your site? Are there colors or imagery that you have in mind?
 
     Images of our project and partners.
-    TODO: GO MORE INTO THE ACTUAL "FEEL"
+
+#TODO: GO MORE INTO THE ACTUAL "FEEL"
 
 8. What are your three favorite competitors or similar organizations' sites? Why?
 
@@ -50,8 +53,8 @@
 9. What content do you envision your site including?
 
     Photos, videos, and donation page.
-    TODO: MAYBE TRY AND GET A LITTLE MORE INFO HERE.
-    e.g., What are the photos and videos about?
+
+#TODO: MAYBE TRY AND GET A LITTLE MORE INFO HERE. e.g., What are the photos and videos about?
 
 10. To what extent will you be able to provide us with this content?
 
@@ -61,7 +64,8 @@
 11. What do you like and dislike about the current website?
 
     His current site is not interactive.
-    TODO: ASK WHAT HE MEANS BY "NOT INTERACTIVE". WHAT DOES HE LIKE ABOUT HIS CURRENT SITE?
+
+#TODO: ASK WHAT HE MEANS BY "NOT INTERACTIVE". WHAT DOES HE LIKE ABOUT HIS CURRENT SITE?
 
 
 ## Client Description (Milestone 1)
@@ -76,6 +80,8 @@ CASL Trust meets the client rules in the project requirements. First of all, it 
 ## Client Website (Milestone 1)
 > Tell us about the website that your client wants. Tell us the purpose of the website and what it is all about.
 > NOTE: **If you are redesigning an existing website, give us the current URL and some screenshots of the current site.** (FireFox makes it easy to take a full screenshot of a page.) Tell us how you plan to update the site in a significant way that meets the project's requirements.
+
+Curent URL: https://casltrust.org/
 
 CASL Trust already has an existing website that they want us to modify and tweak to communicate their mission and projects more clearly on the site. Our client wants us to emphasize the impact that the organization has had on the Zimbabwe community. Our client also expressed that he wants us to implement more interactivity since their current website isn't interactive enough. In terms of visual design, he wants to use images to showcase the organizations' programs and partners.
 
@@ -117,7 +123,7 @@ TODO
 ## First Client Meeting Minutes/Notes (Milestone 1)
 > Include your notes/minutes from the client meeting.
 
-(Due to unstable internet connection in Zimbabwe, we were unable to meet our client Respect during our first scheduled meeting time. Respect has better access to WhatsApp, thus we formed a WhatsApp group to communicate with him. During the meeting, we talked with Yue Li instead to gather some information about our client.)
+(Due to the unstable internet connection in Zimbabwe, we were unable to meet our client Respect during our first scheduled meeting time. As Respect suggested we use WhatsApp for asynchronous communication, we thus formed a WhatsApp group to communicate with him. At the time of submitting Milestone 1, we have not received a follow-up message from our client. Therefore, the following content is based on our conversation with Yue Li based on her understanding of the goals and needs of our client.)
 
 - Who are potential partners, who are beneficiaries of CASL Trust?
 Partners: see on their current website, some are local organizations, some are international collaborations (e.g., Cornell CALS)
@@ -143,6 +149,8 @@ Questions we sent to Respect through group chat:
 # Plan/Schedule (Milestone 1)
 > Make a plan of when you will complete all parts of this assignment.
 > This plan is for your team. There is no required format. Format it so that it works for you!
+
+Based on our personal schedule and the timeline for the group projects, our team has come up with the schedule below to ensure we are on track of finishing the assignment.
 
 ![Plan Page 1](plan1.png)
 ![Plan Page 2](plan2.png)
