@@ -21,20 +21,17 @@
 
 3. Why are you looking for a new website or updating your existing site?
 
-    They are looking to update their existing site.
-
-#TODO: ASK MORE ABOUT WHY...
+    They are looking to update their existing site as our client does not feel it is interactive or appealing.
 
 4. Who do you want to visit your site? Who is your site's target audience?
 
     Potential funders, partners and their beneficiaries.
-    TODO: GO MORE INTO WHO THESE PEOPLE ACTUALLY ARE (who are potential partners, who are beneficiaries?)
+    Potential funders include: foreign embassies, UN agencies, and international non-governmental organizations (NGOs).
 
 5. When visiting your site, what actions do you want your visitors to take?
 
     Understanding their mission and impact.
-
-#TODO: Some examples?
+    Our client wants the visitor to take action to understand three main projects that CASL Trust is involved with: agribusiness innovation and incubation hub, farmer training courses, and tree planting.
 
 6. What are your goals for this site?
 
@@ -42,9 +39,7 @@
 
 7. Is there a "feel" that you want for your site? Are there colors or imagery that you have in mind?
 
-    Images of our project and partners.
-
-#TODO: GO MORE INTO THE ACTUAL "FEEL"
+    Our client wants a "professional" website with orange and green colors. He mentioned that he wants images of the projects and partners.
 
 8. What are your three favorite competitors or similar organizations' sites? Why?
 
@@ -52,20 +47,17 @@
 
 9. What content do you envision your site including?
 
-    Photos, videos, and donation page.
-
-#TODO: MAYBE TRY AND GET A LITTLE MORE INFO HERE. e.g., What are the photos and videos about?
+    Photos, videos, and a donation page.
+    He mentioned specifically that he wants a template for farmer training that can accommodate voice, photos, videos and text. He also wants a description of their community projects.
 
 10. To what extent will you be able to provide us with this content?
 
     Will be able to provide photos and videos.
-    TODO: ASK ABOUT OTHER CONTENT LIKE TEXT, INFORMATION...
+    He will provide the specific content he wants us to display for the farmer training course.
 
 11. What do you like and dislike about the current website?
 
-    His current site is not interactive.
-
-#TODO: ASK WHAT HE MEANS BY "NOT INTERACTIVE". WHAT DOES HE LIKE ABOUT HIS CURRENT SITE?
+    His current site is not interactive. He does not think his current site gives its visitors all the information they need or the support they need.
 
 
 ## Client Description (Milestone 1)
@@ -126,6 +118,8 @@ With the aformentioned plan, we will have 6 pages in total with 4 substantial pa
 - Goal A: Convey CASL Trust's projects, mission and impact to site's audience.
 - Goal B: Attract potential funders and partners.
 - Goal C: Communicate with beneficiaries how they can utilize CASL Trust.
+
+We gathered these goals from the meeting with our client, Respect Musiyiwa of CASL Trust, and asking him the questions from our questionnaire stated above. It was clear from
 
 
 ## First Client Meeting Minutes/Notes (Milestone 1)
