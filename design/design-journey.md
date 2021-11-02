@@ -204,8 +204,46 @@ TODO: Your user interview questions
 
 **Interviewee 1:**
 
-TODO: description
-TODO: notes
+TODO: Yue Li is a research associate at Cornell University in the Department of Natural Resources and the Environment. She has extensive experience working with International NGOs, especially in the developing world. 
+
+Notes:
+Started off by reading the initial statement and getting her consent for asking the questions. She asked if this was recorded, I said no and explained why and that I would only be taking notes by hand.
+
+1. When you go on a website for an international NGO, what is the first thing you would look for?
+First thing I look for is what the NGO is about. Mission page?
+- Two things that catch my eye: if there are any big news (research news), if there is a banner, the “About Us” page
+- The “About Us” page is usually not on the home page, but it is something I look for.
+- After looking at that, I try to search what the organization is about.
+
+2. What are the pieces of information that you find to be the most important?
+- Depends on what type of NGO.
+- In general: major projects, areas they are working in, people they are serving.
+- For this NGO specifically: which areas of the projects, rural development is really broad (what specific area), sustainable development, impact of his project, how his projects really help local communities, real pictures of how he implements in his community, community members, farmers
+
+3. How would you label or classify such pieces of information?
+- About organization: mission, personal description of the individual behind the organization
+- Projects
+- Community solutions
+- Partnerships: really show the different organizations (universities, governments, NGOs) that he is working with and how organization is working with them
+- Communities: showcase why he is doing this project. How can people help?
+
+4. Recall the last time you visited an international NGO’s website. (She references the Nature Conservancy page)
+  a. What information were you looking for?
+  - Mission and then into specific projects
+  - Also says it depends if she already knows the organization or not
+  - If it’s a new organization, go into mission before going into specific projects
+  b. Were you successful in locating the pieces of information?
+  - For international NGOs, the well-established ones can be overwhelming. Too much information. But can usually still find information, just needs a bit more searching
+  - For smaller NGOs it is sometimes more straightforward and simple to find it as there is less information
+  c. How did you feel about your experience navigating the website?
+  - Did not ask this question as I felt she already answered
+  d. What did you like about the design of the website?
+  - In the sustainability world, people use the green and the blue a lot. Other colors can stand out and be more exciting.
+  e. What did you dislike about the design of the website?
+  - Did not ask, felt she already answered.
+
+At this point, we were already at 15 mins, I did not want to take up more of her time, so I thanked her for her responses.
+
 
 
 **Interviewee 2:**
