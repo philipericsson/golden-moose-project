@@ -192,9 +192,24 @@ TODO
 ### User Interview Questions (Milestone 2)
 > Plan the user interview which you'll use to identify the goals of your site's audience.
 
-**User Interview Briefing & Consent:** Hi, I am a student at Cornell University. I'm currently taking a class on web design and for a project I am (re-)designing a web site for _client's name_. I'm trying to learn more about the people that might use this site. May I ask you a few questions? It will take about 10-15 minutes. You are free to quit at any time.
+**User Interview Briefing & Consent:** Hi, I am a student at Cornell University. I'm currently taking a class on web design and for a project I am re-designing a web site for Respect Musiyiwa. I'm trying to learn more about the people that might use this site. May I ask you a few questions? It will take about 10-15 minutes. You are free to quit at any time.
 
-TODO: Your user interview questions
+1. When you go on a website for an international NGO, what is the first thing you would look for?
+2. What are the pieces of information that you find to be the most important?
+3. How would you label or classify such pieces of information?
+4. Recall the last time you visited an international NGO’s website.
+  a. What information were you looking for?
+  b. Were you successful in locating the pieces of information?
+  c. How did you feel about your experience navigating the website?
+  d. What did you like about the design of the website?
+  e. What did you dislike about the design of the website?
+5. We would like to ask you to go on the current website for CASL Trust. What is your first impression of the website?
+6. On the current website, are you able to find the information you’re looking for?
+What particular information are you looking for on the website?
+
+For potential partners/funders
+1. Did you find the information you need? If yes, what source did you look into?
+
 
 **After the interview:** This was really helpful. Thank you so much for agreeing to speak with me today. Have a great day!
 
@@ -204,7 +219,7 @@ TODO: Your user interview questions
 
 **Interviewee 1:**
 
-TODO: Yue Li is a research associate at Cornell University in the Department of Natural Resources and the Environment. She has extensive experience working with International NGOs, especially in the developing world. 
+TODO: Yue Li is a research associate at Cornell University in the Department of Natural Resources and the Environment. She has extensive experience working with International NGOs, especially in the developing world.
 
 Notes:
 Started off by reading the initial statement and getting her consent for asking the questions. She asked if this was recorded, I said no and explained why and that I would only be taking notes by hand.
