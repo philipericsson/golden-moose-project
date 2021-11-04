@@ -219,7 +219,7 @@ For potential partners/funders
 
 **Interviewee 1:**
 
-TODO: Yue Li is a research associate at Cornell University in the Department of Natural Resources and the Environment. She has extensive experience working with International NGOs, especially in the developing world.
+Description: Yue Li is a research associate at Cornell University in the Department of Natural Resources and the Environment. She has extensive experience working with International NGOs, especially in the developing world.
 
 Notes:
 Started off by reading the initial statement and getting her consent for asking the questions. She asked if this was recorded, I said no and explained why and that I would only be taking notes by hand.
@@ -263,8 +263,42 @@ At this point, we were already at 15 mins, I did not want to take up more of her
 
 **Interviewee 2:**
 
-TODO: description
-TODO: notes
+Description: Marianne Krasny is a professor and the director of the Civic Ecology Lab in the Department of Natural Resources at Cornell University. She specializes in community environmental stewardship and environmental education in urban and other settings in the US and internationally.
+
+Notes:
+1. When you go on a website for an international NGO, what is the first thing you would look for?
+  a. Looks for credibility
+    - A lot of greenwashing
+    - If they have a strong business background, she is more suspicious. May look for diversity
+  b. Who is the team?
+    - Really hard to tell if team is committed to environment or greenwashing
+  c. If she doesn’t trust them, try to find their funder (and see who they are/what they are about
+  d. After establishing credibility → try to find info about the program
+
+2. What are the pieces of information that you find to be the most important?
+  a. What are they doing?
+  b. What is their program?
+    - Is it described succinctly?
+    - How is their English?
+    - What exactly are they doing even if it is small effort
+
+3. How would you label or classify such pieces of information?
+  a. Wants to know the details
+    - Environmental reasons
+    - What are they actually doing? Is there an enterprise in the project
+    - Are you actually growing the stuff (doing it themselves) or providing training for others or buying it from external people and distributing?
+
+At this point, we had talked a lot about potential audiences, and she seemed knowledgeable on the project, so I decided to ask her a question about beneficiaries as I felt she may have some insight:
+4. What is important for beneficiaries of the NGO?
+  a. Accessing by phone → probably really poor connection
+  b. Are they really using his website?
+  c. Funders will be visiting, and potential collaborators, but may be hard to get a hold of the potential beneficiaries
+  d. Funders really need the credibility (for example: collaborating with Cornell?)
+  e. Include the projects so that whoever needs to see them can access
+
+She was already familiar with CASL Trust and had already referenced them in her other questions. So I decided to not ask Q5 and Q6. We were also at 15 mins.
+
+
 
 
 **Interviewee 3:**
