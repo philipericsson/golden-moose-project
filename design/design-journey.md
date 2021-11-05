@@ -299,13 +299,79 @@ At this point, we had talked a lot about potential audiences, and she seemed kno
 She was already familiar with CASL Trust and had already referenced them in her other questions. So I decided to not ask Q5 and Q6. We were also at 15 mins.
 
 
-
-
 **Interviewee 3:**
 
-TODO: description
-TODO: notes
+Description: Bruce is a Founder Trustee at CASL Trust. As financial director of CASL Trust, he is responsible for designing policies and also handling the publicity for the organization. As a publicist, he is tasked with creating a consistent online presence for CASL Trust.
 
+1. When you go on a website for an international NGO, what is the first thing you would look for?
+  a. Organization's Objectives
+  b. If he falls into the category of Beneficiaries
+  c. If they are credible
+    - He looks for the organization's partners (he looks for well-established names)
+    - If he recognizes names, he assumes that they are reputable and a trustworthy organization
+    - Instead of images of partners, he wants to see the types of projects the org completed with partners
+
+2. What are the pieces of information that you find to be the most important?
+  a. The name of the organization
+  b. The Org's objectives
+  c. Beneficiaries
+  d. Vibrant gallery (accomplishments as an org)
+  e. Social media pages
+    - Looks for interaction with beneficiaries and the target community
+  f. Contact information
+
+3. Did not ask this question since responses to this question would have been redundant since he previously answered in questions 1 and 2.
+
+4. How would you label or classify such pieces of information?
+  a. What information were you looking for?
+    - He looks for opportunities within the org
+    - Courses
+    - Grants offered in diff categories
+  b. Were you successful in locating the pieces of information?
+    - He was successful in finding the grants, found the experiences to be satisfying since the site was user friendly
+  c. How did you feel about your experience navigating the website?
+    - He felt like the navigation bar was informative
+    - Could easily access information through navigation
+  d. What did you like about the design of the website?
+    - Found it very easy to navigate because the landing page contained all the necessary information
+    - He did not have use a search bar, but instead used the navigation to find the information
+    - The websites were unique to the NGO itself
+      - Consistent use of colors, arts, design; not very cluttered; reserved colors;
+    - There is a cohesive visual design pattern throughout the website
+    - Consistent use of brand colors
+    - Pictures of people working within the organization; puts a face to the organization
+  e. What did you dislike about the design of the website?
+    - Not much he didn't like; Found everything he was looking for
+
+5. We would like to ask you to go on the current website for CASL Trust. What is your first impression of the website?
+  - Extremely dislikes the colors of CASL Trust on the website
+    - Expresses that CASL is an agricultural organization
+      - Prefers to see colors representative of that such as green
+  - Awkward spaces in certain texts (e.g. under 'our vision')
+  - No logo on the website for CASL Trust (even tho they have one)
+    - No indication of what CASL stands for on the website
+  - Low resolution images on the website (would prefer more professional images that establishes legitimacy of the organization)
+  - Incorrect Links for social media pages
+  - Marketplace for ordering produce
+    - Prefers a page to showcase what CASL Trust is producing and perhaps a way for people to purchase the produce through the website?
+    - Perhaps a forum for visitors/beneficiaries to engage, ask, and discuss questions that people from the organization can actively respond to
+      - Also suggests quick access to CASL Trust through Whatsapp (maybe a visible Whatsapp button?) or a online Live Chat
+
+6. On the current website, are you able to find the information you’re looking for? What particular information are you looking for on the website?
+  - Funders would look for:
+    a. Objectives
+    b. Contact details
+    c. Location
+    d. Partners
+    e. End Results
+    f. Projects
+
+  - Beneficiaries would look for:
+  * a way to help them contact CASL quickly
+    a. Info that the organization is sharing
+    b. Potential Forum?
+    c. Ways to purchase produce from CASL Trust
+    d. WhatsApp Contact
 
 **Interviewee 4:**
 
