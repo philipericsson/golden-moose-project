@@ -382,19 +382,43 @@ TODO: notes
 ### Goals (Milestone 2)
 > Analyze your audience's goals from your notes above. List each goal below. There is no specific number of goals required for this, but you need enough to do the job (Hint: It's more than 1 and probably more than 2).
 
-Goal 1: TODO: Brief Title
-- **Design Ideas and Choices** _How will you meet those goals in your design?_
-  - TODO
-- **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - TODO
+Goal 1: Learn about the mission of CASL Trust
+- Design ideas and choices:
+    - State the project mission in one sentence on the home page; make it obvious, large-size font
+    - Explain in detail the project mission on the “about” page which has all the basic information about the project
+    - Include video to introduce the project
+    - Use green and brown color scheme for the website
+- Rationale and additional notes:
+    - The mission of the project is often the first thing people look for upon visiting a website
+    - Video gives users a more vivid introduction to CASL
+    - The project is about farming and plant-based diets; green and brown colors would give the audience a natural feeling
 
-Goal 2: TODO
-TODO
+Goal 2: Learn about the specific projects of CASL Trust
+- Design ideas and choices:
+    - Show the most recent project on the homepage with relevant images
+    - Have a webpage for the past and current projects of CASL Trust
+    - A subheading for each project, explain each one of them in detail & with images/videos
+- Rationale and additional notes:
+    - Put the current project information on the home page so users immediately know what the organization is doing at this moment
+    - Many of our interviewees would like to learn about the projects of the organization → a webpage to give users better understanding of CASL
 
-Goal 3: TODO
-TODO
+Goal 3: Learn about the projects’ impact on the target community
+- Design ideas and choices:
+    - Design one or two webpages for the community solutions CASL proposed, e.g., insect recipes, insect cultivation, plant-based diet, farmer training videos
+    - Gallery of images representing impact that org has had on target community
+    - Use drop-down menus with link for each project
+- Rationale and additional notes:
+    - The use of both textual and visual information can help users better learn about the projects
+    - A clear menu would help users navigate around the site
 
-TODO: ...
+Goal 4: Learn about the people behind the organization - leadership, partners, etc.
+- Design ideas and choices:
+    - Include images of people within the organization, description and background of each individual (role/position) on the about /contact page
+    - Include name/image of partners + projects that the org completed with the partners
+    - Include contact information of the project managers, e.g., phone number, email address
+- Rationale and additional notes:
+    - Some of our interviewees have showed their interest in learning about the people behind an organization
+    - Providing contact info allows users to further learn about the project if they are interested
 
 
 
