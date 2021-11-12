@@ -9,7 +9,7 @@
 
 # Client (Milestone 1)
 
-## Client Questionnaire (Milestone 1) 
+## Client Questionnaire (Milestone 1)
 
 1. Describe your organization and its purpose.
 
@@ -464,14 +464,14 @@ This content is the right content for our site’s audience since it properly ad
 
 **Iteration 1**
 
-![card-sorting-1](/images/card-sorting-1.jpg)
+![card-sorting-1](/design/images/card-sorting-1.jpg)
 
 **Iteration 2**
 
-![card-sorting-1](/images/card-sorting-2.jpg)
+![card-sorting-1](/design/images/card-sorting-2.jpg)
 
 **Iteration 3**
-![card-sorting-1](/images/card-sorting-final.jpg)
+![card-sorting-1](/design/images/card-sorting-final.jpg)
 
 
 
@@ -540,29 +540,29 @@ The names of the webpages serve as a one-word summary of the content on the webp
 
 *mobile*
 
-![home-mobile-iteration-1](/images/sketches/home-mobile-iteration-1.jpg)
+![home-mobile-iteration-1](/design/images/sketches/home-mobile-iteration-1.jpg)
 
-![home-mobile-iteration-2](/images/sketches/home-mobile-iteration-2.jpg)
+![home-mobile-iteration-2](/design/images/sketches/home-mobile-iteration-2.jpg)
 
-![home-mobile-iteration-3](/images/sketches/home-mobile-iteration-3.jpg)
+![home-mobile-iteration-3](/design/images/sketches/home-mobile-iteration-3.jpg)
 
-![home-mobile-iteration-4](/images/sketches/home-mobile-iteration-4.jpg)
+![home-mobile-iteration-4](/design/images/sketches/home-mobile-iteration-4.jpg)
 
-![home-mobile-iteration-5](/images/sketches/home-mobile-iteration-5.jpg)
+![home-mobile-iteration-5](/design/images/sketches/home-mobile-iteration-5.jpg)
 
-![home-mobile-iteration-6](/images/sketches/home-mobile-iteration-6.jpg)
+![home-mobile-iteration-6](/design/images/sketches/home-mobile-iteration-6.jpg)
 
-![home-mobile-iteration-7](/images/sketches/home-mobile-iteration-7.jpg)
+![home-mobile-iteration-7](/design/images/sketches/home-mobile-iteration-7.jpg)
 
-![home-mobile-iteration-8](/images/sketches/home-mobile-iteration-8.jpg)
+![home-mobile-iteration-8](/design/images/sketches/home-mobile-iteration-8.jpg)
 
-![home-mobile-iteration-9](/images/sketches/home-mobile-iteration-9.jpg)
+![home-mobile-iteration-9](/design/images/sketches/home-mobile-iteration-9.jpg)
 
 *desktop*
 
-![home-desktop-iteration-1](/images/sketches/home-desktop-iteration-1.jpg)
+![home-desktop-iteration-1](/design/images/sketches/home-desktop-iteration-1.jpg)
 
-![home-desktop-iteration-2](/images/sketches/home-desktop-iteration-2.jpg)
+![home-desktop-iteration-2](/design/images/sketches/home-desktop-iteration-2.jpg)
 
 
 ### Final Interactivity Design (Milestone 2)
@@ -573,11 +573,11 @@ The names of the webpages serve as a one-word summary of the content on the webp
 
 *mobile*
 
-![home-mobile-final](/images/sketches/home-mobile-final.jpg)
+![home-mobile-final](/design/images/sketches/home-mobile-final.jpg)
 
 *home*
 
-![home-desktop-final](/images/sketches/home-desktop-final.jpg)
+![home-desktop-final](/design/images/sketches/home-desktop-final.jpg)
 
 
 
