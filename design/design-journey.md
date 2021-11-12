@@ -490,10 +490,10 @@ TODO
 ### Navigation (Milestone 2)
 > Please list the pages you will include in your personal website navigation.
 
-- TODO
-- TODO
-- TODO
-- TODO
+- Home page (index.html)
+- About page (about.html)
+- Impact page (impact.html)
+- Gallery page (gallery.html)
 
 > Explain why the names of these pages make sense for your site's audience and their goals.
 
