@@ -1,0 +1,16 @@
+/* border-box tells browser to account for borders or padding in total width and height of the element */
+html {
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+/* general rules for all content */
+body {
+  font-family: serif;
+  font-size: 100%;
+  background-color: white;
+  margin: 1.2em;
+}
