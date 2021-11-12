@@ -9,7 +9,7 @@
 
 # Client (Milestone 1)
 
-## Client Questionnaire (Milestone 1) 
+## Client Questionnaire (Milestone 1)
 
 1. Describe your organization and its purpose.
 
