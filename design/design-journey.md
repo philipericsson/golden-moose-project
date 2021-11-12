@@ -576,6 +576,13 @@ The names of the webpages serve as a one-word summary of the content on the webp
 > Explain and/or provide annotated sketches of the interactivity you will implement for your site.
 > Explain how the interactivity improves the usability of the site and helps the site's audiences meet their goals.
 
+
+
+### Final Design (Milestone 2)
+> Include the final sketches for **each** of your site's pages.
+> The sketches must include enough detail that another 1300 student could implement them.
+> Provide a explanation for each sketch.
+
 **Home Page**
 
 ![home-final](/design/images/sketches/home-final.jpg)
@@ -592,20 +599,6 @@ The names of the webpages serve as a one-word summary of the content on the webp
 **Gallery Page**
 
 ![gallery-final](/design/images/sketches/gallery-final.jpg)
-
-
-### Final Design (Milestone 2)
-> Include the final sketches for **each** of your site's pages.
-> The sketches must include enough detail that another 1300 student could implement them.
-> Provide a explanation for each sketch.
-
-**Mobile Design:**
-TODO
-
-
-**Desktop Design:**
-TODO
-
 
 ### Design Rationale (Milestone 2)
 > Explain why your design is appropriate for your audience. Specially, why does your content organization, navigation, and site design/layout meet the goals of your users? How did you employ design patterns to improve the familiarity of the site for your audience?
