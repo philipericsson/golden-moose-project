@@ -479,7 +479,7 @@ This content is the right content for our site’s audience since it properly ad
 > Which iteration of card sorting will you use for your website?
 
 **Final Content Organization**
-![card-sorting-1](/images/card-sorting-final.jpg)
+![card-sorting-1](/design/images/card-sorting-final.jpg)
 
 > Explain how the final organization of content is appropriate for your site's audiences and their goals.
 
@@ -564,6 +564,13 @@ The names of the webpages serve as a one-word summary of the content on the webp
 
 ![home-desktop-iteration-2](/design/images/sketches/home-desktop-iteration-2.jpg)
 
+**Gallery Page**
+
+*desktop*
+
+![gallery-desktop-iteration-1](/design/images/sketches/gallery-desktop-iteration-1.jpg)
+
+![gallery-desktop-iteration-2](/design/images/sketches/gallery-desktop-iteration-2.jpg)
 
 ### Final Interactivity Design (Milestone 2)
 > Explain and/or provide annotated sketches of the interactivity you will implement for your site.
@@ -571,14 +578,20 @@ The names of the webpages serve as a one-word summary of the content on the webp
 
 **Home Page**
 
-*mobile*
+![home-final](/design/images/sketches/home-final.jpg)
 
-![home-mobile-final](/design/images/sketches/home-mobile-final.jpg)
 
-*home*
+**About Page**
 
-![home-desktop-final](/design/images/sketches/home-desktop-final.jpg)
+![about-final](/design/images/sketches/about-final.jpg)
 
+**Project Page**
+
+![project-final](/design/images/sketches/project-final.jpg)
+
+**Gallery Page**
+
+![gallery-final](/design/images/sketches/gallery-final.jpg)
 
 
 ### Final Design (Milestone 2)
