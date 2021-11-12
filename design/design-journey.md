@@ -507,15 +507,25 @@ TODO
 > Discuss several (more than two) ideas about styling your site's theme. Explain why the theme ideas are appropriate for your target audiences.
 > Note the theme you selected for you site and why it's appropriate for the audience and their goals.
 
-TODO
+Earthy, green and orange. Connote the commitment to rural development and environmental justice.
 
 
 ### Interactivity Ideas (Milestone 2)
 > Brainstorm several ideas for your site's interactivity.
 > Provide a very brief summary how each idea improves the usability of the site for the site's audience.
 
-TODO
 
+**Home page**
+- {Carousel} (interactivity) with images and videos
+
+**About page**
+- {Drop-Down Menu} (interactivity)
+
+**Projects page**
+- {Tabs Menu} (interactivity) {tab for 4 projects}
+
+**Gallery page**
+- Photo Gallery {Gallery} (interactivity)
 
 ### Layout Exploration (Milestone 2)
 > Iterate on your site's design through sketching.
