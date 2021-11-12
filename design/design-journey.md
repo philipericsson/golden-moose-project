@@ -507,7 +507,11 @@ TODO
 > Discuss several (more than two) ideas about styling your site's theme. Explain why the theme ideas are appropriate for your target audiences.
 > Note the theme you selected for you site and why it's appropriate for the audience and their goals.
 
-Earthy, green and orange. Connote the commitment to rural development and environmental justice.
+- Earthy but colorful, green and orange. Connote the commitment to rural development and environmental justice.
+
+- Minimalistic, neutral color but earthy.
+
+- warm undertone -> sense of community and familty -> focus on community-building
 
 
 ### Interactivity Ideas (Milestone 2)
