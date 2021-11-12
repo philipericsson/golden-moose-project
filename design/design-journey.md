@@ -429,7 +429,25 @@ Goal 4: Learn about the people behind the organization - leadership, partners, e
 ### Your Site's Planned Content (Milestone 2)
 > List the content you plan to include your personal website. This should be a comprehensive list.
 
-TODO
+CASL Trust's Mission - correspond to Goal 1
+- CASL Trust Mission & Vision
+- Quote from CASL Trust’s Leaders
+- 4 focus areas: sustainable agriculture, social innovation, climate change, research and advocacy
+- Frontline news about climate change conversations in Africa
+
+CASL Trust’s current projects - correspond to Goal 2 and 3
+- Project 1: Eco-Connect
+- Project 2: Community Argo-ecology Center
+- Project 3: Tree Today Forest Tomorrow
+- Project 4: IT 4 Social Impact
+- For each project: people behind the project, what the project is about, impact on the community, images and videos
+
+People behind the organization - correspond to Goal 4
+- Bio of the 5 core numbers and 2 volunteers
+- Contact information: email, phone number
+- Physical address
+- Partners and funders info
+
 
 
 ### Content Justification (Milestone 2)
