@@ -186,7 +186,7 @@ You can use bullet points and lists, or full paragraphs, or a combo, whichever i
 ### Audience (Milestone 2)
 > Briefly explain your site's audience. Be specific and justify why this audience is a cohesive group with regard to your client's site. This audience should not be overly broad nor arbitrarily specific. It should be a cohesive group with similar _goals_.
 
-TODO
+The primary audience of our websites are the potential collaborators and beneficiaries of CASL Trust. This audience is informed by the in.
 
 
 ### User Interview Questions (Milestone 2)
@@ -463,7 +463,18 @@ TODO
 > Document your iterations of card sorting here.
 > Include photographic evidence of each iteration of card sorting and description of your thought process for each iteration.
 
-TODO
+
+**Iteration 1**
+
+![card-sorting-1](/images/card-sorting-1.jpg)
+
+**Iteration 2**
+
+![card-sorting-1](/images/card-sorting-2.jpg)
+
+**Iteration 3**
+![card-sorting-1](/images/card-sorting-final.jpg)
+
 
 
 ### Final Content Organization (Milestone 2)
