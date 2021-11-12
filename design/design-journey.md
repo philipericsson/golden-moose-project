@@ -480,7 +480,8 @@ TODO
 ### Final Content Organization (Milestone 2)
 > Which iteration of card sorting will you use for your website?
 
-TODO
+**Final Content Organization**
+![card-sorting-1](/images/card-sorting-final.jpg)
 
 > Explain how the final organization of content is appropriate for your site's audiences and their goals.
 
@@ -537,14 +538,50 @@ TODO
 > Here you are just exploring your layout ideas. You don't need to sketch every page.
 > Provide an explanation for each sketch explaining the idea and the design patterns you are leveraging.
 
-TODO
+
+**Home Page**
+
+*mobile*
+
+![home-mobile-iteration-1](/images/sketches/home-mobile-iteration-1.jpg)
+
+![home-mobile-iteration-2](/images/sketches/home-mobile-iteration-2.jpg)
+
+![home-mobile-iteration-3](/images/sketches/home-mobile-iteration-3.jpg)
+
+![home-mobile-iteration-4](/images/sketches/home-mobile-iteration-4.jpg)
+
+![home-mobile-iteration-5](/images/sketches/home-mobile-iteration-5.jpg)
+
+![home-mobile-iteration-6](/images/sketches/home-mobile-iteration-6.jpg)
+
+![home-mobile-iteration-7](/images/sketches/home-mobile-iteration-7.jpg)
+
+![home-mobile-iteration-8](/images/sketches/home-mobile-iteration-8.jpg)
+
+![home-mobile-iteration-9](/images/sketches/home-mobile-iteration-9.jpg)
+
+*desktop*
+
+![home-desktop-iteration-1](/images/sketches/home-desktop-iteration-1.jpg)
+
+![home-desktop-iteration-2](/images/sketches/home-desktop-iteration-2.jpg)
 
 
 ### Final Interactivity Design (Milestone 2)
 > Explain and/or provide annotated sketches of the interactivity you will implement for your site.
 > Explain how the interactivity improves the usability of the site and helps the site's audiences meet their goals.
 
-TODO
+**Home Page**
+
+*mobile*
+
+![home-mobile-final](/images/sketches/home-mobile-final.jpg)
+
+*home*
+
+![home-desktop-final](/images/sketches/home-desktop-final.jpg)
+
 
 
 ### Final Design (Milestone 2)
