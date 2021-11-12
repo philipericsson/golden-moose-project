@@ -186,7 +186,7 @@ You can use bullet points and lists, or full paragraphs, or a combo, whichever i
 ### Audience (Milestone 2)
 > Briefly explain your site's audience. Be specific and justify why this audience is a cohesive group with regard to your client's site. This audience should not be overly broad nor arbitrarily specific. It should be a cohesive group with similar _goals_.
 
-TODO
+The primary audience of our websites are the potential collaborators and beneficiaries of CASL Trust. This audience is informed by the in.
 
 
 ### User Interview Questions (Milestone 2)
@@ -461,7 +461,18 @@ This content is the right content for our site’s audience since it properly ad
 > Document your iterations of card sorting here.
 > Include photographic evidence of each iteration of card sorting and description of your thought process for each iteration.
 
-TODO
+
+**Iteration 1**
+
+![card-sorting-1](/images/card-sorting-1.jpg)
+
+**Iteration 2**
+
+![card-sorting-1](/images/card-sorting-2.jpg)
+
+**Iteration 3**
+![card-sorting-1](/images/card-sorting-final.jpg)
+
 
 
 ### Final Content Organization (Milestone 2)
@@ -484,8 +495,7 @@ TODO
 
 > Explain why the names of these pages make sense for your site's audience and their goals.
 
-TODO
-
+The names of the webpages serve as a one-word summary of the content on the webpage, so that users can easily get an idea of what to expect before clicking on that page. For example, the “Projects” page shows that this webpage is about the projects of CASL Trust, and the “Gallery” page shows that the page consists on images and videos about the organization. In addition, we plan to put links on the “Home” Page, such as directing users to the “About” Page when they click on “Learn more about our mission and vision”. In this way, users can immediately navigate to pages that they're interested while browsing another page.
 
 
 ## Design (Milestone 2)
@@ -494,15 +504,29 @@ TODO
 > Discuss several (more than two) ideas about styling your site's theme. Explain why the theme ideas are appropriate for your target audiences.
 > Note the theme you selected for you site and why it's appropriate for the audience and their goals.
 
-TODO
+- Earthy but colorful, green and orange. Connote the commitment to rural development and environmental justice.
+
+- Minimalistic, neutral color but earthy.
+
+- warm undertone -> sense of community and family -> focus on community-building
 
 
 ### Interactivity Ideas (Milestone 2)
 > Brainstorm several ideas for your site's interactivity.
 > Provide a very brief summary how each idea improves the usability of the site for the site's audience.
 
-TODO
 
+**Home page**
+- {Carousel} (interactivity) with images and videos
+
+**About page**
+- {Drop-Down Menu} (interactivity)
+
+**Projects page**
+- {Tabs Menu} (interactivity) {tab for 4 projects}
+
+**Gallery page**
+- Photo Gallery {Gallery} (interactivity)
 
 ### Layout Exploration (Milestone 2)
 > Iterate on your site's design through sketching.
