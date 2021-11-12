@@ -511,7 +511,7 @@ TODO
 
 - Minimalistic, neutral color but earthy.
 
-- warm undertone -> sense of community and familty -> focus on community-building
+- warm undertone -> sense of community and family -> focus on community-building
 
 
 ### Interactivity Ideas (Milestone 2)
