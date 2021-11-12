@@ -9,7 +9,7 @@
 
 # Client (Milestone 1)
 
-## Client Questionnaire (Milestone 1)
+## Client Questionnaire (Milestone 1) 
 
 1. Describe your organization and its purpose.
 
@@ -453,9 +453,7 @@ People behind the organization - correspond to Goal 4
 ### Content Justification (Milestone 2)
 > Explain (about a paragraph) why this content is the right content for your site's audience and how its addressed their goals..
 
-TODO
-
-
+This content is the right content for our site’s audience since it properly addresses our four user goals. The website contains four navigation menus—Home, About, Projects, and a Gallery page. The ‘About’ page corresponds with our first user goal which aims to make the CASL Trust mission clear and visible on the site. We also accomplish this by displaying the mission on the ‘Home’ page of the website. Moreover, the ‘Project’ page addresses our second user goal which displays the different projects that CASL Trust has completed. Each project will contain corresponding descriptions and images that give our audience a clear sense of how the organization has impacted their target community (which also addresses the third user goal). The ‘Gallery’ page exists to also address the third user goal by visually representing how CASL Trust has impacted their community. For the fourth user goal, we made sure to include images and descriptions of the people leading the organization + contact information in order for the target audience to learn more about the people they could potentially be partnering up with.
 
 ## Information Architecture (Milestone 2)
 
@@ -498,8 +496,7 @@ TODO
 
 > Explain why the names of these pages make sense for your site's audience and their goals.
 
-TODO
-
+The names of the webpages serve as a one-word summary of the content on the webpage, so that users can easily get an idea of what to expect before clicking on that page. For example, the “Projects” page shows that this webpage is about the projects of CASL Trust, and the “Gallery” page shows that the page consists on images and videos about the organization. In addition, we plan to put links on the “Home” Page, such as directing users to the “About” Page when they click on “Learn more about our mission and vision”. In this way, users can immediately navigate to pages that they're interested while browsing another page.
 
 
 ## Design (Milestone 2)
