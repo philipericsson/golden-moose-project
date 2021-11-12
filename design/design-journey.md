@@ -497,8 +497,7 @@ TODO
 
 > Explain why the names of these pages make sense for your site's audience and their goals.
 
-TODO
-
+The names of the webpages serve as a one-word summary of the content on the webpage, so that users can easily get an idea of what to expect before clicking on that page. For example, the “Projects” page shows that this webpage is about the projects of CASL Trust, and the “Gallery” page shows that the page consists on images and videos about the organization. In addition, we plan to put links on the “Home” Page, such as directing users to the “About” Page when they click on “Learn more about our mission and vision”. In this way, users can immediately navigate to pages that they're interested while browsing another page.
 
 
 ## Design (Milestone 2)
