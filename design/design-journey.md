@@ -540,23 +540,20 @@ The names of the webpages serve as a one-word summary of the content on the webp
 
 *mobile*
 
+We iterated on the interactive carousel design for the Home page. On our first and second attempt, we explored two different button designs: arrows or dots. Both seemed to be a familiar design for carousel.
 ![home-mobile-iteration-1](/design/images/sketches/home-mobile-iteration-1.jpg)
 
 ![home-mobile-iteration-2](/design/images/sketches/home-mobile-iteration-2.jpg)
 
+We then realized than it may be hard for mobile users to click on very small buttons, thus we made a third design in which the two arrow buttons are enlarged and placed down the image.
 ![home-mobile-iteration-3](/design/images/sketches/home-mobile-iteration-3.jpg)
 
-![home-mobile-iteration-4](/design/images/sketches/home-mobile-iteration-4.jpg)
-
-![home-mobile-iteration-5](/design/images/sketches/home-mobile-iteration-5.jpg)
-
-![home-mobile-iteration-6](/design/images/sketches/home-mobile-iteration-6.jpg)
-
+We also explored a design that combines the arrows and the dots design, giving users more option for interactivity. (We realized at this step that we forgot to place the navigation bar. The nav bar is split into two lines to help mobile users better click on the nav tabs.)
 ![home-mobile-iteration-7](/design/images/sketches/home-mobile-iteration-7.jpg)
 
+To provide users with a clearer idea of the structure of the website, we decided to add three links to the three other pages at the bottom of Home page.
 ![home-mobile-iteration-8](/design/images/sketches/home-mobile-iteration-8.jpg)
 
-![home-mobile-iteration-9](/design/images/sketches/home-mobile-iteration-9.jpg)
 
 *desktop*
 
@@ -576,6 +573,7 @@ The names of the webpages serve as a one-word summary of the content on the webp
 > Explain and/or provide annotated sketches of the interactivity you will implement for your site.
 > Explain how the interactivity improves the usability of the site and helps the site's audiences meet their goals.
 
+![home-mobile-iteration-9](/design/images/sketches/home-mobile-iteration-9.jpg)
 
 
 ### Final Design (Milestone 2)
