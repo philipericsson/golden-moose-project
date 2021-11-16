@@ -32,6 +32,7 @@ nav {
 
 nav ul li{
     list-style: none;
+    display: inline;
 }
 
 figcaption {
@@ -48,16 +49,6 @@ button {
     width:100%;
 }
 
-.row {
-    display: flex;
-    flex-direction: row;
-}
-
-.column {
-    display: flex;
-    flex-direction: column;
-}
-
 .hidden {
     position: absolute;
     left: -10000px;
@@ -67,6 +58,8 @@ button {
     overflow: hidden;
 }
 
+
+/* About page */
 .volunteers {
   display: flex;
   flex-direction: row;
@@ -83,16 +76,20 @@ button {
 }
 
 
-/* About page */
-
-
-
-
 /* Gallery page */
+.row {
+    display: flex;
+    flex-direction: row;
+}
 
+.column {
+    display: flex;
+    flex-direction: column;
+}
 
-
-
+.img-width {
+    width:90%;
+}
 
 /* Projects Page */
 
