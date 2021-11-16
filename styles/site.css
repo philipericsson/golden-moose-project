@@ -67,8 +67,6 @@ button {
     overflow: hidden;
 }
 
-/* Home Page  */
-
 .volunteers {
   display: flex;
   flex-direction: row;
@@ -97,3 +95,79 @@ button {
 
 
 /* Projects Page */
+
+
+
+/* Home Page  */
+
+.container1index{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  text-align: center;
+  margin: 50px;
+}
+
+/* Carousel Interactivity */
+.arrow {
+  border: solid grey;
+  border-width: 0 3px 3px 0;
+  display: inline-block;
+  padding: 6px;
+}
+
+.right {
+  transform: rotate(-45deg);
+}
+
+.left {
+  transform: rotate(135deg);
+}
+
+.arrow:hover {
+  border: solid #571e0c;
+  border-width: 0 3px 3px 0;
+  cursor: pointer;
+}
+
+.dot {
+  height: 22px;
+  width: 22px;
+  background-color: grey;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot:hover {
+  background-color: #571e0c;
+  cursor: pointer;
+}
+
+.dot-current {
+  background-color: #571e0c;
+}
+
+.pointer-cursor {
+  cursor: pointer;
+}
+
+.all-dots {
+  display: block;
+  width: 100px;
+  margin: auto;
+}
+
+.arrows-slides {
+  display: flex;
+  flex-direction: row;
+}
+
+.arrowleft {
+  margin: auto;
+  display: block;
+}
+
+.arrowright {
+  margin: auto;
+  display: block;
+}
