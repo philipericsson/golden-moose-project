@@ -23,12 +23,13 @@ h1 {
 
 nav {
     font-family: Bradley Hand, cursive;
-    color: white;
-    background-color: #571e0c;
     text-align: center;
     font-weight: bold;
-    display: block;
-    margin:auto;
+    justify-content: center;
+}
+
+nav ul li{
+    list-style: none;
 }
 
 figcaption {
