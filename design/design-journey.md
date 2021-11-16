@@ -588,7 +588,9 @@ To provide users with a clearer idea of the structure of the website, we decided
 
 **About Page**
 
-![about-final](/design/images/sketches/about-final.jpg)
+![about-final1](/design/images/sketches/about-page-1.png)
+
+![about-final2](/design/images/sketches/about-final.jpg)
 
 **Project Page**
 

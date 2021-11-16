@@ -19,6 +19,7 @@ body {
 h1 {
     font-family: Bradley Hand, cursive;
     font-size:36pt;
+    text-align: center;
 }
 
 nav {
@@ -65,3 +66,34 @@ button {
     height: 1px;
     overflow: hidden;
 }
+
+/* Home Page  */
+
+.volunteers {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  margin: 50px;
+}
+
+.bottom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  text-align: center;
+  margin: 50px;
+}
+
+
+/* About page */
+
+
+
+
+/* Gallery page */
+
+
+
+
+
+/* Projects Page */
