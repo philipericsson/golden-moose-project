@@ -24,25 +24,30 @@ h1 {
 
 nav {
     font-family: Bradley Hand, cursive;
-    font-size: 18pt;
+    font-size: 20pt;
     text-align: center;
     font-weight: bold;
-    justify-content: center;
+    background-color: #571e0c;
+    display: block;
+}
+
+nav ul {
+    width: 100%;
+    justify-content: space-between;
 }
 
 nav ul li{
     list-style: none;
-    display: inline;
+    display: inline-block;
+    margin: auto 30px;
 }
 
-figcaption {
-    font-style: italic;
-    font-size: 12pt;
+li a {
+    color: white;
 }
 
-button {
-    background-color: white;
-    border:none;
+li a:hover {
+    color:#ebdcd7;
 }
 
 .container {
@@ -77,6 +82,16 @@ button {
 
 
 /* Gallery page */
+figcaption {
+    font-style: italic;
+    font-size: 12pt;
+}
+
+button {
+    background-color: white;
+    border:none;
+}
+
 .row {
     display: flex;
     flex-direction: row;
