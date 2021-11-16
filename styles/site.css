@@ -16,6 +16,11 @@ body {
   color: #571e0c;
 }
 
+h1 {
+    font-family: Bradley Hand, cursive;
+    font-size:36pt;
+}
+
 nav {
     font-family: Bradley Hand, cursive;
     color: white;
@@ -29,6 +34,15 @@ nav {
 figcaption {
     font-style: italic;
     font-size: 12pt;
+}
+
+button {
+    background-color: white;
+    border:none;
+}
+
+.container {
+    width:100%;
 }
 
 .row {
