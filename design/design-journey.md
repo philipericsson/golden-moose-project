@@ -612,9 +612,52 @@ TODO
 > Describe how you will implement the interactivity. This should be a complete plan that another 1300 student could use to implement the interactivity.
 > You should list the elements, any CSS classes, events, pseudocode, and the initial state.
 
-```
-TODO
-```
+**Carousel Plan**
+
+HTML elements:
+- right button: `<button id='arrow-right' class='arrow right'>`
+- left button: `<button id='arrow-left' class='arrow left'>`
+- first dot: `<button id='dot1' class='dot'>`
+- second dot: `<button id='dot2' class='dot'>`
+- third dot: `<button id='dot3' class='dot'>`
+- first image: `<img id='slide1' class='slide'`
+- second image: `<img id='slide2' class='slide'`
+- third image: `<img id='slide3' class='slide'`
+
+CSS classes:
+- `.arrow` - style like a right arrow button, default state
+- `.right` - style to the right
+- `.left` - style to the left
+- `.arrow:hover` - darken background on hover
+- `.dot` - style like a dot, default state
+- `.dot:hover` - darken background on hover
+- `.dot-current` - darken the current dot being displayed
+- `.pointer-cursor` - make the cursor a pointer
+- `.hidden` - hide element from screen
+- `.accessible-hidden` - hide element accessibly from screen
+- `.slide` - default styling for image slides
+
+Pseudocode:
+when user clicks #right-button:
+  show next slide,
+  darken next dot
+
+when user clicks #left-button:
+  show prev slide,
+  darken prev dot
+
+when user clicks #dot1:
+  show #slide1,
+  darken #dot1
+
+when user clicks #dot2:
+  show #slide2,
+  darken #dot2
+
+when user clicks #dot3:
+  show #slide3,
+  darken #dot3
+
 
 
 ## Client Feedback & Minutes (Milestone 2)
