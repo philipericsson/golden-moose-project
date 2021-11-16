@@ -9,8 +9,43 @@ html {
 
 /* general rules for all content */
 body {
-  font-family: serif;
+  font-family: Avenir, Arial, sans-serif;
   font-size: 100%;
   background-color: white;
   margin: 1.2em;
+  color: #571e0c;
+}
+
+nav {
+    font-family: Bradley Hand, cursive;
+    color: white;
+    background-color: #571e0c;
+    text-align: center;
+    font-weight: bold;
+    display: block;
+    margin:auto;
+}
+
+figcaption {
+    font-style: italic;
+    font-size: 12pt;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+}
+
+.hidden {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
 }
