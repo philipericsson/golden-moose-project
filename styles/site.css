@@ -22,6 +22,13 @@ h1 {
     text-align: center;
 }
 
+h2 {
+    font-family: Bradley Hand, cursive;
+    font-size: 26pt;
+    text-align: center;
+    margin: 50px;
+}
+
 nav {
     font-family: Bradley Hand, cursive;
     font-size: 20pt;
@@ -84,7 +91,7 @@ li a:hover {
 /* Gallery page */
 figcaption {
     font-style: italic;
-    font-size: 12pt;
+    font-size: 14pt;
     text-align: center;
 }
 
