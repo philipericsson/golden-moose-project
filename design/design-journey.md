@@ -520,7 +520,7 @@ The names of the webpages serve as a one-word summary of the content on the webp
 
 - `Earthy but neutral`: The second idea is built upon the first one, except that this idea draws inspirations from minimalistic design. In this case, light beige would be the theme color. Patterns of mosses, rocks, and fossil fuels are all design elements that align closely with this themes. The use of subtle, pastel colors helps connote the sense of calmness and tranquility that is consistent with of the nature.
 
-- `warm and homely`: The last idea aims to foster a sense of community and family through our visual design. This theme is strongly rooted in CASL Trust's vision of community-building. In temrs of visual elements, skintone colors and womb-like structures are patterns that can leveraged to curate such a theme. 
+- `warm and homely`: The last idea aims to foster a sense of community and family through our visual design. This theme is strongly rooted in CASL Trust's vision of community-building. In temrs of visual elements, skintone colors and womb-like structures are patterns that can leveraged to curate such a theme.
 
 ### Interactivity Ideas (Milestone 2)
 > Brainstorm several ideas for your site's interactivity.
@@ -727,6 +727,117 @@ When user clicks on "p4-button":
 - `resume the original state of` "p2-button"
 - `resume the original state of` "p3-button"
 - `stick to the hovered state o` "p4-button"
+
+**Gallery Plan**
+HTML elements
+- buttons
+  - id="ag-button1"
+  - id="ag-button2"
+  - id="ag-button3"
+  - id="ag-button4"
+  - id="ag-button5"
+  - id="ag-button6"
+  - id="tree-button1"
+  - id="tree-button2"
+  - id="tree-button3"
+  - id="tree-button4"
+  - id="tree-button5"
+  - id="tree-button6"
+- images
+  - id="ag-img1"
+  - id="ag-img2"
+  - id="ag-img3"
+  - id="ag-img4"
+  - id="ag-img5"
+  - id="ag-img6"
+  - id="tree-img1"
+  - id="tree-img2"
+  - id="tree-img3"
+  - id="tree-img4"
+  - id="tree-img5"
+  - id="tree-img6"
+
+CSS classes
+- .hidden: to hide images displayed
+- .border: to add border to the button selected
+- .button: button styling
+- .width: to set image width
+- .centered: to center images
+
+Pseudocode
+<!-- Tree planting gallery -->
+when #tree-button1 is clicked:
+    remove .hidden class from #tree-img1 element;
+    add .hidden class to #tree-img2, #tree-img3, #tree-img4, #tree-img5, #tree-img6 elements;
+    remove .border class from #tree-button2, #tree-button3, #tree-button4, #tree-button5, #tree-button6;
+    add .border class to #tree-button1 element.
+
+when #tree-button2 is clicked:
+    remove .hidden class from #tree-img2 element;
+    add .hidden class to #tree-img1, #tree-img3, #tree-img4, #tree-img5, #tree-img6 elements;
+    remove .border class from #tree-button1, #tree-button3, #tree-button4, #tree-button5, #tree-button6;
+    add .border class to #tree-button2 element.
+
+when #tree-button3 is clicked:
+    remove .hidden class from #tree-img3 element;
+    add .hidden class to #tree-img2, #tree-img1, #tree-img4, #tree-img5, #tree-img6 elements;
+    remove .border class from #tree-button2, #tree-button1, #tree-button4, #tree-button5, #tree-button6;
+    add .border class to #tree-button3 element.
+
+when #tree-button4 is clicked:
+    remove .hidden class from #tree-img4 element;
+    add .hidden class to #tree-img2, #tree-img3, #tree-img1, #tree-img5, #tree-img6 elements;
+    remove .border class from #tree-button2, #tree-button3, #tree-button1, #tree-button5, #tree-button6;
+    add .border class to #tree-button4 element.
+
+when #tree-button5 is clicked:
+    remove .hidden class from #tree-img5 element;
+    add .hidden class to #tree-img2, #tree-img3, #tree-img4, #tree-img1, #tree-img6 elements;
+    remove .border class from #tree-button2, #tree-button3, #tree-button4, #tree-button1, #tree-button6;
+    add .border class to #tree-button5 element.
+
+when #tree-button6 is clicked:
+    remove .hidden class from #tree-img6 element;
+    add .hidden class to #tree-img2, #tree-img3, #tree-img4, #tree-img5, #tree-img1 elements;
+    remove .border class from #tree-button2, #tree-button3, #tree-button4, #tree-button5, #tree-button1;
+    add .border class to #tree-button6 element.
+
+<!-- Agricultural support gallery -->
+when #ag-button1 is clicked:
+    remove .hidden class from #ag-img1 element;
+    add .hidden class to #ag-img2, #ag-img3, #ag-img4, #ag-img5, #ag-img6 elements;
+    remove .border class from #ag-button2, #ag-button3, #ag-button4, #ag-button5, #ag-button6;
+    add .border class to #ag-button1 element.
+
+when #ag-button2 is clicked:
+    remove .hidden class from #ag-img2 element;
+    add .hidden class to #ag-img1, #ag-img3, #ag-img4, #ag-img5, #ag-img6 elements;
+    remove .border class from #ag-button1, #ag-button3, #ag-button4, #ag-button5, #ag-button6;
+    add .border class to #ag-button2 element.
+
+when #ag-button3 is clicked:
+    remove .hidden class from #ag-img3 element;
+    add .hidden class to #ag-img2, #ag-img1, #ag-img4, #ag-img5, #ag-img6 elements;
+    remove .border class from #ag-button2, #ag-button1, #ag-button4, #ag-button5, #ag-button6;
+    add .border class to #ag-button3 element.
+
+when #ag-button4 is clicked:
+    remove .hidden class from #ag-img4 element;
+    add .hidden class to #ag-img2, #ag-img3, #ag-img1, #ag-img5, #ag-img6 elements;
+    remove .border class from #ag-button2, #ag-button3, #ag-button1, #ag-button5, #ag-button6;
+    add .border class to #ag-button4 element.
+
+when #ag-button5 is clicked:
+    remove .hidden class from #ag-img5 element;
+    add .hidden class to #ag-img2, #ag-img3, #ag-img4, #ag-img1, #ag-img6 elements;
+    remove .border class from #ag-button2, #ag-button3, #ag-button4, #ag-button1, #ag-button6;
+    add .border class to #ag-button5 element.
+
+when #ag-button6 is clicked:
+    remove .hidden class from #ag-img6 element;
+    add .hidden class to #ag-img2, #ag-img3, #ag-img4, #ag-img5, #ag-img1 elements;
+    remove .border class from #ag-button2, #ag-button3, #ag-button4, #ag-button5, #ag-button1;
+    add .border class to #ag-button6 element.
 
 ## Client Feedback & Minutes (Milestone 2)
 > You should meet with your client again to obtain feedback on your design.
