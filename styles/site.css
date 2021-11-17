@@ -22,19 +22,17 @@ h1 {
     text-align: center;
     color:#215419;
     font-weight: bolder;
-    text-decoration: underline;
 }
 
 h3 {
     font-family: Bradley Hand, cursive;
     font-size: 18pt;
     text-align: center;
-    margin-bottom:15px;
+    margin-bottom:20px;
 }
 
 h4 {
     font-size: 12pt;
-    font-style: italic;
     text-align: center;
     margin: 15px;
 
@@ -217,7 +215,7 @@ figcaption {
     text-align: center;
 }
 
-button {
+.button {
     background-color: white;
     border: none;
     margin: 6px;
@@ -285,8 +283,12 @@ button:hover {
     margin: 10px 20px 10px 20px;
 }
 
+.news {
+    margin: 10px 20px 10px 20px;
+}
+
 @media (min-width:800px){
-    button {
+    .button {
         background-color: white;
         border: none;
         margin: 6px;
@@ -303,6 +305,10 @@ button:hover {
         margin-right: 30px;
     }
 
+    h4 {
+        font-size: 15pt;
+    }
+
     .reverse {
         flex-direction: row;
     }
@@ -312,7 +318,7 @@ button:hover {
     }
 
     .margin-bottom {
-        margin-bottom: 60px;
+        margin-bottom: 70px;
     }
 
     .one-third {
@@ -328,6 +334,9 @@ button:hover {
         width: 75%;
     }
 
+    .single {
+        margin: auto;
+    }
 }
 
 /* Projects Page */
