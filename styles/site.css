@@ -348,3 +348,70 @@ button:hover {
   margin: auto;
   display: block;
 }
+
+
+/* project page */
+
+.box{
+  display: flex;
+  flex-direction: row;
+}
+
+.tab-design {
+    cursor: pointer;
+    background-color: #fff;
+    border-bottom: solid 1px #212121;
+    padding: 30px;
+    transition: background-color 0.5s ease;
+    flex: 1;
+    font-family: Bradley Hand, cursive;
+}
+
+.tab-design:hover {
+    background-color: #571e0c;
+    border-bottom: solid 1px #ff9800;
+}
+
+.tab-design:hover h2{
+  color: white;
+}
+
+.tab-design:hover p{
+  color: white;
+}
+
+.tab{
+  display: flex;
+  flex-basis: 0;
+}
+
+.selected{
+  background-color: #571e0c;
+  color: white;
+}
+
+.project-column{
+  padding: 20px;
+}
+
+.project-page{
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width:800px){
+  .tab{
+    flex-direction: column;
+  }
+  .box{
+    flex-direction: column;
+  }
+  .tab-design{
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+  }
+  .project-column{
+    padding: 0px;
+  }
+}
