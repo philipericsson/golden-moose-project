@@ -377,9 +377,29 @@ Description: Bruce is a Founder Trustee at CASL Trust. As financial director of 
 
 **Interviewee 4:**
 
-TODO: description
-TODO: notes
+Description: Rae is a senior at Cornell who took a gap year working at an NGOa that focus on advocacy campaigns for rural development in upstate New York. She's always interested in raising awareness to issues in the Global South and decenter the Western-centric narrative in the discourses on agricultural development. She and collaborate with external partners for a joint campaign.
 
+1. When you go on a website for an international NGO, what is the first thing you would look for?
+
+- Look for their mission. It's important to underpin their motivations and vision behind their actions.
+
+- Essentially I'm researching whether they would be a good fit for future collaborations.
+
+- Look for where the money is coming from. If they're funded by big corporations, chances are it's hard to push for structural changes and more radical advocacy.
+
+2. What are the pieces of information that you find to be the most important?
+
+- The media coverage of their past effort. This is where I can see the public testimony of their past endeavors. It helps me gain a better understanding of how they are perceived by the public and by related organizations.
+
+- Whether they demonstrate long-term commitment to community partners. It's important to me to see whether they have a great record of long-term engagement with who they have worked with in the past.
+
+3. How would you label or classify such pieces of information?
+
+- I would call them "testimony," so basically viewing their work from the perspective of audience. This adds to the validity of what they're demonstrating on their website.
+
+4. Recall the last time you visited an international NGO’s website.
+
+- I did that when I was doing research on other organizations that similarly work on the goal that my NGO is working toward. The most important piece of information I look for is their visions. I particularly look for how they articulate their visions and how the public perceives such visions.
 
 ### Goals (Milestone 2)
 > Analyze your audience's goals from your notes above. List each goal below. There is no specific number of goals required for this, but you need enough to do the job (Hint: It's more than 1 and probably more than 2).
