@@ -54,6 +54,7 @@ nav {
     font-weight: bold;
     background-color: #571e0c;
     display: block;
+    text-decoration: none;
 }
 
 nav ul {
@@ -73,6 +74,11 @@ li a {
 
 li a:hover {
     color:#ebdcd7;
+}
+
+a:link {
+  color: #000000;
+  text-decoration: none;
 }
 
 pointer {

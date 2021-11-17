@@ -589,7 +589,7 @@ We iterated on the Gallery page design for desktop users. In our two iterations,
 In the first design, we put the gallery and the news next to each other. In this way, users can see more information upon visiting this webpage.
 ![gallery-desktop-iteration-1](/design/images/sketches/gallery-desktop-iteration-1.jpg)
 
-In the second design, we put the gallery and the news in a stack. Here, the images displayed become larger and users can view the images more clearly. 
+In the second design, we put the gallery and the news in a stack. Here, the images displayed become larger and users can view the images more clearly.
 ![gallery-desktop-iteration-2](/design/images/sketches/gallery-desktop-iteration-2.jpg)
 
 ### Final Interactivity Design (Milestone 2)
@@ -626,8 +626,7 @@ In the second design, we put the gallery and the news in a stack. Here, the imag
 ### Design Rationale (Milestone 2)
 > Explain why your design is appropriate for your audience. Specially, why does your content organization, navigation, and site design/layout meet the goals of your users? How did you employ design patterns to improve the familiarity of the site for your audience?
 
-TODO
-
+Our final design is appropriate for our target audience since the content is organized based on each page relating to one another. We chose a grid-like format (and at times asymmetrical layout) for the pages on our site since we wanted to group related information and overall improve the readability of the website. Some of the related information included the mission on the homepage and the quote from Respect, the founder of the organization, so we decided to grid those side by side. Moreover, we wanted to implement a carousel on the homepage in order to set the tone for the website by showcasing the impact that CASL Trust has had on their target community. Our website is meant to be simple, but also include colors like brown and green to represent the agricultural aspect of the organization. We wanted to foster a sense of peace and comfort with both the colors we chose, the layout, the shapes, text, and use of white space.
 
 
 ## Interactivity Plan (Milestone 2)
