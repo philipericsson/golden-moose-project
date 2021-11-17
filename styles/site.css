@@ -28,7 +28,7 @@ h3 {
     font-family: Bradley Hand, cursive;
     font-size: 18pt;
     text-align: center;
-    margin: 15px;
+    margin-bottom:15px;
 }
 
 h4 {
@@ -165,7 +165,7 @@ button {
     margin: 6px;
     cursor: pointer;
     display: inline-block;
-    height: 56px;
+    height: 60px;
     padding: 0;
 }
 
@@ -196,7 +196,7 @@ button:hover {
 
 .centered {
     display: block;
-    margin: auto;
+    margin: 20px auto;
 }
 
 .border {
@@ -209,16 +209,56 @@ button:hover {
     margin-top: 50px;
 }
 
+.heading {
+    margin-top:0px;
+}
+
 .logo {
-    width:65%;
+    width:270px;
     display:block;
-    margin:30px auto;
+    margin:auto;
 }
 
 .underline {
     text-decoration: underline;
 }
 
+.single {
+    margin: 10px 20px 10px 20px;
+}
+
+@media (min-width:800px){
+    button {
+        background-color: white;
+        border: none;
+        margin: 6px;
+        cursor: pointer;
+        display: inline-block;
+        height: 97px;
+        padding: 0;
+    }
+
+    .reverse {
+        flex-direction: row;
+    }
+
+    .margin-top {
+        margin-top: 40px;
+    }
+
+    .margin-bottom {
+        margin-bottom: 60px;
+    }
+
+    .half {
+    width: 50%;
+    }
+
+    .button {
+        max-height:100px;
+    }
+
+}
 
 /* Projects Page */
 
