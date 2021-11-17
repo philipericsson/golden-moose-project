@@ -573,16 +573,23 @@ To provide users with a clearer idea of the structure of the website, we decided
 
 *desktop*
 
+We iterated on the design for Home Page on desktop. In our first design, we planned to put quote under the carousel, serving as a "slogan" of the organization. Under the quote are three links that each link to the three major pages of the website.
 ![home-desktop-iteration-1](/design/images/sketches/home-desktop-iteration-1.jpg)
 
+In our second attempt, we tried to place mission and quote in the same row on the desktop, and replace the three links with the four focus areas of CASL. In this design, we wanted to provide users more information about the organization.
 ![home-desktop-iteration-2](/design/images/sketches/home-desktop-iteration-2.jpg)
+
 
 **Gallery Page**
 
 *desktop*
 
+We iterated on the Gallery page design for desktop users. In our two iterations, we explored whether it is better to put galleries and frontline news in a row or as a stack.
+
+In the first design, we put the gallery and the news next to each other. In this way, users can see more information upon visiting this webpage.
 ![gallery-desktop-iteration-1](/design/images/sketches/gallery-desktop-iteration-1.jpg)
 
+In the second design, we put the gallery and the news in a stack. Here, the images displayed become larger and users can view the images more clearly. 
 ![gallery-desktop-iteration-2](/design/images/sketches/gallery-desktop-iteration-2.jpg)
 
 ### Final Interactivity Design (Milestone 2)
