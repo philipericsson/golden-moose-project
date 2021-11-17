@@ -10,7 +10,7 @@ html {
 /* general rules for all content */
 body {
   font-family: Avenir, Arial, sans-serif;
-  font-size: 100%;
+  font-size: 14pt;
   background-color: white;
   margin: 1.2em;
   color: #571e0c;
@@ -52,6 +52,7 @@ nav {
     font-weight: bold;
     background-color: #571e0c;
     display: block;
+    text-decoration: none;
 }
 
 nav ul {
@@ -71,6 +72,11 @@ li a {
 
 li a:hover {
     color:#ebdcd7;
+}
+
+a:link {
+  color: #000000;
+  text-decoration: none;
 }
 
 pointer {
