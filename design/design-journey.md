@@ -377,9 +377,29 @@ Description: Bruce is a Founder Trustee at CASL Trust. As financial director of 
 
 **Interviewee 4:**
 
-TODO: description
-TODO: notes
+Description: Rae is a senior at Cornell who took a gap year working at an NGOa that focus on advocacy campaigns for rural development in upstate New York. She's always interested in raising awareness to issues in the Global South and decenter the Western-centric narrative in the discourses on agricultural development. She and collaborate with external partners for a joint campaign.
 
+1. When you go on a website for an international NGO, what is the first thing you would look for?
+
+- Look for their mission. It's important to underpin their motivations and vision behind their actions.
+
+- Essentially I'm researching whether they would be a good fit for future collaborations.
+
+- Look for where the money is coming from. If they're funded by big corporations, chances are it's hard to push for structural changes and more radical advocacy.
+
+2. What are the pieces of information that you find to be the most important?
+
+- The media coverage of their past effort. This is where I can see the public testimony of their past endeavors. It helps me gain a better understanding of how they are perceived by the public and by related organizations.
+
+- Whether they demonstrate long-term commitment to community partners. It's important to me to see whether they have a great record of long-term engagement with who they have worked with in the past.
+
+3. How would you label or classify such pieces of information?
+
+- I would call them "testimony," so basically viewing their work from the perspective of audience. This adds to the validity of what they're demonstrating on their website.
+
+4. Recall the last time you visited an international NGO’s website.
+
+- I did that when I was doing research on other organizations that similarly work on the goal that my NGO is working toward. The most important piece of information I look for is their visions. I particularly look for how they articulate their visions and how the public perceives such visions.
 
 ### Goals (Milestone 2)
 > Analyze your audience's goals from your notes above. List each goal below. There is no specific number of goals required for this, but you need enough to do the job (Hint: It's more than 1 and probably more than 2).
@@ -629,8 +649,7 @@ In the second design, we put the gallery and the news in a stack. Here, the imag
 ### Design Rationale (Milestone 2)
 > Explain why your design is appropriate for your audience. Specially, why does your content organization, navigation, and site design/layout meet the goals of your users? How did you employ design patterns to improve the familiarity of the site for your audience?
 
-TODO
-
+Our final design is appropriate for our target audience since the content is organized based on each page relating to one another. We chose a grid-like format (and at times asymmetrical layout) for the pages on our site since we wanted to group related information and overall improve the readability of the website. Some of the related information included the mission on the homepage and the quote from Respect, the founder of the organization, so we decided to grid those side by side. Moreover, we wanted to implement a carousel on the homepage in order to set the tone for the website by showcasing the impact that CASL Trust has had on their target community. Our website is meant to be simple, but also include colors like brown and green to represent the agricultural aspect of the organization. We wanted to foster a sense of peace and comfort with both the colors we chose, the layout, the shapes, text, and use of white space.
 
 
 ## Interactivity Plan (Milestone 2)
