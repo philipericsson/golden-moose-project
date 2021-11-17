@@ -209,7 +209,7 @@ figcaption {
     text-align: center;
 }
 
-button {
+.button {
     background-color: white;
     border: none;
     margin: 6px;
@@ -282,7 +282,7 @@ button:hover {
 }
 
 @media (min-width:800px){
-    button {
+    .button {
         background-color: white;
         border: none;
         margin: 6px;
