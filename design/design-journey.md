@@ -518,9 +518,12 @@ The names of the webpages serve as a one-word summary of the content on the webp
 
 - `Earthy but colorful`: The first idea we have is to connote a earthy tone through our design that also siginals with the playfulness of bright color. In this case, bright green and bright orange would be the main colors for this visual theme. The use of vibrant color resembles the vibrancy of our nature, especially in the case of tropical jungle. Such a design pattern is helpful in signaling the organization's commitment to the wellbeing of farmers.
 
-- `Earthy but neutral`: The second idea is built upon the first one, except that this idea draws inspirations from minimalistic design. In this case, light beige would be the theme color. Patterns of mosses, rocks, and fossil fuels are all design elements that align closely with this themes. The use of subtle, pastel colors helps connote the sense of calmness and tranquility that is consistent with of the nature.
+- `Earthy but neutral`: The second idea is built upon the first one, except that this idea draws inspirations from minimalistic design. In this case, light beige would be the theme color. The color patterns of mosses, rocks, and fossil fuels can all be leveraged as design elements that align closely with this themes. The use of subtle, pastel colors helps connote the sense of calmness and tranquility that is consistent with of the nature.
 
 - `warm and homely`: The last idea aims to foster a sense of community and family through our visual design. This theme is strongly rooted in CASL Trust's vision of community-building. In temrs of visual elements, skintone colors and womb-like structures are patterns that can leveraged to curate such a theme.
+
+Among the three ideas listed, we elected the second theme - `earthy but neutral`. We elected this theme given our audience's core value of making our world through resilience and grassroots effort. Therefore, the calmness and tranquility associated with the theme are well-suited in communicating how CASL Trust and the potential collaborators and beneficiaries are on the same page in regards to such a vision.
+
 
 ### Interactivity Ideas (Milestone 2)
 > Brainstorm several ideas for your site's interactivity.
@@ -589,7 +592,7 @@ We iterated on the Gallery page design for desktop users. In our two iterations,
 In the first design, we put the gallery and the news next to each other. In this way, users can see more information upon visiting this webpage.
 ![gallery-desktop-iteration-1](/design/images/sketches/gallery-desktop-iteration-1.jpg)
 
-In the second design, we put the gallery and the news in a stack. Here, the images displayed become larger and users can view the images more clearly. 
+In the second design, we put the gallery and the news in a stack. Here, the images displayed become larger and users can view the images more clearly.
 ![gallery-desktop-iteration-2](/design/images/sketches/gallery-desktop-iteration-2.jpg)
 
 ### Final Interactivity Design (Milestone 2)
