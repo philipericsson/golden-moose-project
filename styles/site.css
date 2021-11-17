@@ -29,12 +29,11 @@ h3 {
     font-family: Bradley Hand, cursive;
     font-size: 18pt;
     text-align: center;
-    margin-bottom:15px;
+    margin-bottom:20px;
 }
 
 h4 {
     font-size: 12pt;
-    font-style: italic;
     text-align: center;
     margin: 15px;
 
@@ -295,6 +294,10 @@ button:hover {
         margin-bottom: 30px;
         margin-left: 30px;
         margin-right: 30px;
+    }
+
+    h4 {
+        font-size: 15pt;
     }
 
     .reverse {
