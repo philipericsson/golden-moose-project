@@ -477,3 +477,14 @@ button:hover {
     padding: 0px;
   }
 }
+
+.learnmore a, .exploreprojects a {
+  color: white;
+}
+
+.learnmorebutton, .exploreprojectsbutton {
+  color: white;
+  background-color: #571e0c;
+  padding-left: 15px;
+  padding-right: 15px;
+}
