@@ -529,15 +529,21 @@ The names of the webpages serve as a one-word summary of the content on the webp
 
 **Home page**
 - {Carousel} (interactivity) with images and videos
+- Gives users a brief idea of the recent projects of CASL Trust
 
 **About page**
 - {Drop-Down Menu} (interactivity)
+- Users can click to expand and see the information according to their own needs
+- Users can clearly view the type of content on this page instead of being flooded by information
 
 **Projects page**
 - {Tabs Menu} (interactivity) {tab for 4 projects}
+- Users need not to scroll down to see all 4 projects; they only need to select the project they want to read about on top of the page
+- The tabs also tell users the structure of the webpage
 
 **Gallery page**
 - Photo Gallery {Gallery} (interactivity)
+- Placing photos in a stack requires users to scroll down to see all images; a gallery allows users to view imags without scrolling
 
 ### Layout Exploration (Milestone 2)
 > Iterate on your site's design through sketching.
