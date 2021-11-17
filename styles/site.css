@@ -277,6 +277,10 @@ button:hover {
     margin: 10px 20px 10px 20px;
 }
 
+.news {
+    margin: 10px 20px 10px 20px;
+}
+
 @media (min-width:800px){
     button {
         background-color: white;
@@ -308,7 +312,7 @@ button:hover {
     }
 
     .margin-bottom {
-        margin-bottom: 60px;
+        margin-bottom: 70px;
     }
 
     .one-third {
@@ -324,6 +328,9 @@ button:hover {
         width: 75%;
     }
 
+    .single {
+        margin: auto;
+    }
 }
 
 /* Projects Page */
