@@ -566,7 +566,7 @@ Among the three ideas listed, we elected the second theme - `earthy but neutral`
 
 **Gallery page**
 - Photo Gallery {Gallery} (interactivity)
-- Placing photos in a stack requires users to scroll down to see all images; a gallery allows users to view imags without scrolling
+- Placing photos in a stack requires users to scroll down to see all images; a gallery allows users to view images without scrolling
 
 ### Layout Exploration (Milestone 2)
 > Iterate on your site's design through sketching.
@@ -878,7 +878,7 @@ when #ag-button6 is clicked:
 > You should meet with your client again to obtain feedback on your design.
 > Provide a summary of the client's feedback and your meeting's minutes.
 
-TODO
+We had a meeting scheduled with both Respect (our client) and Yue (our "advisor" of sorts on this project) over Zoom. Respect's internet connection is very poor so we knew that there was a possibility he would not be able to connect. We presented our final design for Yue, she gave us good feedback. Each of us presented one page design (Philip and Stephen were in Mann library together), Hanan and Grace called in remotely. Yue also called in. Yue provided us with a great idea that we record the presentation and send it over to Respect so that he could watch it at a later date. This is exactly what we did. We sent him both one with video and one with just audio so that he could download whichever one was possible. We also sent him screenshots of the final design so that he could reference it if he was only able to download the audio version of the presentation. He watched it and responded on WhatsApp: "The design is good. Thank you so much."
 
 
 
