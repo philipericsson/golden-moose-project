@@ -18,19 +18,21 @@ body {
 
 h1 {
     font-family: Bradley Hand, cursive;
-    font-size:36pt;
+    font-size:32pt;
     text-align: center;
+    color:#215419;
+    font-weight: bolder;
 }
 
 h2 {
     font-family: Bradley Hand, cursive;
-    font-size: 20pt;
+    font-size: 18pt;
     text-align: center;
-    margin: 50px;
+    margin: 15px;
 }
 
 main {
-    width: 95%;
+    width: 97%;
     display:flex;
     flex-direction: column;
     justify-content: center;
@@ -62,6 +64,10 @@ li a {
 
 li a:hover {
     color:#ebdcd7;
+}
+
+pointer {
+
 }
 
 .container {
@@ -142,13 +148,24 @@ li a:hover {
 /* Gallery page */
 figcaption {
     font-style: italic;
-    font-size: 14pt;
+    font-size: 12pt;
     text-align: center;
 }
 
 button {
     background-color: white;
-    border:none;
+    border: none;
+    margin: 6px;
+    cursor: pointer;
+    display: inline-block;
+    height: 56px;
+    padding: 0;
+}
+
+button:hover {
+    border-style: solid;
+    border-width: 3px;
+    border-color: #b89797;
 }
 
 .row {
@@ -161,8 +178,8 @@ button {
     flex-direction: column;
 }
 
-.img-width {
-    width:95%;
+.width {
+    width:100%;
 }
 
 .white-bg {
@@ -179,6 +196,20 @@ button {
     border-style: solid;
     border-width: 5px;
     border-color: #6e2f21;
+}
+
+.margin-top {
+    margin-top: 30px;
+}
+
+.logo {
+    width:65%;
+    display:block;
+    margin:auto;
+}
+
+.underline {
+    text-decoration: underline;
 }
 
 
