@@ -52,6 +52,7 @@ nav {
     font-weight: bold;
     display: block;
     text-decoration: none;
+    align-items: center;
 }
 
 nav ul {
@@ -272,6 +273,7 @@ button:hover {
     width:270px;
     display:block;
     margin:auto;
+    align-items: center;
 }
 
 .underline {
@@ -342,7 +344,8 @@ button:hover {
     }
 
     .logo {
-        margin: 20px 0;
+        margin-left:50px;
+        margin-right: 0;
     }
 }
 
