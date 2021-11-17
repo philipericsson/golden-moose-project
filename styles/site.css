@@ -363,6 +363,15 @@ button:hover {
   margin: 50px;
 }
 
+@media (max-width: 900px) {
+  .container1index {
+    flex-direction: column;
+  }
+  .learnmorebutton {
+    margin-bottom: 10px;
+  }
+}
+
 /* Carousel Interactivity */
 .arrow {
   border: solid grey;
@@ -492,4 +501,14 @@ button:hover {
   .project-column{
     padding: 0px;
   }
+}
+
+.learnmore a, .exploreprojects a {
+  color: white;
+}
+
+.learnmorebutton, .exploreprojectsbutton {
+  background-color: #571e0c;
+  padding-left: 15px;
+  padding-right: 15px;
 }
