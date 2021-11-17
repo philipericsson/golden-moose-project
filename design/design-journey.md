@@ -377,9 +377,15 @@ Description: Bruce is a Founder Trustee at CASL Trust. As financial director of 
 
 **Interviewee 4:**
 
-TODO: description
-TODO: notes
+Description: Rae is a senior at Cornell who took a gap year working at an NGOa that focus on advocacy campaigns for rural development in upstate New York. She's always interested in raising awareness to issues in the Global South and decenter the Western-centric narrative in the discourses on agricultural development. She and collaborate with external partners for a joint campaign.
 
+1. When you go on a website for an international NGO, what is the first thing you would look for?
+
+2. What are the pieces of information that you find to be the most important?
+
+3. How would you label or classify such pieces of information?
+
+4. Recall the last time you visited an international NGO’s website.
 
 ### Goals (Milestone 2)
 > Analyze your audience's goals from your notes above. List each goal below. There is no specific number of goals required for this, but you need enough to do the job (Hint: It's more than 1 and probably more than 2).
