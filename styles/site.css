@@ -79,6 +79,50 @@ li a:hover {
 
 
 /* About page */
+.first-row {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+}
+
+.mission {
+  width: 30%;
+  position: relative;
+  top: 50px;
+}
+
+.mission-p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.75em;
+  font-size: 100%;
+  width: 60%;
+}
+
+.second-row {
+  display: flex;
+  flex-direction: row-reverse;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.vision {
+  width: 30%;
+  position: relative;
+  bottom: 30px;
+  right: 20px;
+}
+
+.vision-p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.75em;
+  font-size: 100%;
+  width: 50%;
+}
+
 .volunteers {
   display: flex;
   flex-direction: row;
