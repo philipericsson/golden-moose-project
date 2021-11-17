@@ -186,7 +186,9 @@ You can use bullet points and lists, or full paragraphs, or a combo, whichever i
 ### Audience (Milestone 2)
 > Briefly explain your site's audience. Be specific and justify why this audience is a cohesive group with regard to your client's site. This audience should not be overly broad nor arbitrarily specific. It should be a cohesive group with similar _goals_.
 
-The primary audience of our websites are the potential collaborators and beneficiaries of CASL Trust. This audience is informed by the in.
+The primary audience of our websites are the potential collaborators and beneficiaries of CASL Trust. This audience is informed by the four interviews we conducted; potential collaborators and beneficiaries are the primary stakeholders that are mentioned by our interviewees.
+
+This audience is a cohesive group in that such an audience is future-oriented; both potential collaborators and beneficiaries are primarily interested in what they can do with CASL Trust can do in the future. The main goal of their visits to the website is to brainstorm and devise their proposals for future partnerships. To inform such an understanding of future opportunities they can build with CASL Trust, this audience is interested in the objectives of CASL trust, the past work done by CASL trust, the impact of CASL Trust's past work, and the people behind CASL trust.
 
 
 ### User Interview Questions (Milestone 2)
@@ -461,18 +463,27 @@ This content is the right content for our site’s audience since it properly ad
 > Document your iterations of card sorting here.
 > Include photographic evidence of each iteration of card sorting and description of your thought process for each iteration.
 
+After listing all the content we deemed to be worthy of inclusion on the website, we first grouped such content based on our intuitive interpretations of the relationships between the different categories of content:
 
 **Iteration 1**
 
 ![card-sorting-1](/design/images/card-sorting-1.jpg)
 
+In Iteration 1, we grouped the missions and recent endeavors as the main page, the four projects into a `project` page, the media-related content (gallery and media appearances) into a `media` page, the people-oriented content (quote and leadership) into a `people` page, and the collaborative aspect of CASL TRUST as a standalone `partner` page.
+
+After rounds of discussion, our group is convinced by one another's opinions that singling out the partners as a standalone page would make the information architecture too scattered. Further, we also believed that the missions and visions fo the organization are strongly linked to both the leadership and the partners. Building on these thoughts, we came up with the second iteration:
+
 **Iteration 2**
 
 ![card-sorting-1](/design/images/card-sorting-2.jpg)
 
+
+In this iteration, we merged the smaller groups in the previous iterations into three large groups - one consists of all the people involved and the visions shared by these people, one consists of all the projects CASL Trust has partook in, and one includes all the publicity materials related to CASL Trust. While we're satisfied with how the latter two are grouped together, we then had the concerns that the first group is too complicated and disorganized. Against this backdrop, we came up with the third iteration:
+
 **Iteration 3**
 ![card-sorting-1](/design/images/card-sorting-final.jpg)
 
+In the third iteration, we broke up the first group in the previous iteration into two smaller groups - one group includes the recent projects and the quotes from the leadership, and the other includes the mission, the leadership, and the people. This classifies the content into a `home` page and an `about` page.
 
 
 ### Final Content Organization (Milestone 2)
@@ -483,7 +494,7 @@ This content is the right content for our site’s audience since it properly ad
 
 > Explain how the final organization of content is appropriate for your site's audiences and their goals.
 
-TODO
+Based on the three round of iterations, we believe the final content organization is apt for helping our audience determines and devises plans for future partnerships and collaborations. With the page that includes the most recent updates and quotes from leadership, such information is effective in communicating (1) the recent emphasis and (2) the tone of CASL Trust to our audience. Meanwhile, the other three pages directly address our audience's potential concerns in different areas. If one is concerned with who they will be working with, they can check out the `vision and people` page; if one's concerned with the outcomes of their work, they can check out the `project`page; if one is concerned with the outreach and publicity effort of their past work, they can reference the `media` page. Overall, this approach to content organization is apt for supporting the goals of our audiences.
 
 
 ### Navigation (Milestone 2)
@@ -505,12 +516,11 @@ The names of the webpages serve as a one-word summary of the content on the webp
 > Discuss several (more than two) ideas about styling your site's theme. Explain why the theme ideas are appropriate for your target audiences.
 > Note the theme you selected for you site and why it's appropriate for the audience and their goals.
 
-- Earthy but colorful, green and orange. Connote the commitment to rural development and environmental justice.
+- `Earthy but colorful`: The first idea we have is to connote a earthy tone through our design that also siginals with the playfulness of bright color. In this case, bright green and bright orange would be the main colors for this visual theme. The use of vibrant color resembles the vibrancy of our nature, especially in the case of tropical jungle. Such a design pattern is helpful in signaling the organization's commitment to the wellbeing of farmers.
 
-- Minimalistic, neutral color but earthy.
+- `Earthy but neutral`: The second idea is built upon the first one, except that this idea draws inspirations from minimalistic design. In this case, light beige would be the theme color. Patterns of mosses, rocks, and fossil fuels are all design elements that align closely with this themes. The use of subtle, pastel colors helps connote the sense of calmness and tranquility that is consistent with of the nature.
 
-- warm undertone -> sense of community and family -> focus on community-building
-
+- `warm and homely`: The last idea aims to foster a sense of community and family through our visual design. This theme is strongly rooted in CASL Trust's vision of community-building. In temrs of visual elements, skintone colors and womb-like structures are patterns that can leveraged to curate such a theme. 
 
 ### Interactivity Ideas (Milestone 2)
 > Brainstorm several ideas for your site's interactivity.
@@ -658,7 +668,65 @@ when user clicks #dot3:
   show #slide3,
   darken #dot3
 
+**Tab Plan**
 
+HTML elements
+- buttons
+  - id="p1-button"
+  - id="p2-button"
+  - id="p3-button"
+  - id="p4-button"
+- Content
+  - id="p1-content"
+  - id="p2-content"
+  - id="p3-content"
+  - id="p4-content"
+
+CSS classes
+- .hidden
+- .box
+- .tab-design
+- .project-column
+
+When user clicks on "p1-button":
+- `show` "p1-content"
+- `hide` "p2-content"
+- `hide` "p3-content"
+- `hide` "p4-content"
+- `stick to the hovered state of` "p1-button"
+- `resume the original state of` "p2-button"
+- `resume the original state of` "p3-button"
+- `resume the original state of` "p4-button"
+
+When user clicks on "p2-button":
+- `hide` "p1-content"
+- `show` "p2-content"
+- `hide` "p3-content"
+- `hide` "p4-content"
+- `resume the original state of` "p1-button"
+- `stick to the hovered state of` "p2-button"
+- `resume the original state of` "p3-button"
+- `resume the original state of` "p4-button"
+
+When user clicks on "p3-button":
+- `hide` "p1-content"
+- `hide` "p2-content"
+- `show` "p3-content"
+- `hide` "p4-content"
+- `resume the original state of` "p1-button"
+- `resume the original state of` "p2-button"
+- `stick to the hovered state of` "p3-button"
+- `resume the original state of` "p4-button"
+
+When user clicks on "p4-button":
+- `hide` "p1-content"
+- `hide` "p2-content"
+- `hide` "p3-content"
+- `show` "p4-content"
+- `resume the original state of` "p1-button"
+- `resume the original state of` "p2-button"
+- `resume the original state of` "p3-button"
+- `stick to the hovered state o` "p4-button"
 
 ## Client Feedback & Minutes (Milestone 2)
 > You should meet with your client again to obtain feedback on your design.
