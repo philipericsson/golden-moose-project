@@ -52,6 +52,7 @@ nav {
     font-weight: bold;
     display: block;
     text-decoration: none;
+    align-items: center;
 }
 
 nav ul {
@@ -66,20 +67,16 @@ nav ul li{
 }
 
 li a {
-    color: black;
+    color: #571e0c;
 }
 
 li a:hover {
-    color:black;
+    color:#ab8378;
 }
 
 a:link {
-  color: #000000;
+  color: #571e0c;
   text-decoration: none;
-}
-
-pointer {
-
 }
 
 .container {
@@ -94,7 +91,6 @@ pointer {
     height: 1px;
     overflow: hidden;
 }
-
 
 /* About page */
 .first-row {
@@ -339,8 +335,8 @@ button:hover {
 }
 
 .white-bg {
-    background-color: white;
-    color: #571e0c;
+    background-color: #571e0c;
+    color: white;
 }
 
 .centered {
@@ -429,6 +425,17 @@ button:hover {
 
     .single {
         margin: auto;
+    }
+
+    .one-forth {
+        width:25%;
+        margin:20px;
+    }
+
+    .logo {
+        margin-left:50px;
+        margin-right: 0;
+        align-items: center;
     }
 }
 
