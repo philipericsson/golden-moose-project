@@ -196,10 +196,104 @@ a:link {
   margin: 50px;
 }
 
-.portrait {
-  border-radius: 150px;
-  width: 150px;
-  height: 150px;
+
+@media (max-width: 800px) {
+  /* Projects Page */
+
+  .first-row {
+    display: inline-block;
+    flex-direction: row;
+    margin: auto;
+  }
+
+  .mission {
+    width: 100%;
+    top: auto;
+  }
+
+  .mission-p {
+    width: auto;
+  }
+
+  .second-row {
+    display: inline;
+    flex-direction: row;
+    margin-top:auto;
+  }
+
+  .vision {
+    width: auto;
+    bottom: auto;
+    right: auto;
+    display: flex;
+    justify-content: center;
+  }
+
+  .vision-p {
+    width: auto;
+  }
+
+  .third-row {
+    margin-top: 50px;
+  }
+
+  .third-row h2 {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .third-row .people p {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5em;
+    font-size: 12pt;
+    width: 90%;
+  }
+
+  .people {
+    display: inline-block;
+    flex-direction: row;
+    margin-top: auto;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .people h2 {
+    font-size: 20px;
+  }
+
+  .fourth-row {
+    margin-top: auto;
+    width:100%;
+  }
+
+  .volunteers {
+    display: inline-block;
+    flex-direction: row;
+    justify-content: center;
+    margin: auto;
+  }
+
+  .volunteers p {
+    text-align: center;
+    width: auto;
+  }
+
+  .bottom {
+    display: inline;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+  }
+
+  .portrait {
+    border-radius: 150px;
+    width: 150px;
+    height: 150px;
+  }
 }
 
 
@@ -346,100 +440,6 @@ button:hover {
     }
 }
 
-/* Projects Page */
-
-.first-row {
-  display: inline-block;
-  flex-direction: row;
-  margin: auto;
-}
-
-.mission {
-  width: auto;
-  top: auto;
-}
-
-.mission-p {
-  width: auto;
-}
-
-.second-row {
-  display: inline-block;
-  flex-direction: row;
-  margin-top:auto;
-}
-
-.vision {
-  width: auto;
-  bottom: auto;
-  right: auto;
-  display: flex;
-  justify-content: center;
-}
-
-.vision-p {
-  width: auto;
-}
-
-.third-row {
-  margin-top: 50px;
-}
-
-.third-row h2 {
-  text-align: center;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.third-row .people p {
-  text-align: center;
-  margin-left: auto;
-  margin-right: auto;
-  line-height: 1.5em;
-  font-size: 12pt;
-  width: 90%;
-}
-
-.people {
-  display: inline-block;
-  flex-direction: row;
-  margin-top: auto;
-}
-
-.people h2 {
-  font-size: 20px;
-}
-
-.fourth-row {
-  margin-top: auto;
-  width:100%;
-}
-
-.volunteers {
-  display: inline-block;
-  flex-direction: row;
-  justify-content: center;
-  margin: auto;
-}
-
-.volunteers p {
-  text-align: center;
-  width: auto;
-}
-
-.bottom {
-  display: inline;
-  flex-direction: row;
-  justify-content: center;
-  text-align: center;
-  margin: auto;
-}
-
-.portrait {
-  border-radius: 150px;
-  width: 150px;
-  height: 150px;
-}
 
 /* Home Page  */
 
@@ -517,7 +517,6 @@ button:hover {
 
 
 /* project page */
-
 .box{
   display: flex;
   flex-direction: row;
@@ -564,6 +563,7 @@ button:hover {
   display: flex;
   flex-direction: column;
 }
+
 
 @media (max-width:800px){
   .tab{
