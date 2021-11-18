@@ -321,7 +321,7 @@ button:hover {
     margin:30px;
     }
 
-    .button {
+    .img-btn {
         max-height:100px;
     }
 
@@ -333,15 +333,16 @@ button:hover {
         margin: auto;
     }
 
-    .one-forth {
-        width:25%;
-        margin:20px;
-    }
-
     .logo {
         margin-left:50px;
         margin-right: 0;
         align-items: center;
+    }
+
+/* For index page */
+    .one-forth {
+        width:25%;
+        margin-left:15px;
     }
 }
 
