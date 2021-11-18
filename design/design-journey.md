@@ -619,7 +619,29 @@ In the second design, we put the gallery and the news in a stack. Here, the imag
 > Explain and/or provide annotated sketches of the interactivity you will implement for your site.
 > Explain how the interactivity improves the usability of the site and helps the site's audiences meet their goals.
 
-![home-mobile-iteration-9](/design/images/sketches/home-mobile-iteration-9.jpg)
+**Home Page - Carousel**
+
+On the home page, we designed a carousel to highlight CASL Trust's recent projects. The user can interact with the carousel in two ways. They can click on the left and right arrows to navigate and browse the different projects that are highlighted. They can also click on the three dots below to move between these projects. By organizing the images into a carousel, this interactivity design affords the user to browse through the various sections on the home page in an efficient manner.
+
+![home-final](/design/images/sketches/home-final.jpg)
+
+**About Page - Drop-Down Menu**
+
+On the mobile version of the about page, we designed drop-down menus for the three sections - `our mission`, `our vision`, and `our people`. The user can click on these boxes to expand on the sections and browse the related information. In the initial state, the content of these sections will remain hidden, and the user will see the three menus stacked on top of each other. These content will only apepar when the user click on the drop-down menu to access them. This interactivity design affords the user to browse through the various sections on the about page in an efficient manner before deciding which section they would like to further explore in depth.
+
+![about-final2](/design/images/sketches/about-final.jpg)
+
+**Project Page - Tabs**
+
+On the project page, we designed four tabs that lead to the four projects done by CASL Trust. In the initial state, the content of all the projects will remain hidden. Once the user click on a tab, a content associated with a given project will appear. Furthermore, only the content that's associated with the said project will be displayed, and the content for other projects that was previously displayed will thus be hidden. This interactivity design saves the user from browsing back and forth to access the content for different projects. The user can now browse such content without scrolling!
+
+![project-final](/design/images/sketches/project-final.jpg)
+
+**Gallery Page - Gallery**
+
+For the gallery page, we designed a gallery to highlight the media appearances of CASL Trust. The user can interact with the gallery by clicking on the preview images listed in a row. When a user clicked on one of the preview images, the gallery will display the enlarged version of the image. Only one image will be displayed at a time. By organizing the photos into a gallery, this interactivity design affords the user to browse through the various sections on the page in an efficient manner.
+
+![gallery-final](/design/images/sketches/gallery-final.jpg)
 
 
 ### Final Design (Milestone 2)
@@ -715,6 +737,62 @@ when user clicks #dot2:
 when user clicks #dot3:
   show #slide3,
   darken #dot3
+
+**Drop-down Menu Plan**
+
+  HTML Elements:
+  buttons:
+  - `id="bar1"`
+  - `id="bar2"`
+  - `id="bar3"`
+  - `id="bar4"`
+  - `id="bar5"`
+  - `id="info1"`
+  - `id="info2"`
+  - `id="info3"`
+  - `id="info4"`
+  - `id="info5"`
+
+  CSS classes:
+  - `.hidden`
+  - `.border`
+
+  Pseudocode:
+
+  when #bar1 is clicked:
+    remove .hidden class from #info1 element.
+    add .hidden class to #info2 element.
+    add .hidden class to #info3 element.
+    add .hidden class to #info4 element.
+    add .hidden class to #info5 element.
+
+  when #bar2 is clicked:
+    add .hidden class from #info1 element.
+    remove .hidden class to #info2 element.
+    add .hidden class to #info3 element.
+    add .hidden class to #info4 element.
+    add .hidden class to #info5 element.
+
+  when #bar3 is clicked:
+    add .hidden class from #info1 element.
+    add .hidden class to #info2 element.
+    remove .hidden class to #info3 element.
+    add .hidden class to #info4 element.
+    add .hidden class to #info5 element.
+
+  when #bar4 is clicked:
+    add .hidden class from #info1 element.
+    add .hidden class to #info2 element.
+    add .hidden class to #info3 element.
+    remove .hidden class to #info4 element.
+    add .hidden class to #info5 element.
+
+  when #bar5 is clicked:
+    add .hidden class from #info1 element.
+    add .hidden class to #info2 element.
+    add .hidden class to #info3 element.
+    add .hidden class to #info4 element.
+    remove .hidden class to #info5 element.
 
 **Tab Plan**
 
@@ -886,62 +964,6 @@ when #ag-button6 is clicked:
     add .hidden class to #ag-img2, #ag-img3, #ag-img4, #ag-img5, #ag-img1 elements;
     remove .border class from #ag-button2, #ag-button3, #ag-button4, #ag-button5, #ag-button1;
     add .border class to #ag-button6 element.
-
-**Drop-down Menu Plan**
-
-HTML Elements:
-buttons:
-- `id="bar1"`
-- `id="bar2"`
-- `id="bar3"`
-- `id="bar4"`
-- `id="bar5"`
-- `id="info1"`
-- `id="info2"`
-- `id="info3"`
-- `id="info4"`
-- `id="info5"`
-
-CSS classes:
-- `.hidden`
-- `.border`
-
-Pseudocode:
-
-when #bar1 is clicked:
-  remove .hidden class from #info1 element.
-  add .hidden class to #info2 element.
-  add .hidden class to #info3 element.
-  add .hidden class to #info4 element.
-  add .hidden class to #info5 element.
-
-when #bar2 is clicked:
-  add .hidden class from #info1 element.
-  remove .hidden class to #info2 element.
-  add .hidden class to #info3 element.
-  add .hidden class to #info4 element.
-  add .hidden class to #info5 element.
-
-when #bar3 is clicked:
-  add .hidden class from #info1 element.
-  add .hidden class to #info2 element.
-  remove .hidden class to #info3 element.
-  add .hidden class to #info4 element.
-  add .hidden class to #info5 element.
-
-when #bar4 is clicked:
-  add .hidden class from #info1 element.
-  add .hidden class to #info2 element.
-  add .hidden class to #info3 element.
-  remove .hidden class to #info4 element.
-  add .hidden class to #info5 element.
-
-when #bar5 is clicked:
-  add .hidden class from #info1 element.
-  add .hidden class to #info2 element.
-  add .hidden class to #info3 element.
-  add .hidden class to #info4 element.
-  remove .hidden class to #info5 element.
 
 ## Client Feedback & Minutes (Milestone 2)
 > You should meet with your client again to obtain feedback on your design.
