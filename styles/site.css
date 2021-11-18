@@ -32,7 +32,7 @@ h3 {
 }
 
 h4 {
-    font-size: 12pt;
+    font-size: 13pt;
     text-align: center;
     margin: 15px;
 
@@ -373,6 +373,10 @@ button:hover {
 
 .news {
     margin: 10px 20px 10px 20px;
+}
+
+.cite {
+    font-size: 11pt;
 }
 
 @media (min-width:800px){
