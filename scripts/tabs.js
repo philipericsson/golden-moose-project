@@ -22,7 +22,7 @@ $('#p2-button').click(function() {
 
 $('#p3-button').click(function() {
   $('#p3-content').removeClass('hidden');
-  $('#p4-button').addClass('selected');
+  $('#p3-button').addClass('selected');
   $('#p2-button').removeClass('selected');
   $('#p1-button').removeClass('selected');
   $('#p4-button').removeClass('selected');

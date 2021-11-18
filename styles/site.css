@@ -550,7 +550,7 @@ button:hover {
 
 .selected{
   background-color: #571e0c;
-  color: black;
+  color: white;
 }
 
 .project-column{
