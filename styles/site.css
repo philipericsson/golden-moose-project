@@ -52,6 +52,7 @@ nav {
     font-weight: bold;
     display: block;
     text-decoration: none;
+    align-items: center;
 }
 
 nav ul {
@@ -335,6 +336,12 @@ button:hover {
     .one-forth {
         width:25%;
         margin:20px;
+    }
+
+    .logo {
+        margin-left:50px;
+        margin-right: 0;
+        align-items: center;
     }
 }
 
