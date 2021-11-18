@@ -627,12 +627,20 @@ In the second design, we put the gallery and the news in a stack. Here, the imag
 > The sketches must include enough detail that another 1300 student could implement them.
 > Provide a explanation for each sketch.
 
+For each page, the navigation bar, the logo and the name of CASL Trust all stand at the top of the page. It is crucial that upon visiting the website, users immediately know the organization behind this website and the basic structure of the site.
+
 **Home Page**
+
+For the mobile version of the home page, we put all the content--the carousel, mission, quote, links, etc.--in a stack to meet the narrow screen width of mobile users.
+For the desktop design, the mission and the quote are placed in a row to better use the wide screenwidth. The same design logic applies to the two links and the four focus areas.
+For both pages, we chose to put the carousel as the first major element because we believe that images are the most attractive form of presenting information to users.
 
 ![home-final](/design/images/sketches/home-final.jpg)
 
-
 **About Page**
+
+For the mobile design of the about page, the five sections--'our mission', 'our vision', 'our people', 'contact us' and 'partnerhsip'--are put in a stack. For each person introduced under the 'our people' section, the headshot and the description of the person are also in a stack. This design can better fit the narrow screen width of mobile users.
+For the desktop design of this page, in order to make efficient use of the wide screen width, the title and the content of 'our mission' and 'our vision' sections are placed next to each other. For the 'our people' section, the people introduced are put in a row. In addition, at the bottom of the page, 'contact us' and 'partnership' are also in a row.
 
 ![about-final1](/design/images/sketches/about-page-1.png)
 
@@ -640,9 +648,14 @@ In the second design, we put the gallery and the news in a stack. Here, the imag
 
 **Project Page**
 
+For the mobile design of the project page, the four tabs for the projects are stacked on each other so that each tab can be big enough for users to click on easily. In contrast, for the desktop design, the tabs are placed in a row to make the best use of the wide screen width.
+In both designs, the tabs are placed above the content about the project since the tabs can serve a tool for users to learn about the webpage structure and navigate around the page.
+
 ![project-final](/design/images/sketches/project-final.jpg)
 
 **Gallery Page**
+
+For both pages, we designed a gallery for the photos of CASL Trust. We decided to not put a lot of images so that the row of image buttons would be clickable on mobile. For the Frontline News section, the news are put in a stack for the mobile version to adapt to the narrow screen, and become a row for the desktop design.
 
 ![gallery-final](/design/images/sketches/gallery-final.jpg)
 
@@ -874,61 +887,61 @@ when #ag-button6 is clicked:
     remove .border class from #ag-button2, #ag-button3, #ag-button4, #ag-button5, #ag-button1;
     add .border class to #ag-button6 element.
 
-  **Gallery Plan**
+**Drop-down Menu Plan**
 
-    HTML Elements:
-    buttons:
-    - `id="bar1"`
-    - `id="bar2"`
-    - `id="bar3"`
-    - `id="bar4"`
-    - `id="bar5"`
-    - `id="info1"`
-    - `id="info2"`
-    - `id="info3"`
-    - `id="info4"`
-    - `id="info5"`
+HTML Elements:
+buttons:
+- `id="bar1"`
+- `id="bar2"`
+- `id="bar3"`
+- `id="bar4"`
+- `id="bar5"`
+- `id="info1"`
+- `id="info2"`
+- `id="info3"`
+- `id="info4"`
+- `id="info5"`
 
-    CSS classes:
-    - `.hidden`
-    - `.border`
+CSS classes:
+- `.hidden`
+- `.border`
 
-    Pseudocode:
+Pseudocode:
 
-    when #bar1 is clicked:
-      remove .hidden class from #info1 element.
-      add .hidden class to #info2 element.
-      add .hidden class to #info3 element.
-      add .hidden class to #info4 element.
-      add .hidden class to #info5 element.
+when #bar1 is clicked:
+  remove .hidden class from #info1 element.
+  add .hidden class to #info2 element.
+  add .hidden class to #info3 element.
+  add .hidden class to #info4 element.
+  add .hidden class to #info5 element.
 
-      when #bar2 is clicked:
-      add .hidden class from #info1 element.
-      remove .hidden class to #info2 element.
-      add .hidden class to #info3 element.
-      add .hidden class to #info4 element.
-      add .hidden class to #info5 element.
+when #bar2 is clicked:
+  add .hidden class from #info1 element.
+  remove .hidden class to #info2 element.
+  add .hidden class to #info3 element.
+  add .hidden class to #info4 element.
+  add .hidden class to #info5 element.
 
-    when #bar3 is clicked:
-      add .hidden class from #info1 element.
-      add .hidden class to #info2 element.
-      remove .hidden class to #info3 element.
-      add .hidden class to #info4 element.
-      add .hidden class to #info5 element.
+when #bar3 is clicked:
+  add .hidden class from #info1 element.
+  add .hidden class to #info2 element.
+  remove .hidden class to #info3 element.
+  add .hidden class to #info4 element.
+  add .hidden class to #info5 element.
 
-    when #bar4 is clicked:
-      add .hidden class from #info1 element.
-      add .hidden class to #info2 element.
-      add .hidden class to #info3 element.
-      remove .hidden class to #info4 element.
-      add .hidden class to #info5 element.
+when #bar4 is clicked:
+  add .hidden class from #info1 element.
+  add .hidden class to #info2 element.
+  add .hidden class to #info3 element.
+  remove .hidden class to #info4 element.
+  add .hidden class to #info5 element.
 
-    when #bar5 is clicked:
-      add .hidden class from #info1 element.
-      add .hidden class to #info2 element.
-      add .hidden class to #info3 element.
-      add .hidden class to #info4 element.
-      remove .hidden class to #info5 element.
+when #bar5 is clicked:
+  add .hidden class from #info1 element.
+  add .hidden class to #info2 element.
+  add .hidden class to #info3 element.
+  add .hidden class to #info4 element.
+  remove .hidden class to #info5 element.
 
 ## Client Feedback & Minutes (Milestone 2)
 > You should meet with your client again to obtain feedback on your design.
