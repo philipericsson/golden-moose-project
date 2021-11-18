@@ -52,7 +52,6 @@ nav {
     font-weight: bold;
     display: block;
     text-decoration: none;
-    align-items: center;
 }
 
 nav ul {
@@ -67,11 +66,11 @@ nav ul li{
 }
 
 li a {
-    color: #571e0c;
+    color: black;
 }
 
 li a:hover {
-    color:#ebdcd7;
+    color:black;
 }
 
 a:link {
@@ -246,8 +245,8 @@ button:hover {
 }
 
 .white-bg {
-    background-color: #571e0c;
-    color: white;
+    background-color: white;
+    color: #571e0c;
 }
 
 .centered {
@@ -273,7 +272,6 @@ button:hover {
     width:270px;
     display:block;
     margin:auto;
-    align-items: center;
 }
 
 .underline {
@@ -338,20 +336,102 @@ button:hover {
     .single {
         margin: auto;
     }
-
-    .heading {
-        margin-left: 0
-    }
-
-    .logo {
-        margin-left:50px;
-        margin-right: 0;
-    }
 }
 
 /* Projects Page */
 
+.first-row {
+  display: inline-block;
+  flex-direction: row;
+  margin: auto;
+}
 
+.mission {
+  width: auto;
+  top: auto;
+}
+
+.mission-p {
+  width: auto;
+}
+
+.second-row {
+  display: inline-block;
+  flex-direction: row;
+  margin-top:auto;
+}
+
+.vision {
+  width: auto;
+  bottom: auto;
+  right: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.vision-p {
+  width: auto;
+}
+
+.third-row {
+  margin-top: 50px;
+}
+
+.third-row h2 {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.third-row .people p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5em;
+  font-size: 12pt;
+  width: 90%;
+}
+
+.people {
+  display: inline-block;
+  flex-direction: row;
+  margin-top: auto;
+}
+
+.people h2 {
+  font-size: 20px;
+}
+
+.fourth-row {
+  margin-top: auto;
+  width:100%;
+}
+
+.volunteers {
+  display: inline-block;
+  flex-direction: row;
+  justify-content: center;
+  margin: auto;
+}
+
+.volunteers p {
+  text-align: center;
+  width: auto;
+}
+
+.bottom {
+  display: inline;
+  flex-direction: row;
+  justify-content: center;
+  text-align: center;
+  margin: auto;
+}
+
+.portrait {
+  border-radius: 150px;
+  width: 150px;
+  height: 150px;
+}
 
 /* Home Page  */
 
@@ -361,15 +441,6 @@ button:hover {
   justify-content: space-around;
   text-align: center;
   margin: 50px;
-}
-
-@media (max-width: 900px) {
-  .container1index {
-    flex-direction: column;
-  }
-  .learnmorebutton {
-    margin-bottom: 10px;
-  }
 }
 
 /* Carousel Interactivity */
@@ -474,7 +545,7 @@ button:hover {
 
 .selected{
   background-color: #571e0c;
-  color: white;
+  color: black;
 }
 
 .project-column{
@@ -501,14 +572,4 @@ button:hover {
   .project-column{
     padding: 0px;
   }
-}
-
-.learnmore a, .exploreprojects a {
-  color: white;
-}
-
-.learnmorebutton, .exploreprojectsbutton {
-  background-color: #571e0c;
-  padding-left: 15px;
-  padding-right: 15px;
 }

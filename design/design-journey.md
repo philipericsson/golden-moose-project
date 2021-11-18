@@ -874,6 +874,62 @@ when #ag-button6 is clicked:
     remove .border class from #ag-button2, #ag-button3, #ag-button4, #ag-button5, #ag-button1;
     add .border class to #ag-button6 element.
 
+  **Gallery Plan**
+
+    HTML Elements:
+    buttons:
+    - `id="bar1"`
+    - `id="bar2"`
+    - `id="bar3"`
+    - `id="bar4"`
+    - `id="bar5"`
+    - `id="info1"`
+    - `id="info2"`
+    - `id="info3"`
+    - `id="info4"`
+    - `id="info5"`
+
+    CSS classes:
+    - `.hidden`
+    - `.border`
+
+    Pseudocode:
+
+    when #bar1 is clicked:
+      remove .hidden class from #info1 element.
+      add .hidden class to #info2 element.
+      add .hidden class to #info3 element.
+      add .hidden class to #info4 element.
+      add .hidden class to #info5 element.
+
+      when #bar2 is clicked:
+      add .hidden class from #info1 element.
+      remove .hidden class to #info2 element.
+      add .hidden class to #info3 element.
+      add .hidden class to #info4 element.
+      add .hidden class to #info5 element.
+
+    when #bar3 is clicked:
+      add .hidden class from #info1 element.
+      add .hidden class to #info2 element.
+      remove .hidden class to #info3 element.
+      add .hidden class to #info4 element.
+      add .hidden class to #info5 element.
+
+    when #bar4 is clicked:
+      add .hidden class from #info1 element.
+      add .hidden class to #info2 element.
+      add .hidden class to #info3 element.
+      remove .hidden class to #info4 element.
+      add .hidden class to #info5 element.
+
+    when #bar5 is clicked:
+      add .hidden class from #info1 element.
+      add .hidden class to #info2 element.
+      add .hidden class to #info3 element.
+      add .hidden class to #info4 element.
+      remove .hidden class to #info5 element.
+
 ## Client Feedback & Minutes (Milestone 2)
 > You should meet with your client again to obtain feedback on your design.
 > Provide a summary of the client's feedback and your meeting's minutes.
