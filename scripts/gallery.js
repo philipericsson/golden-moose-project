@@ -87,3 +87,93 @@ $('#ag-button6').click(function() {
   $('#ag-button3').removeClass('border');
   $('#ag-button6').addClass('border');
 })
+
+$('#tree-button1').click(function() {
+  $('#tree-img1').removeClass('hidden');
+  $('#tree-img2').addClass('hidden');
+  $('#tree-img3').addClass('hidden');
+  $('#tree-img4').addClass('hidden');
+  $('#tree-img5').addClass('hidden');
+  $('#tree-img6').addClass('hidden');
+  $('#tree-button2').removeClass('border');
+  $('#tree-button3').removeClass('border');
+  $('#tree-button4').removeClass('border');
+  $('#tree-button5').removeClass('border');
+  $('#tree-button6').removeClass('border');
+  $('#tree-button1').addClass('border');
+})
+
+$('#tree-button2').click(function() {
+  $('#tree-img2').removeClass('hidden');
+  $('#tree-img1').addClass('hidden');
+  $('#tree-img3').addClass('hidden');
+  $('#tree-img4').addClass('hidden');
+  $('#tree-img5').addClass('hidden');
+  $('#tree-img6').addClass('hidden');
+  $('#tree-button1').removeClass('border');
+  $('#tree-button3').removeClass('border');
+  $('#tree-button4').removeClass('border');
+  $('#tree-button5').removeClass('border');
+  $('#tree-button6').removeClass('border');
+  $('#tree-button2').addClass('border');
+})
+
+$('#tree-button3').click(function() {
+  $('#tree-img3').removeClass('hidden');
+  $('#tree-img2').addClass('hidden');
+  $('#tree-img1').addClass('hidden');
+  $('#tree-img4').addClass('hidden');
+  $('#tree-img5').addClass('hidden');
+  $('#tree-img6').addClass('hidden');
+  $('#tree-button2').removeClass('border');
+  $('#tree-button1').removeClass('border');
+  $('#tree-button4').removeClass('border');
+  $('#tree-button5').removeClass('border');
+  $('#tree-button6').removeClass('border');
+  $('#tree-button3').addClass('border');
+})
+
+$('#tree-button4').click(function() {
+  $('#tree-img4').removeClass('hidden');
+  $('#tree-img2').addClass('hidden');
+  $('#tree-img3').addClass('hidden');
+  $('#tree-img1').addClass('hidden');
+  $('#tree-img5').addClass('hidden');
+  $('#tree-img6').addClass('hidden');
+  $('#tree-button2').removeClass('border');
+  $('#tree-button3').removeClass('border');
+  $('#tree-button1').removeClass('border');
+  $('#tree-button5').removeClass('border');
+  $('#tree-button6').removeClass('border');
+  $('#tree-button4').addClass('border');
+})
+
+$('#tree-button5').click(function() {
+  $('#tree-img5').removeClass('hidden');
+  $('#tree-img2').addClass('hidden');
+  $('#tree-img3').addClass('hidden');
+  $('#tree-img4').addClass('hidden');
+  $('#tree-img1').addClass('hidden');
+  $('#tree-img6').addClass('hidden');
+  $('#tree-button2').removeClass('border');
+  $('#tree-button3').removeClass('border');
+  $('#tree-button4').removeClass('border');
+  $('#tree-button1').removeClass('border');
+  $('#tree-button6').removeClass('border');
+  $('#tree-button5').addClass('border');
+})
+
+$('#tree-button6').click(function() {
+  $('#tree-img6').removeClass('hidden');
+  $('#tree-img2').addClass('hidden');
+  $('#tree-img3').addClass('hidden');
+  $('#tree-img4').addClass('hidden');
+  $('#tree-img5').addClass('hidden');
+  $('#tree-img1').addClass('hidden');
+  $('#tree-button2').removeClass('border');
+  $('#tree-button3').removeClass('border');
+  $('#tree-button4').removeClass('border');
+  $('#tree-button5').removeClass('border');
+  $('#tree-button1').removeClass('border');
+  $('#tree-button6').addClass('border');
+})
