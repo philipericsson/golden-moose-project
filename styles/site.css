@@ -94,33 +94,23 @@ a:link {
 
 /* About page */
 
-@media (min-width:800px) {
-    .about-button {
-        cursor: default;
-    }
+.about-center {
+    display: block;
+    margin: 20px auto;
+}
 
-    .about-button:hover {
-        border: none;
-    }
+.accordion {
+    font-family: Bradley Hand, cursive;
+    font-size:32pt;
+    text-align: center;
+    color:#215419;
+    font-weight: bolder;
+    background-color: white;
+    border: none;
+}
 
-    .about-center {
-        display: block;
-        margin: 20px auto;
-    }
-
-    .accordion {
-        font-family: Bradley Hand, cursive;
-        font-size:32pt;
-        text-align: center;
-        color:#215419;
-        font-weight: bolder;
-        background-color: white;
-        border: none;
-    }
-
-    .person {
-        margin: 10px;
-    }
+.person {
+    margin: 10px;
 }
 
 .first-row {
@@ -238,6 +228,15 @@ a:link {
 
 @media (max-width: 800px) {
   /* Projects Page */
+
+  .about-center {
+      margin:0px;
+  }
+
+  .person {
+      margin: 0px;
+  }
+
   .active {
     display: none;
   }
@@ -481,9 +480,12 @@ button:hover {
   margin: 50px;
 }
 
-@media (max-width:850px) {
+@media (max-width:900px) {
   .container1index {
     flex-direction: column;
+  }
+  .learnmorebutton {
+    margin-bottom: 10px;
   }
 }
 
@@ -549,6 +551,15 @@ button:hover {
 .arrowright {
   margin: auto;
   display: block;
+}
+
+.learnmorebutton, .exploreprojectsbutton {
+  background-color: #571e0c;
+  padding: 0 15px;
+}
+
+.learnmore a, .exploreprojects a {
+  color: white;
 }
 
 
