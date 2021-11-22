@@ -94,6 +94,16 @@ a:link {
 
 /* About page */
 
+.accordion {
+    font-family: Bradley Hand, cursive;
+    font-size:32pt;
+    text-align: center;
+    color:#215419;
+    font-weight: bolder;
+    background-color: white;
+    border: none;
+}
+
 .first-row {
   display: flex;
   flex-direction: row;
