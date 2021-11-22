@@ -93,11 +93,10 @@ a:link {
 }
 
 /* About page */
-
-.about-center {
-    display: block;
-    margin: 20px auto;
-}
+@media (min-width:800px) {
+    .about-button {
+        cursor: default;
+    }
 
 .accordion {
     font-family: Bradley Hand, cursive;
@@ -108,9 +107,24 @@ a:link {
     background-color: white;
     border: none;
 }
+    .about-button:hover {
+        border: none;
+    }
 
-.person {
-    margin: 10px;
+    .about-center {
+        display: block;
+        margin: 20px auto;
+    }
+
+    .accordion {
+        font-family: Bradley Hand, cursive;
+        font-size:32pt;
+        text-align: center;
+        color:#215419;
+        font-weight: bolder;
+        background-color: white;
+        border: none;
+    }
 }
 
 .first-row {
