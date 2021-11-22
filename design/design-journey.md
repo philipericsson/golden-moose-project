@@ -1001,11 +1001,15 @@ TODO
 ### User Testing Tasks (Final Submission)
 > Plan out your user testing tasks before doing your user testing. These must be actual user testing tasks. **Tasks are not questions!**
 
-1. TODO
+1. Goal 1 (Mission) - Find the mission and vision of CASL Trust.
 
-2. TODO
+2. Goal 2 (Projects) - Find the four projects of CASL Trust. What are they?
 
-3. TODO
+3. Goal 2 (Projects) - Find images of the Tree Planting event. Specially, find the image of the Minister of Environment planting trees.
+
+4. Goal 3 (Impact) - For project "Tree Today Forest Tomorrow", find information on how the project helps the community.
+
+5. Goal 4 (People) - Find the name of the Founder Coordinator of CASL Trust. How can you reach CASL Trust online?
 
 
 ### User 1 - Testing Notes (Final Submission)
