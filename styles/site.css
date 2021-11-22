@@ -94,6 +94,11 @@ a:link {
 
 /* About page */
 
+.about-center {
+    display: block;
+    margin: 20px auto;
+}
+
 .accordion {
     font-family: Bradley Hand, cursive;
     font-size:32pt;
@@ -223,6 +228,14 @@ a:link {
 
 @media (max-width: 800px) {
   /* Projects Page */
+
+  .about-center {
+      margin:0px;
+  }
+
+  .person {
+      margin: 0px;
+  }
 
   .active {
     display: none;
