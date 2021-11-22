@@ -445,6 +445,7 @@ button:hover {
     }
 
     .reverse {
+        display: flex;
         flex-direction: row;
     }
 
