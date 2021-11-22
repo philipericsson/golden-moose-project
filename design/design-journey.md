@@ -738,56 +738,59 @@ when user clicks #dot3:
   show #slide3,
   darken #dot3
 
-**Drop-down Menu Plan**
+**Accordion Plan**
 
-  HTML Elements:
-  buttons:
-  - `id="bar1"`
-  - `id="bar2"`
-  - `id="bar3"`
-  - `id="bar4"`
-  - `id="bar5"`
-  - `id="info1"`
-  - `id="info2"`
-  - `id="info3"`
-  - `id="info4"`
-  - `id="info5"`
+HTML elements:
 
-  CSS classes:
-  - `.hidden`
-  - `.border`
+buttons:
+- `id="accordion1"`
+- `id="accordion2"`
+- `id="accordion3"`
+- `id="accordion4"`
+- `id="accordion5"`
+content:
+- `id="info1"`
+- `id="info2"`
+- `id="info3"`
+- `id="info4"`
+- `id="info5"`
+
+CSS:
+- `.hidden`
+- `.accordion`
+- `.info`
 
   Pseudocode:
 
-  when #bar1 is clicked:
+  when #accordion1 is clicked:
     remove .hidden class from #info1 element.
     add .hidden class to #info2 element.
     add .hidden class to #info3 element.
     add .hidden class to #info4 element.
     add .hidden class to #info5 element.
 
-  when #bar2 is clicked:
+  when #accordion2 is clicked:
     add .hidden class from #info1 element.
     remove .hidden class to #info2 element.
     add .hidden class to #info3 element.
     add .hidden class to #info4 element.
     add .hidden class to #info5 element.
 
-  when #bar3 is clicked:
+  when #accordion3 is clicked:
     add .hidden class from #info1 element.
     add .hidden class to #info2 element.
     remove .hidden class to #info3 element.
     add .hidden class to #info4 element.
     add .hidden class to #info5 element.
 
-  when #bar4 is clicked:
+  when #accordion4 is clicked:
     add .hidden class from #info1 element.
     add .hidden class to #info2 element.
     add .hidden class to #info3 element.
     remove .hidden class to #info4 element.
     add .hidden class to #info5 element.
 
-  when #bar5 is clicked:
+  when #accordion5 is clicked:
     add .hidden class from #info1 element.
     add .hidden class to #info2 element.
     add .hidden class to #info3 element.
@@ -964,6 +967,8 @@ when #ag-button6 is clicked:
     add .hidden class to #ag-img2, #ag-img3, #ag-img4, #ag-img5, #ag-img1 elements;
     remove .border class from #ag-button2, #ag-button3, #ag-button4, #ag-button5, #ag-button1;
     add .border class to #ag-button6 element.
+
+
 
 ## Client Feedback & Minutes (Milestone 2)
 > You should meet with your client again to obtain feedback on your design.
