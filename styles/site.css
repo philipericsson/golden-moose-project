@@ -94,19 +94,23 @@ a:link {
 
 /* About page */
 @media (min-width:800px) {
+    .contact-hidden {
+        display: none;
+    }
+
     .about-button {
         cursor: default;
     }
 
-.accordion {
-    font-family: Bradley Hand, cursive;
-    font-size:32pt;
-    text-align: center;
-    color:#215419;
-    font-weight: bolder;
-    background-color: white;
-    border: none;
-}
+    .accordion {
+        font-family: Bradley Hand, cursive;
+        font-size:32pt;
+        text-align: center;
+        color:#215419;
+        font-weight: bolder;
+        background-color: white;
+        border: none;
+    }
     .about-button:hover {
         border: none;
     }
