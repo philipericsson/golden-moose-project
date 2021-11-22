@@ -104,6 +104,10 @@ a:link {
     border: none;
 }
 
+.person {
+    margin: 10px;
+}
+
 .first-row {
   display: flex;
   flex-direction: row;
