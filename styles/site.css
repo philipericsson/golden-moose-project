@@ -481,6 +481,12 @@ button:hover {
   margin: 50px;
 }
 
+@media (max-width:850px) {
+  .container1index {
+    flex-direction: column;
+  }
+}
+
 /* Carousel Interactivity */
 .arrow {
   border: solid grey;
