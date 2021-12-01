@@ -1015,41 +1015,70 @@ TODO
 ### User 1 - Testing Notes (Final Submission)
 > When conducting user testing, you should take notes during the test. Place your notes here.
 
-TODO
-
+1. nav bar, click on “about”, found mission on top of the page, and the vision right down the mission
+2. nav bar, click on "projects", found the four projects
+3. go to "gallery" section, see the second section "tree planting events", go through the gallery, found the image (advice: need to resize or change the images)
+4. nav bar, click on "project" section, find the page for Tree... Project, but the information was about IT... project, found information about the Tree... project under the "how" section for IT... project (need to correct the error!)
+5. about section, go to our people section, find the founder, scroll down the page, find the WhatsApp info in the "contact us" section
 
 ### User 1 (Final Submission)
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-TODO
-
+Jessica comes from Shanghai, China. She is a sophomore at Cornell University majoring in Information Science.
+Jessica is actively involved in extracurricular activities that sometimes require her to do research on NGOs.
 
 2. Does the user belong to your audience of the site? (Yes / No)
 > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-TODO
+Yes, Jessica belongs to the audience of our site. Jessica can be a potential partner of our website since the organization she's in has connection with NGOs.
 
 
 ### User 1 Results (Final Submission)
 > Report the results of your user's test. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
 
-Task: TODO: copy task here
+Task: Find the mission and vision of CASL Trust.
 - **Did you evaluate the desktop or mobile design?**
-  - Pick one: desktop/mobile
+    - desktop
 - **How did the user do? Did they meet your expectation?**
-  - TODO
+    - The user found the information very quickly
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
-  - TODO
+    - No issue found
 - **Your reflections about the user’s performance to the task**
-  - TODO
+    - The subtitles in the About section helped the user immediately see the information she was looking for. Grouping info under subtitles can be a good to organize content.
 - **Re-design choices**
-  - TODO
+    - No re-design needed
 - **Additional Notes**
-  - TODO: Justify your decisions; additional notes.
+    - /
 
-TODO...
+Task: Find the four projects of CASL Trust. What are they?
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    - The user immediately found the information
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - No issue found
+- **Your reflections about the user’s performance to the task**
+    - The title "Projects" on the navigation bar seems to have helped her a lot in finding the information. A clear navigation bar plays an important in helping users navigate around the site.
+- **Re-design choices**
+    - No re-design needed
+- **Additional Notes**
+    - /
+
+Task: Find images of the Tree Planting event. Specially, find the image of the Minister of Environment planting trees.
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    - It took the user a while to go through the images in the gallery. The user met my expectation.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The images are not of the same size, sometimes the user needs to scroll up or down to see the image displayed.
+- **Your reflections about the user’s performance to the task**
+    - The gallery should be fixed to improve user experience. Users shouldn't need to scroll when viewing the images in a gallery.
+- **Re-design choices**
+    - Replace the vertical images with horizontal ones to make them the same size.
+- **Additional Notes**
+    - This design can make images switch smoothly when users click to view different images.
 
 
 ### User 2 - Testing Notes (Final Submission)
