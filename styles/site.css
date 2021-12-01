@@ -424,6 +424,10 @@ button:hover {
 }
 
 @media (min-width:800px){
+    figcaption {
+        font-size: 14pt;
+    }
+
     .button {
         background-color: white;
         margin: 6px;

@@ -1180,11 +1180,11 @@ Task: For project "Tree Today Forest Tomorrow", find information on how the proj
 - **Did you evaluate the desktop or mobile design?**
     - desktop
 - **How did the user do? Did they meet your expectation?**
-    -
+    - The user navigated to the project page and quickly found the information.
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
-    -
+    - No issue found.
 - **Your reflections about the user’s performance to the task**
-    -
+    - The interactive tab design can help users find info more quickly. In this task, it allowed the user to click on the project she wanted to see instead of scrolling down the page.
 - **Re-design choices**
     - No re-design needed
 - **Additional Notes**
@@ -1194,11 +1194,11 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
 - **Did you evaluate the desktop or mobile design?**
     - desktop
 - **How did the user do? Did they meet your expectation?**
-    -
+    - It took the user some time to find the information because she needed to scroll down the about page.
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
-    -
+    - No issue found
 - **Your reflections about the user’s performance to the task**
-    -
+    - The user said that the placement of the people and the contact information are quite intuitive, and she has seen similar designs on other websites. Placing information in the "intuitive" position can help users find the info more easily.
 - **Re-design choices**
     - No re-design needed
 - **Additional Notes**
