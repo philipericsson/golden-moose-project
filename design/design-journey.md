@@ -1381,11 +1381,14 @@ TODO...
 ## Final Notes to the Graders (Final Submission)
 > 1. Give us three specific strengths of your site that sets it apart from the previous website of the client (if applicable) and/or from other websites. Think of this as your chance to argue for the things you did really well.
 
-TODO
+1. Professional color scheme.
+2. Reasonable content organization.
+3. Interactivity design.
 
 > 2. Tell us what you, as a team, learned while working on this project.
 
-TODO
+1. Plan ahead and stick to internal deadlines.
+2. Communicate with team members.
 
 > 3. Tell us anything else you need us to know for when we're looking at the project.
 
