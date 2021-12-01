@@ -1124,12 +1124,7 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
 Cindy comes from Los Angeles. She is a sophomore at Cornell majoring in Statistics and Applied Economics and Management.
-<<<<<<< HEAD
 Cindy has done online research on Ithaca local organizations.
-=======
-Cindy is involved in a few
->>>>>>> 63c32221849b208e7f77ab6d6c6808f549212c40
-
 
 2. Does the user belong to your audience of the site? (Yes / No)
 > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
@@ -1139,21 +1134,75 @@ Cindy does not completely belong to the audience of the site since she has not v
 ### User 2 Results (Final Submission)
 > Report the results of your user's evaluation. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
 
-Task: TODO: copy task here
+Task: Find the mission and vision of CASL Trust.
 - **Did you evaluate the desktop or mobile design?**
-  - Pick one: desktop/mobile
+    - desktop
 - **How did the user do? Did they meet your expectation?**
-  - TODO
+    - 
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
-  - TODO
+    - No issue found
 - **Your reflections about the user’s performance to the task**
-  - TODO
+    -
 - **Re-design choices**
-  - TODO
+    - No re-design needed
 - **Additional Notes**
-  - TODO: Justify your decisions; additional notes.
+    - /
 
-TODO...
+Task: Find the four projects of CASL Trust. What are they?
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    -
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - No issue found
+- **Your reflections about the user’s performance to the task**
+    -
+- **Re-design choices**
+    - No re-design needed
+- **Additional Notes**
+    - /
+
+Task: Find images of the Tree Planting event. Specially, find the image of the Minister of Environment planting trees.
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    -
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    -
+- **Your reflections about the user’s performance to the task**
+    -
+- **Re-design choices**
+    -
+- **Additional Notes**
+    -
+
+Task: For project "Tree Today Forest Tomorrow", find information on how the project helps the community.
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    -
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    -
+- **Your reflections about the user’s performance to the task**
+    -
+- **Re-design choices**
+    - No re-design needed
+- **Additional Notes**
+    - /
+
+Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach CASL Trust online?
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    -
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    -
+- **Your reflections about the user’s performance to the task**
+    -
+- **Re-design choices**
+    - No re-design needed
+- **Additional Notes**
+    - /
 
 
 ### User 3 - Testing Notes (Final Submission)
