@@ -104,7 +104,7 @@ a:link {
 
     .accordion {
         font-family: Bradley Hand, cursive;
-        font-size:32pt;
+        font-size:36pt;
         text-align: center;
         color:#215419;
         font-weight: bolder;
@@ -135,14 +135,8 @@ a:link {
   display: flex;
   flex-direction: row;
   text-align: center;
-  margin: 50px;
-}
-
-.mission {
-  width: 30%;
-  position: relative;
-  bottom: 30px;
-  right: 20px;
+  margin: 125px;
+  margin-right: 100px;
 }
 
 .mission-p {
@@ -151,30 +145,24 @@ a:link {
   margin-right: auto;
   line-height: 1.75em;
   font-size: 100%;
-  width: 50%;
+  width: 65%;
 }
 
 .second-row {
+  margin: 125px;
   display: flex;
   flex-direction: row-reverse;
   text-align: center;
-  margin-top: 75px;
-}
-
-.vision {
-  width: 30%;
-  position: relative;
-  bottom: 30px;
-  right: 20px;
+  margin-right: 200px;
 }
 
 .vision-p {
-  text-align: center;
   margin-left: auto;
   margin-right: auto;
+  text-align: center;
   line-height: 1.75em;
   font-size: 100%;
-  width: 50%;
+  width: 65%;
 }
 
 .third-row {
@@ -183,32 +171,54 @@ a:link {
 
 .third-row h2 {
   text-align: center;
-  margin-left: auto;
-  margin-right: auto;
 }
 
-.third-row .people p {
+.people p {
   text-align: center;
   margin-left: auto;
   margin-right: auto;
   line-height: 1.5em;
-  font-size: 12pt;
+  letter-spacing: 0.03em;
+  font-size: 10pt;
   width: 90%;
 }
 
 .people {
   display: flex;
   flex-direction: row;
-  text-align: center;
+  /* margin: 10px; */
   margin-top: 50px;
 }
 
 .people h2 {
-  font-size: 20px;
+  font-size: 16pt;
+}
+
+.person2 {
+  margin-right: 30px;
+}
+
+.person1 p {
+  width: 80%;
+}
+
+.person4 {
+  margin-left: 20px;
+}
+
+.person5 p {
+  width: 80%;
+}
+
+.people h4 {
+  font-size: 12pt;
+  font-style: italic;
+  color: #1e3d23;
+  margin-top: -10px;
 }
 
 .fourth-row {
-  margin-top: 50px;
+  margin-top: 100px;
 }
 
 .volunteers {
@@ -228,11 +238,14 @@ a:link {
 }
 
 .fifth-row {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.contact {
   display: flex;
   flex-direction: row;
   justify-content: space-around;
-  text-align: center;
-  margin: 50px;
 }
 
 .portrait {
@@ -242,6 +255,10 @@ a:link {
   height: 175px;
   margin-left: auto;
   margin-right: auto;
+  border: solid;
+  border-width: 3px;
+  color: #e0e0e0;
+
 }
 
 @media (max-width: 800px) {
@@ -299,6 +316,8 @@ a:link {
 
   .second-row {
     display: inline;
+    margin-right: auto;
+    margin: auto;
   }
 
   .vision-p {
@@ -311,10 +330,18 @@ a:link {
 
   .people {
     display: inline;
+    margin: auto;
   }
 
   .people h2 {
-    font-size: 20px;
+    font-size: 20pt;
+  }
+
+  .people h4 {
+    font-size: 13pt;
+    font-style: italic;
+    margin-top: -10px;
+    color: #1e3d23;
   }
 
   .fourth-row {
@@ -334,6 +361,10 @@ a:link {
   .fifth-row {
     display: inline;
     margin: auto;
+  }
+
+  .contact {
+    display: inline
   }
 
   .portrait {
