@@ -1112,15 +1112,19 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
 ### User 2 - Testing Notes (Final Submission)
 > When conducting user testing, you should take notes during the test. Place your notes here.
 
-TODO
-
+1. scroll down home page, find 'mission', click on 'learn our projects', navigate to about page, found vision
+2. click on nav bar 'projects', found the four projects
+3. click on gallery, found the tree planting gallery, click through the images, read the caption to find the image
+4. click on 'tree...', find the info under 'how' section
+5. click on about page, scroll down, found info, found whatsapp contact info
 
 ### User 2 (Final Submission)
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-TODO
+Cindy comes from Los Angeles. She is a sophomore at Cornell majoring in Statistics and Applied Economics and Management.
+Cindy is involved in a few 
 
 
 2. Does the user belong to your audience of the site? (Yes / No)
