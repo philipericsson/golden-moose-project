@@ -586,55 +586,70 @@ button:hover {
 
 
 /* project page */
-.box{
-  display: flex;
-  flex-direction: row;
-}
 
-.tab-design {
-    cursor: pointer;
-    background-color: #fff;
-    border-bottom: solid 1px #212121;
-    padding: 30px;
-    transition: background-color 0.5s ease;
-    flex: 1;
-    font-family: Bradley Hand, cursive;
-}
+@media (min-width:800px) {
+  #project-desktop{
+    display: block;
+    }
+  #project-mobile{
+    display: none;
+    }
+  .box{
+    display: flex;
+    flex-direction: row;
+  }
 
-.tab-design:hover {
+  .tab-design {
+      cursor: pointer;
+      background-color: #fff;
+      border-bottom: solid 1px #212121;
+      padding: 30px;
+      transition: background-color 0.5s ease;
+      flex: 1;
+      font-family: Bradley Hand, cursive;
+  }
+
+  .tab-design:hover {
+      background-color: #571e0c;
+      border-bottom: solid 1px #ff9800;
+  }
+
+  .tab-design:hover h2{
+    color: white;
+  }
+
+  .tab-design:hover p{
+    color: white;
+  }
+
+  .tab{
+    display: flex;
+    flex-basis: 0;
+  }
+
+  .selected{
     background-color: #571e0c;
-    border-bottom: solid 1px #ff9800;
-}
+    color: white;
+  }
 
-.tab-design:hover h2{
-  color: white;
-}
+  .project-column{
+    padding: 20px;
+  }
 
-.tab-design:hover p{
-  color: white;
-}
-
-.tab{
-  display: flex;
-  flex-basis: 0;
-}
-
-.selected{
-  background-color: #571e0c;
-  color: white;
-}
-
-.project-column{
-  padding: 20px;
-}
-
-.project-page{
-  display: flex;
-  flex-direction: column;
+  .project-page{
+    display: flex;
+    flex-direction: column;
+  }
 }
 
 
-@media (max-width:800px){
+@media (max-width:800px min-width: 600px){
+  #project-desktop{
+    display: block;
+    }
+  #project-mobile{
+    display: none;
+    }
   .tab{
     flex-direction: column;
   }
@@ -649,4 +664,22 @@ button:hover {
   .project-column{
     padding: 0px;
   }
+}
+
+@media (max-width: 600px){
+  #project-desktop{
+    display: none;
+    }
+  #project-mobile{
+    display: block;
+    }
+  .mobile-project-text {
+    width: auto;
+  }
+  .project-tab {
+    display: inline;
+    margin: auto;s
+    text-align: left;
+  }
+
 }

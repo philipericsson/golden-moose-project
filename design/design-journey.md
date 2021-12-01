@@ -987,11 +987,75 @@ We had a meeting scheduled with both Respect (our client) and Yue (our "advisor"
 > Use the FireFox screenshot feature to take screenshots of the entire page.
 
 **Mobile Screenshots:**
-TODO
+
+*Home Page*
+![Mobile_Home_1](/design/images/pre-screenshots/Pre_Mobile_Home_1.png)
+
+![Mobile_Home_2](/design/images/pre-screenshots/Pre_Mobile_Home_2.png)
+
+*About Page*
+
+![Mobile_About_1](/design/images/pre-screenshots/Pre_Mobile_About_1.png)
+
+![Mobile_About_2](/design/images/pre-screenshots/Pre_Mobile_About_2.png)
+
+![Mobile_About_3](/design/images/pre-screenshots/Pre_Mobile_About_3.png)
+
+![Mobile_About_4](/design/images/pre-screenshots/Pre_Mobile_About_4.png)
+
+
+*Project Page*
+
+![Mobile_Project](/design/images/pre-screenshots/Pre_Mobile_Project.png)
+
+*Gallery Page*
+
+![Mobile_Gallery_1](/design/images/pre-screenshots/Pre_Mobile_Gallery_1.png)
+
+![Mobile_Gallery_2](/design/images/pre-screenshots/Pre_Mobile_Gallery_2.png)
 
 
 **Desktop Screenshots:**
-TODO
+
+
+*Home Page*
+
+![Desktop_Home_1](/design/images/pre-screenshots/Pre_Desktop_Home_1.png)
+
+![Desktop_Home_2](/design/images/pre-screenshots/Pre_Desktop_Home_2.png)
+
+![Desktop_Home_3](/design/images/pre-screenshots/Pre_Desktop_Home_3.png)
+
+
+*About Page*
+
+![Desktop_About_1](/design/images/pre-screenshots/Pre_Desktop_About_1.png)
+
+![Desktop_About_2](/design/images/pre-screenshots/Pre_Desktop_About_2.png)
+
+![Desktop_About_3](/design/images/pre-screenshots/Pre_Desktop_About_3.png)
+
+![Desktop_About_4](/design/images/pre-screenshots/Pre_Desktop_About_4.png)
+
+
+*Project Page*
+
+![Desktop_Project_1](/design/images/pre-screenshots/Pre_Desktop_Project_1.png)
+
+![Desktop_Project_2](/design/images/pre-screenshots/Pre_Desktop_Project_2.png)
+
+![Desktop_Project_3](/design/images/pre-screenshots/Pre_Desktop_Project_3.png)
+
+![Desktop_Project_4](/design/images/pre-screenshots/Pre_Desktop_Project_4.png)
+
+*Gallery Page*
+
+![Desktop_Gallery_1](/design/images/pre-screenshots/Pre_Desktop_Gallery_1.png)
+
+![Desktop_Gallery_2](/design/images/pre-screenshots/Pre_Desktop_Gallery_2.png)
+
+![Desktop_Gallery_3](/design/images/pre-screenshots/Pre_Desktop_Gallery_3.png)
+
 
 
 ## User Testing (Final Submission)
@@ -1334,7 +1398,50 @@ Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reac
 ### User 4 - Testing Notes (Final Submission)
 > When conducting user testing, you should take notes during the test. Place your notes here.
 
-TODO
+Task 1:
+
+- Found mission on home page
+
+- confused by the description
+
+- move to about page
+
+- found both mission and vision
+
+Task 2:
+
+- click on the "project" page
+
+- scroll back and forth to browse different Projects
+
+Task 3:
+
+- click on the gallery pages
+
+- scroll down to find the right gallery
+
+- click on the preview images to browse
+
+- found the right image at the 5th attempt
+
+Task 4:
+
+- click on the project pages
+
+- click on the corresponding title of the projects
+
+
+Task 5:
+
+- click on the about page
+
+- click on the people tab
+
+- scroll down and look confused
+
+- found the contact us tab
+
+- found the contact information
 
 
 ### User 4 (Final Submission)
@@ -1342,33 +1449,87 @@ TODO
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-TODO
+My user is Zoya. She was born in India and raised in Mombasa, Kenya. She graduated from college in 2021 with a degree in Development Sociology. She's currently working for a NGO that aims to help rural farmers in Kenya. Part of her job involves
 
 
 2. Does the user belong to your audience of the site? (Yes / No)
 > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-TODO
+Yes, she represents a potential collaborator of CASL Trust.
 
 
 ### User 4 Results (Final Submission)
 > Report the results of your user's evaluation. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
 
-Task: TODO: copy task here
+Task 1: Find the mission and vision of CASL Trust.
 - **Did you evaluate the desktop or mobile design?**
-  - Pick one: desktop/mobile
+    - mobile
 - **How did the user do? Did they meet your expectation?**
-  - TODO
+    - The user met my expectation. The user immediately pointed out that a short mission statement is on the "home page." Afterwards, the user decided to click on the "about" page. Later, the user immediately click on "Our Mission" and "Our Vision," as they are visible to her upon clicking on the "about" page.
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
-  - TODO
+    - The user found it easy to find the information. However, she did express that she wasn't sure if the mission statement on the "home" page is all we have. She suspected that it's just a summary of the mission statement, which led her to further explore the "about" page.
 - **Your reflections about the user’s performance to the task**
-  - TODO
+    - She did pretty well on this task. However, it might be worth noting on the mission statement on the "home" page that we have a longer version of the "mission statement" on the "about" page.
 - **Re-design choices**
-  - TODO
+    - We may want to add a note next to the short mission statement on the "home" page that we have a longer version of the mission statement on the "about" page.
 - **Additional Notes**
-  - TODO: Justify your decisions; additional notes.
+    - N/A
 
-TODO...
+Task 2: Find the four projects of CASL Trust. What are they?
+- **Did you evaluate the desktop or mobile design?**
+    - mobile
+- **How did the user do? Did they meet your expectation?**
+    - The user did an ok job and didn't quite meet my expectations for this task. They were successful in that they immediately clicked on "projects" and checked out the four projects. However, once they clicked on the projects, they found it hard to navigate between the different projects, as they had to scroll all the way to the top of the page to switch to another project.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The user was annoyed at the fact that they had to scroll all the way to the top of the page to switch to another project.
+- **Your reflections about the user’s performance to the task**
+    - I think this is a very urgent issue to address. We should consider how we can move it easier for the visitors to move between different projects on a mobile screen.
+- **Re-design choices**
+    - To enhance the user experience, we should transform the mobile version of the "project" page from one using *tabs* to one using *accordion*. This design will display the content of each project directly under the button of each project, making it easier to browse on a mobile device.
+- **Additional Notes**
+    - N/A
+
+Task 3: Find images of the Tree Planting event. Specially, find the image of the Minister of Environment planting trees.
+- **Did you evaluate the desktop or mobile design?**
+    - mobile
+- **How did the user do? Did they meet your expectation?**
+    - The user did pretty well on this task. They immediately decided to click on "gallery," and they were successfully in scrolling down to the section of the Tree Planting event. They clicked through the images from left to right and found the 5th image to be the one we're asking for.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The user had a fine experience navigating the page. While they were able to locate the gallery fairly easily, they found it slightly hard to see the preview images.
+- **Your reflections about the user’s performance to the task**
+    - While I think we can consider enlarging preview images, doing so will also make it impossible for the user to browse through all the images at once on the mobile device. Therefore, I do not think we should make changes to the size of the preview images.
+- **Re-design choices**
+    - No re-design is necessary.
+- **Additional Notes**
+    - N/A
+
+Task 4: For project "Tree Today Forest Tomorrow", find information on how the project helps the community.
+- **Did you evaluate the desktop or mobile design?**
+    - mobile
+- **How did the user do? Did they meet your expectation?**
+    - The user did really well this task. Overall, she met my expectation.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The user was able to find the correct page and navigate to the specific project.
+- **Your reflections about the user’s performance to the task**
+    - Based on her decisions and actions, I'm confident that the information contained under each project is informative and communicates the proper information to the audience.
+- **Re-design choices**
+    - No design changes are necessary.
+- **Additional Notes**
+    - N/A
+
+Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reach CASL Trust online?
+- **Did you evaluate the desktop or mobile design?**
+    - mobile
+- **How did the user do? Did they meet your expectation?**
+    - The user did an ok job at completing this task. She immediately sensed that such information will be on the "about" page. Once she's on the "about" page, she clicked on "our people" to find the information about the founder. Once she's there, she realized that she can't really find the contact information of the founder. It took her a while to click on the "contact us" tab on the page to find such information.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The user did a pretty good job navigating to the founder coordinator. However, she was confused that she had to navigate to a completely different section for the contact information, as she assumed that those information are provided alongside one another.
+- **Your reflections about the user’s performance to the task**
+    - While the user did expressed their confusion surrounding the disjoint between the people and their contact information, as the stakeholders do not wish to provide their individual contact information, I think we should still retain the "contact us" page to include the organization-wide contact information.
+- **Re-design choices**
+    - No re-design necessary.
+- **Additional Notes**
+    - N/A
 
 
 ## Changes Based on User Testing (Final Submission)
@@ -1377,18 +1538,18 @@ TODO...
 1. Replace the vertical images in the two galleries with horizontal ones to make them the same size.
 2. Switch the content under project "Tree..." and "IT...".
 3. Increase the font size of the figure captions in the two galleries.
+4. Add a note on the "home" page to indicate that the full mission statement is on the "about" page.
+5. Transform the "tabs" on the mobile version of the "project" page into "accordions" so that the content for each project is readily displayed under the button for each project.
+
 
 ## Final Notes to the Graders (Final Submission)
 > 1. Give us three specific strengths of your site that sets it apart from the previous website of the client (if applicable) and/or from other websites. Think of this as your chance to argue for the things you did really well.
 
-1. Professional color scheme.
-2. Reasonable content organization.
-3. Interactivity design.
+TODO
 
 > 2. Tell us what you, as a team, learned while working on this project.
 
-1. Plan ahead and stick to internal deadlines.
-2. Communicate with team members.
+TODO
 
 > 3. Tell us anything else you need us to know for when we're looking at the project.
 
