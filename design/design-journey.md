@@ -1138,11 +1138,11 @@ Task: Find the mission and vision of CASL Trust.
 - **Did you evaluate the desktop or mobile design?**
     - desktop
 - **How did the user do? Did they meet your expectation?**
-    - 
+    - The user found the mission on the home page, clicked on the "learn about casl trust" link to navigate to about page and found the vision. The user met my expectation.
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
     - No issue found
 - **Your reflections about the user’s performance to the task**
-    -
+    - Placing links to other pages on the home page can help users navigate around the site more easily if it's their first time using the site.
 - **Re-design choices**
     - No re-design needed
 - **Additional Notes**
@@ -1152,11 +1152,11 @@ Task: Find the four projects of CASL Trust. What are they?
 - **Did you evaluate the desktop or mobile design?**
     - desktop
 - **How did the user do? Did they meet your expectation?**
-    -
+    - The user found the information very quickly on the Projects page. The user met my expectation.
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
     - No issue found
 - **Your reflections about the user’s performance to the task**
-    -
+    - The corect naming for the links on navigation bar helped the user immediately know which page to go to.
 - **Re-design choices**
     - No re-design needed
 - **Additional Notes**
@@ -1166,15 +1166,15 @@ Task: Find images of the Tree Planting event. Specially, find the image of the M
 - **Did you evaluate the desktop or mobile design?**
     - desktop
 - **How did the user do? Did they meet your expectation?**
-    -
+    - The user navigated to the gallery page, found the tree planting event gallery, spent some time going through the images and found the image. It took her a little longer than I thought.
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
-    -
+    - The user said that at first she didn't notice the figure captions.
 - **Your reflections about the user’s performance to the task**
-    -
+    - The choice of font size can affect the usability of a website. Small font sizes may make it difficult for users to notice the content.
 - **Re-design choices**
-    -
+    - Increase the font size of the figure captions in the two galleries.
 - **Additional Notes**
-    -
+    - Increasing the font size can make the captions more obvious to users.
 
 Task: For project "Tree Today Forest Tomorrow", find information on how the project helps the community.
 - **Did you evaluate the desktop or mobile design?**
@@ -1205,13 +1205,6 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
     - /
 
 
-### User 3 - Testing Notes (Final Submission)
-> When conducting user testing, you should take notes during the test. Place your notes here.
-
-TODO
-
-
-### User 3 (Final Submission)
 ### User 3 - Testing Notes (Final Submission)
 
 Task 1:
@@ -1383,7 +1376,7 @@ TODO...
 
 1. Replace the vertical images in the two galleries with horizontal ones to make them the same size.
 2. Switch the content under project "Tree..." and "IT...".
-
+3. Increase the font size of the figure captions in the two galleries.
 
 ## Final Notes to the Graders (Final Submission)
 > 1. Give us three specific strengths of your site that sets it apart from the previous website of the client (if applicable) and/or from other websites. Think of this as your chance to argue for the things you did really well.
