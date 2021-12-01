@@ -178,6 +178,7 @@ a:link {
   margin-left: auto;
   margin-right: auto;
   line-height: 1.5em;
+  letter-spacing: 0.03em;
   font-size: 10pt;
   width: 90%;
 }
@@ -185,7 +186,7 @@ a:link {
 .people {
   display: flex;
   flex-direction: row;
-  margin: 10px;
+  /* margin: 10px; */
   margin-top: 50px;
 }
 
@@ -193,13 +194,27 @@ a:link {
   font-size: 16pt;
 }
 
-.person4 h4 {
-  width: 100%;
+.person2 {
+  margin-right: 30px;
+}
+
+.person1 p {
+  width: 80%;
+}
+
+.person4 {
+  margin-left: 20px;
+}
+
+.person5 p {
+  width: 80%;
 }
 
 .people h4 {
-  font-size: 15pt;
+  font-size: 12pt;
   font-style: italic;
+  color: #1e3d23;
+  margin-top: -10px;
 }
 
 .fourth-row {
