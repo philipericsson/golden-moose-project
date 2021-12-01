@@ -1124,14 +1124,13 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
 Cindy comes from Los Angeles. She is a sophomore at Cornell majoring in Statistics and Applied Economics and Management.
-Cindy is involved in a few 
+Cindy has done online research on Ithaca local organizations.
 
 
 2. Does the user belong to your audience of the site? (Yes / No)
 > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-TODO
-
+Cindy does not completely belong to the audience of the site since she has not visited NGO websites often, however she has the experience of getting to know an organization through their website, which makes her a potential audience of the website.
 
 ### User 2 Results (Final Submission)
 > Report the results of your user's evaluation. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
