@@ -1080,6 +1080,34 @@ Task: Find images of the Tree Planting event. Specially, find the image of the M
 - **Additional Notes**
     - This design can make images switch smoothly when users click to view different images.
 
+Task: For project "Tree Today Forest Tomorrow", find information on how the project helps the community.
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    - The user found the project section immediately, but because of the wrong placement of information it took her some time to find the info.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The information under project "Tree..." and "IT..." should be switched.
+- **Your reflections about the user’s performance to the task**
+    - The design and the organization of content have no issue; however, we should go through the website carefully ourselves before giving it to users to avoid such obvious mistakes.
+- **Re-design choices**
+    - Switch the content under project "Tree..." and "IT...".
+- **Additional Notes**
+    - /
+
+Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach CASL Trust online?
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    - The user navigated to the correct section quickly, scrolled down, and found the information.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - No issue found
+- **Your reflections about the user’s performance to the task**
+    - When designing the site, we thought that people/contact information is often placed in the "About" section for organization websites, so we designed a similar information structure. Using a familiar design can improve user experience.
+- **Re-design choices**
+    - No re-design needed
+- **Additional Notes**
+    - /
+
 
 ### User 2 - Testing Notes (Final Submission)
 > When conducting user testing, you should take notes during the test. Place your notes here.
@@ -1204,7 +1232,8 @@ TODO...
 ## Changes Based on User Testing (Final Submission)
 > What changes did you make to your design based on user testing?
 
-TODO
+1. Replace the vertical images in the two galleries with horizontal ones to make them the same size.
+2. Switch the content under project "Tree..." and "IT...".
 
 
 ## Final Notes to the Graders (Final Submission)
