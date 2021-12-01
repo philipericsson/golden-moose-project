@@ -1124,7 +1124,11 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
 Cindy comes from Los Angeles. She is a sophomore at Cornell majoring in Statistics and Applied Economics and Management.
+<<<<<<< HEAD
 Cindy has done online research on Ithaca local organizations.
+=======
+Cindy is involved in a few
+>>>>>>> 63c32221849b208e7f77ab6d6c6808f549212c40
 
 
 2. Does the user belong to your audience of the site? (Yes / No)
@@ -1159,38 +1163,131 @@ TODO
 
 
 ### User 3 (Final Submission)
-> Using your notes from above, describe your user by answering the questions below.
+### User 3 - Testing Notes (Final Submission)
+
+Task 1:
+- He is on the homepage and he scrolls down and finds the mission on the left hand side of the page
+- He looks to the right and sees the founder’s word
+- He goes to the about page and found the vision in the middle of the page
+- He is unsure, but the text is far right so he contemplated whether that was the vision or the mission
+
+Task 2:
+- He noticed four different tabs, and he lists out the different projects
+- He begins clicking the tabs and notices the different subheadings
+- He questions what “How?” is and what it means
+  - Feels like the subtitles are not detailed enough
+
+Task 3:
+- He navigates to the homepage and sees a group of men in the carousel
+- He is unsure of the image on the homepage and he sees a man with a plant but is unsure if that is the image
+- He navigates to the gallery and he scrolls down and finds images, he reads the captions
+  - He sees the tree planting event caption and he feels like this is the image
+  - Throughout navigating the page, he seems unsure and questions if he has found the correct image
+
+Task 4:
+- He came across it before in the projects tab
+  - He instantly finds the correct project and clicks on it
+    - He looks underneath the subtitle “How?”
+    - Emphasis on putting solutions out on the web
+    - Spreading the word on what is going on; sharing digital solutions
+  - He is able to quickly find the information and he knows how to interact with the projects on the project page of the website
+
+Task 5:
+- He scrolls down the homepage and looks at the mission
+  - He was unsuccessful
+  - Then he finds a button to learn more about CASL Trust which prompts him to the mission page
+  - He seems images of people and navigates to founder coordinator; His name is Respect Musiywa
+  - Thinks it is in a logical place because the page contains information about the mission and the people
+    - Makes sense that he is the first person for the people that work within the organization since he is the founder of the organization
+    - Images in the carousel are not the same size; negatively affects usability
+- On the homepage, he doesnt find anything about contact information so he goes to learn more about CASL Trust
+- He scrolls to the bottom of the page and finds Contact Us
+- Usually, he thinks that part would be on the bottom of the homepage, and it wasn’t difficult to locate the Contacts but it was in an unusual place to him  
+
+
+### User 3 (Final Submission)
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-TODO
+My user's name is Cesar Cisneros. He is from Maryland and he is an Information Science student at Cornell University. He has experience working at an NGO. He has tendency to second-guess himself. He is very decisive with his actions.
 
 
-2. Does the user belong to your audience of the site? (Yes / No)
-> If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
+2. Does the user belong to your audience of the site? Somewhat)
 
-TODO
-
+The user somewhat fits into the audience since he has experience with a Nonprofit organization. Although he does not directly fit into the user audience of potential collaborators and beneficiaries, I think he offers a unique perspective on how information on the website could be conveyed to that audience.
 
 ### User 3 Results (Final Submission)
 > Report the results of your user's evaluation. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
 
-Task: TODO: copy task here
+Task 1: Find the mission and vision of CASL Trust.
 - **Did you evaluate the desktop or mobile design?**
-  - Pick one: desktop/mobile
+    - desktop
 - **How did the user do? Did they meet your expectation?**
-  - TODO
+    - The user did not meet my expectation since he had trouble locating the vision on the mission page.
 - **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
-  - TODO
+    - The user had an issue finding out which text on the About page was the vision since the text was off to the side. It seemed a little unclear for the user.
 - **Your reflections about the user’s performance to the task**
-  - TODO
+    - Overall the user did okay performing the task. They were able to locate the mission on both the homepage and the about page but had trouble with the vision.
 - **Re-design choices**
-  - TODO
+    - I may need to redesign the about page so that the "About" subtitle is closer to the text so that it looks like there is some correlation between both pieces of information.
 - **Additional Notes**
-  - TODO: Justify your decisions; additional notes.
+    - N/A
 
-TODO...
+Task 2: Find the four projects of CASL Trust. What are they?
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    - The user did pretty well and met my expectations for this task.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The user was able to navigate to the proper page and find the name of the four projects of CASL Trust. However, he was a bit confused about what the subtitles for each of the projects meant like "How?" and "Why?"
+- **Your reflections about the user’s performance to the task**
+    - The user performed the task really well and was able to find the information that he was asked to.
+- **Re-design choices**
+    - No re-design is necessary.
+- **Additional Notes**
+    - N/A
 
+Task 3: Find images of the Tree Planting event. Specially, find the image of the Minister of Environment planting trees.
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    - The user did not so well on this task and he didn't meet my expectations at all.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The user had a difficult time navigating to the correct image. He questions whether he has found the right image since a lot of images contain people and plants.
+- **Your reflections about the user’s performance to the task**
+    - The title for the galleries should be emphasized more. He ended up guessing more than finding information to guide him to the right image.
+- **Re-design choices**
+    - We may want to emphasize the title of the galleries more since they blend in with other text and are smaller text compared to other text on the page.
+- **Additional Notes**
+    - N/A
+
+Task 4: For project "Tree Today Forest Tomorrow", find information on how the project helps the community.
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    - The user did really well this task. Overall, he met my expectation.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The user was able to find the correct page and navigate to the designated project. He was able to learn more about the project's impact on its target community by interacting with the projects on the page.  
+- **Your reflections about the user’s performance to the task**
+    - Overall, the user's performance on the task tells us that the information contained under each project is informative and communicates the proper information to the audience.
+- **Re-design choices**
+    - No design changes are necessary.
+- **Additional Notes**
+    - N/A
+
+Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reach CASL Trust online?
+- **Did you evaluate the desktop or mobile design?**
+    - desktop
+- **How did the user do? Did they meet your expectation?**
+    - The user did an okay job at completing this task.
+- **User’s reaction / feedback to the design** (e.g., specific problems or issues found in the tasks)
+    - The user did a good job navigating to the founder coordinator, but he struggled a little more with finding the contact section on the website. He assumed that it would be on the footer of the website (which we don't have).
+- **Your reflections about the user’s performance to the task**
+    - Though the user suggested that contact information is usually at the footer or the bottom of the homepage, we have ours placed in the About section which may confuse the user because there is no real indication that contact information should be there.
+- **Re-design choices**
+    - No re-design necessary.
+- **Additional Notes**
+    - N/A
 
 ### User 4 - Testing Notes (Final Submission)
 > When conducting user testing, you should take notes during the test. Place your notes here.
