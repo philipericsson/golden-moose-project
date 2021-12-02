@@ -7,9 +7,9 @@
 **Everything, including images, must be visible in Markdown Preview.** If it's not visible in Markdown Preview, then we won't grade it. We won't give you partial credit either. This is your warning.
 
 
-# Client (Milestone 1)
+# Client
 
-## Client Questionnaire (Milestone 1)
+## Client Questionnaire
 
 1. Describe your organization and its purpose.
 
@@ -60,7 +60,7 @@
     His current site is not interactive. He does not think his current site gives its visitors all the information they need or the support they need.
 
 
-## Client Description (Milestone 1)
+## Client Description
 > Tell us about your client. Who is your client?
 > Explain why your client meets the client rules in the project requirements.
 
@@ -69,7 +69,7 @@ Our client is CASL Trust, a community-based not-for-profit organization in Zimba
 CASL Trust meets the client rules in the project requirements. First of all, it is an organization that is in need of a new website. Secondly, no team member on our team is a member of CASL Trust. Thirdly, no team member has a close relationship with our client.
 
 
-## Client Website (Milestone 1)
+## Client Website
 > Tell us about the website that your client wants. Tell us the purpose of the website and what it is all about.
 > NOTE: **If you are redesigning an existing website, give us the current URL and some screenshots of the current site.** (FireFox makes it easy to take a full screenshot of a page.) Tell us how you plan to update the site in a significant way that meets the project's requirements.
 
@@ -98,7 +98,7 @@ Below are the screenshots from the current website:
 ![CASL Contact Us](/design/images/CASL-ContactUs.png)
 
 
-## Client Website Scope (Milestone 1)
+## Client Website Scope
 > Your project should be ambitious, but not too large. A good rule-of-thumb is that you should have about 1 content-full page for each team member.
 > Explain why the website you will create for your client isn't too small and isn't too big. Explain why you think it's the right size for this project.
 
@@ -111,7 +111,7 @@ Furthermore, for all of these pages, we strive to incorporate interactivity on a
 With the aformentioned plan, we will have 6 pages in total with 4 substantial pages (the home page, the "about us" page, the "community solution" page, the "gallery" page) and 2 less substantial pages (the "contact us" page and the "donate" page). We believe the scope of this project is adequately ambitious for a team of four people.
 
 
-## Client Goals (Milestone 1)
+## Client Goals
 > What kind of website do they want? What are their goals for the site?
 > There is no required number of goals. You need as many goals as necessary to reflect your client's desires.
 
@@ -126,7 +126,7 @@ It was clear from his answer to question 4 that he wants to portray the projects
 Lastly, it was clear from his answer to question 4 that Respect Musiyiwa also wants to be able to communicate with potential beneficiaries of his non-profit. After all, what is the point of all the work if the people who it will help do not know that you are a resource? This is why it is important to develop the site in such a way where there are resources where potential beneficiaries can understand how to get involved.
 
 
-## First Client Meeting Minutes/Notes (Milestone 1)
+## First Client Meeting Minutes/Notes
 > Include your notes/minutes from the client meeting.
 
 (Due to the unstable internet connection in Zimbabwe, we were unable to meet our client Respect during our first scheduled meeting time. As Respect suggested we use WhatsApp for asynchronous communication, we thus formed a WhatsApp group to communicate with him. At the time of submitting Milestone 1, we have not received a follow-up message from our client. Therefore, the following content is based on our conversation with Yue Li based on her understanding of the goals and needs of our client.)
@@ -165,7 +165,7 @@ It can open fast.
 We need a website that can help visitors to get all the information and online support they need.
 
 
-# Plan/Schedule (Milestone 1)
+# Plan/Schedule
 > Make a plan of when you will complete all parts of this assignment.
 > This plan is for your team. There is no required format. Format it so that it works for you!
 
@@ -175,15 +175,15 @@ Based on our personal schedule and the timeline for the group projects, our team
 ![Plan Page 2](plan2.png)
 
 
-# Site Design/Plan (Milestone 2)
+# Site Design/Plan
 
 **Make the case for your decisions using concepts from class, as well as other design principles, theories, examples, and cases from outside of class.**
 
 You can use bullet points and lists, or full paragraphs, or a combo, whichever is appropriate. The writing should be solid draft quality but doesn't have to be fancy.
 
-## Understanding Users (Milestone 2)
+## Understanding Users
 
-### Audience (Milestone 2)
+### Audience
 > Briefly explain your site's audience. Be specific and justify why this audience is a cohesive group with regard to your client's site. This audience should not be overly broad nor arbitrarily specific. It should be a cohesive group with similar _goals_.
 
 The primary audience of our websites are the potential collaborators and beneficiaries of CASL Trust. This audience is informed by the four interviews we conducted; potential collaborators and beneficiaries are the primary stakeholders that are mentioned by our interviewees.
@@ -191,7 +191,7 @@ The primary audience of our websites are the potential collaborators and benefic
 This audience is a cohesive group in that such an audience is future-oriented; both potential collaborators and beneficiaries are primarily interested in what they can do with CASL Trust can do in the future. The main goal of their visits to the website is to brainstorm and devise their proposals for future partnerships. To inform such an understanding of future opportunities they can build with CASL Trust, this audience is interested in the objectives of CASL trust, the past work done by CASL trust, the impact of CASL Trust's past work, and the people behind CASL trust.
 
 
-### User Interview Questions (Milestone 2)
+### User Interview Questions
 > Plan the user interview which you'll use to identify the goals of your site's audience.
 
 **User Interview Briefing & Consent:** Hi, I am a student at Cornell University. I'm currently taking a class on web design and for a project I am re-designing a web site for Respect Musiyiwa. I'm trying to learn more about the people that might use this site. May I ask you a few questions? It will take about 10-15 minutes. You are free to quit at any time.
@@ -216,7 +216,7 @@ For potential partners/funders
 **After the interview:** This was really helpful. Thank you so much for agreeing to speak with me today. Have a great day!
 
 
-### Interview Notes (Milestone 2)
+### Interview Notes
 > Interview at least 4 people from your audience. Take notes and include those notes here. Make sure to include a brief description of each interviewee.
 
 **Interviewee 1:**
@@ -401,7 +401,7 @@ Description: Rae is a senior at Cornell who took a gap year working at an NGOa t
 
 - I did that when I was doing research on other organizations that similarly work on the goal that my NGO is working toward. The most important piece of information I look for is their visions. I particularly look for how they articulate their visions and how the public perceives such visions.
 
-### Goals (Milestone 2)
+### Goals
 > Analyze your audience's goals from your notes above. List each goal below. There is no specific number of goals required for this, but you need enough to do the job (Hint: It's more than 1 and probably more than 2).
 
 Goal 1: Learn about the mission of CASL Trust
@@ -444,11 +444,11 @@ Goal 4: Learn about the people behind the organization - leadership, partners, e
 
 
 
-## Content Planning (Milestone 2)
+## Content Planning
 
 **Plan your site's content.**
 
-### Your Site's Planned Content (Milestone 2)
+### Your Site's Planned Content
 > List the content you plan to include your personal website. This should be a comprehensive list.
 
 CASL Trust's Mission - correspond to Goal 1
@@ -472,14 +472,14 @@ People behind the organization - correspond to Goal 4
 
 
 
-### Content Justification (Milestone 2)
+### Content Justification
 > Explain (about a paragraph) why this content is the right content for your site's audience and how its addressed their goals..
 
 This content is the right content for our site’s audience since it properly addresses our four user goals. The website contains four navigation menus—Home, About, Projects, and a Gallery page. The ‘About’ page corresponds with our first user goal which aims to make the CASL Trust mission clear and visible on the site. We also accomplish this by displaying the mission on the ‘Home’ page of the website. Moreover, the ‘Project’ page addresses our second user goal which displays the different projects that CASL Trust has completed. Each project will contain corresponding descriptions and images that give our audience a clear sense of how the organization has impacted their target community (which also addresses the third user goal). The ‘Gallery’ page exists to also address the third user goal by visually representing how CASL Trust has impacted their community. For the fourth user goal, we made sure to include images and descriptions of the people leading the organization + contact information in order for the target audience to learn more about the people they could potentially be partnering up with.
 
-## Information Architecture (Milestone 2)
+## Information Architecture
 
-### Content Organization (Milestone 2)
+### Content Organization
 > Document your iterations of card sorting here.
 > Include photographic evidence of each iteration of card sorting and description of your thought process for each iteration.
 
@@ -506,7 +506,7 @@ In this iteration, we merged the smaller groups in the previous iterations into 
 In the third iteration, we broke up the first group in the previous iteration into two smaller groups - one group includes the recent projects and the quotes from the leadership, and the other includes the mission, the leadership, and the people. This classifies the content into a `home` page and an `about` page.
 
 
-### Final Content Organization (Milestone 2)
+### Final Content Organization
 > Which iteration of card sorting will you use for your website?
 
 **Final Content Organization**
@@ -517,7 +517,7 @@ In the third iteration, we broke up the first group in the previous iteration in
 Based on the three round of iterations, we believe the final content organization is apt for helping our audience determines and devises plans for future partnerships and collaborations. With the page that includes the most recent updates and quotes from leadership, such information is effective in communicating (1) the recent emphasis and (2) the tone of CASL Trust to our audience. Meanwhile, the other three pages directly address our audience's potential concerns in different areas. If one is concerned with who they will be working with, they can check out the `vision and people` page; if one's concerned with the outcomes of their work, they can check out the `project`page; if one is concerned with the outreach and publicity effort of their past work, they can reference the `media` page. Overall, this approach to content organization is apt for supporting the goals of our audiences.
 
 
-### Navigation (Milestone 2)
+### Navigation
 > Please list the pages you will include in your personal website navigation.
 
 - Home page (index.html)
@@ -530,9 +530,9 @@ Based on the three round of iterations, we believe the final content organizatio
 The names of the webpages serve as a one-word summary of the content on the webpage, so that users can easily get an idea of what to expect before clicking on that page. For example, the “Projects” page shows that this webpage is about the projects of CASL Trust, and the “Gallery” page shows that the page consists on images and videos about the organization. In addition, we plan to put links on the “Home” Page, such as directing users to the “About” Page when they click on “Learn more about our mission and vision”. In this way, users can immediately navigate to pages that they're interested while browsing another page.
 
 
-## Design (Milestone 2)
+## Design
 
-### Visual Theme (Milestone 2)
+### Visual Theme
 > Discuss several (more than two) ideas about styling your site's theme. Explain why the theme ideas are appropriate for your target audiences.
 > Note the theme you selected for you site and why it's appropriate for the audience and their goals.
 
@@ -545,7 +545,7 @@ The names of the webpages serve as a one-word summary of the content on the webp
 Among the three ideas listed, we elected the second theme - `earthy but neutral`. We elected this theme given our audience's core value of making our world through resilience and grassroots effort. Therefore, the calmness and tranquility associated with the theme are well-suited in communicating how CASL Trust and the potential collaborators and beneficiaries are on the same page in regards to such a vision.
 
 
-### Interactivity Ideas (Milestone 2)
+### Interactivity Ideas
 > Brainstorm several ideas for your site's interactivity.
 > Provide a very brief summary how each idea improves the usability of the site for the site's audience.
 
@@ -568,7 +568,7 @@ Among the three ideas listed, we elected the second theme - `earthy but neutral`
 - Photo Gallery {Gallery} (interactivity)
 - Placing photos in a stack requires users to scroll down to see all images; a gallery allows users to view images without scrolling
 
-### Layout Exploration (Milestone 2)
+### Layout Exploration
 > Iterate on your site's design through sketching.
 > Sketch both the mobile and desktop versions of the site.
 > Here you are just exploring your layout ideas. You don't need to sketch every page.
@@ -615,7 +615,7 @@ In the first design, we put the gallery and the news next to each other. In this
 In the second design, we put the gallery and the news in a stack. Here, the images displayed become larger and users can view the images more clearly.
 ![gallery-desktop-iteration-2](/design/images/sketches/gallery-desktop-iteration-2.jpg)
 
-### Final Interactivity Design (Milestone 2)
+### Final Interactivity Design
 > Explain and/or provide annotated sketches of the interactivity you will implement for your site.
 > Explain how the interactivity improves the usability of the site and helps the site's audiences meet their goals.
 
@@ -644,7 +644,7 @@ For the gallery page, we designed a gallery to highlight the media appearances o
 ![gallery-final](/design/images/sketches/gallery-final.jpg)
 
 
-### Final Design (Milestone 2)
+### Final Design
 > Include the final sketches for **each** of your site's pages.
 > The sketches must include enough detail that another 1300 student could implement them.
 > Provide a explanation for each sketch.
@@ -681,13 +681,13 @@ For both pages, we designed a gallery for the photos of CASL Trust. We decided t
 
 ![gallery-final](/design/images/sketches/gallery-final.jpg)
 
-### Design Rationale (Milestone 2)
+### Design Rationale
 > Explain why your design is appropriate for your audience. Specially, why does your content organization, navigation, and site design/layout meet the goals of your users? How did you employ design patterns to improve the familiarity of the site for your audience?
 
 Our final design is appropriate for our target audience since the content is organized based on each page relating to one another. We chose a grid-like format (and at times asymmetrical layout) for the pages on our site since we wanted to group related information and overall improve the readability of the website. Some of the related information included the mission on the homepage and the quote from Respect, the founder of the organization, so we decided to grid those side by side. Moreover, we wanted to implement a carousel on the homepage in order to set the tone for the website by showcasing the impact that CASL Trust has had on their target community. Our website is meant to be simple, but also include colors like brown and green to represent the agricultural aspect of the organization. We wanted to foster a sense of peace and comfort with both the colors we chose, the layout, the shapes, text, and use of white space.
 
 
-## Interactivity Plan (Milestone 2)
+## Interactivity Plan
 > Now that you've designed your interactivity for your site, you need to plan how you will implement it.
 > Describe how you will implement the interactivity. This should be a complete plan that another 1300 student could use to implement the interactivity.
 > You should list the elements, any CSS classes, events, pseudocode, and the initial state.
@@ -970,7 +970,7 @@ when #ag-button6 is clicked:
 
 
 
-## Client Feedback & Minutes (Milestone 2)
+## Client Feedback & Minutes
 > You should meet with your client again to obtain feedback on your design.
 > Provide a summary of the client's feedback and your meeting's minutes.
 
@@ -979,10 +979,9 @@ We had a meeting scheduled with both Respect (our client) and Yue (our "advisor"
 ![Client Design Feedback](/design/IMG_1982.PNG)
 
 
+# Evaluation
 
-# Evaluation (Final Submission)
-
-## Finished Desktop & Mobile Website (Final Submission)
+## Finished Desktop & Mobile Website
 > Include screenshots of both the desktop and mobile version of your site that you will be using for user testing. (We need to see the "before" testing version of your site.)
 > Use the FireFox screenshot feature to take screenshots of the entire page.
 
@@ -1058,11 +1057,11 @@ We had a meeting scheduled with both Respect (our client) and Yue (our "advisor"
 
 
 
-## User Testing (Final Submission)
+## User Testing
 
 **Conduct user testing with a minimum of 4 participants.**
 
-### User Testing Tasks (Final Submission)
+### User Testing Tasks
 > Plan out your user testing tasks before doing your user testing. These must be actual user testing tasks. **Tasks are not questions!**
 
 1. Goal 1 (Mission) - Find the mission and vision of CASL Trust.
@@ -1076,7 +1075,7 @@ We had a meeting scheduled with both Respect (our client) and Yue (our "advisor"
 5. Goal 4 (People) - Find the name of the Founder Coordinator of CASL Trust. How can you reach CASL Trust online?
 
 
-### User 1 - Testing Notes (Final Submission)
+### User 1 - Testing Notes
 > When conducting user testing, you should take notes during the test. Place your notes here.
 
 1. nav bar, click on “about”, found mission on top of the page, and the vision right down the mission
@@ -1085,7 +1084,7 @@ We had a meeting scheduled with both Respect (our client) and Yue (our "advisor"
 4. nav bar, click on "project" section, find the page for Tree... Project, but the information was about IT... project, found information about the Tree... project under the "how" section for IT... project (need to correct the error!)
 5. about section, go to our people section, find the founder, scroll down the page, find the WhatsApp info in the "contact us" section
 
-### User 1 (Final Submission)
+### User 1
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
@@ -1099,7 +1098,7 @@ Jessica is actively involved in extracurricular activities that sometimes requir
 Yes, Jessica belongs to the audience of our site. Jessica can be a potential partner of our website since the organization she's in has connection with NGOs.
 
 
-### User 1 Results (Final Submission)
+### User 1 Results
 > Report the results of your user's test. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
 
 Task: Find the mission and vision of CASL Trust.
@@ -1173,7 +1172,7 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
     - /
 
 
-### User 2 - Testing Notes (Final Submission)
+### User 2 - Testing Notes
 > When conducting user testing, you should take notes during the test. Place your notes here.
 
 1. scroll down home page, find 'mission', click on 'learn our projects', navigate to about page, found vision
@@ -1182,7 +1181,7 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
 4. click on 'tree...', find the info under 'how' section
 5. click on about page, scroll down, found info, found whatsapp contact info
 
-### User 2 (Final Submission)
+### User 2
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
@@ -1195,7 +1194,7 @@ Cindy has done online research on Ithaca local organizations.
 
 Cindy does not completely belong to the audience of the site since she has not visited NGO websites often, however she has the experience of getting to know an organization through their website, which makes her a potential audience of the website.
 
-### User 2 Results (Final Submission)
+### User 2 Results
 > Report the results of your user's evaluation. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
 
 Task: Find the mission and vision of CASL Trust.
@@ -1269,7 +1268,7 @@ Task: Find the name of the Founder Coordinator of CASL Trust. How can you reach 
     - /
 
 
-### User 3 - Testing Notes (Final Submission)
+### User 3 - Testing Notes
 
 Task 1:
 - He is on the homepage and he scrolls down and finds the mission on the left hand side of the page
@@ -1311,7 +1310,7 @@ Task 5:
 - Usually, he thinks that part would be on the bottom of the homepage, and it wasn’t difficult to locate the Contacts but it was in an unusual place to him  
 
 
-### User 3 (Final Submission)
+### User 3
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
@@ -1322,7 +1321,7 @@ My user's name is Cesar Cisneros. He is from Maryland and he is an Information S
 
 The user somewhat fits into the audience since he has experience with a Nonprofit organization. Although he does not directly fit into the user audience of potential collaborators and beneficiaries, I think he offers a unique perspective on how information on the website could be conveyed to that audience.
 
-### User 3 Results (Final Submission)
+### User 3 Results
 > Report the results of your user's evaluation. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
 
 Task 1: Find the mission and vision of CASL Trust.
@@ -1395,7 +1394,7 @@ Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reac
 - **Additional Notes**
     - N/A
 
-### User 4 - Testing Notes (Final Submission)
+### User 4 - Testing Notes
 > When conducting user testing, you should take notes during the test. Place your notes here.
 
 Task 1:
@@ -1444,7 +1443,7 @@ Task 5:
 - found the contact information
 
 
-### User 4 (Final Submission)
+### User 4
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
@@ -1458,7 +1457,7 @@ My user is Zoya. She was born in India and raised in Mombasa, Kenya. She graduat
 Yes, she represents a potential collaborator of CASL Trust.
 
 
-### User 4 Results (Final Submission)
+### User 4 Results
 > Report the results of your user's evaluation. You should explain **what the user did**, describe the user's **reaction/feedback** to the design, **reflect on the user's performance**, determine what **re-design choices** you will make **for EACH task**. You can also add any additional comments.
 
 Task 1: Find the mission and vision of CASL Trust.
@@ -1532,7 +1531,7 @@ Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reac
     - N/A
 
 
-## Changes Based on User Testing (Final Submission)
+## Changes Based on User Testing
 > What changes did you make to your design based on user testing?
 
 1. Replace the vertical images in the two galleries with horizontal ones to make them the same size.
@@ -1542,7 +1541,7 @@ Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reac
 5. Transform the "tabs" on the mobile version of the "project" page into "accordions" so that the content for each project is readily displayed under the button for each project.
 6. Fixed layout and added white space to the About Page in order to improve readibility.
 
-## Final Notes to the Graders (Final Submission)
+## Final Notes to the Graders
 > 1. Give us three specific strengths of your site that sets it apart from the previous website of the client (if applicable) and/or from other websites. Think of this as your chance to argue for the things you did really well.
 
 1. Our website has a page solely dedicated to displaying projects that CASL Trust has been involved in. This is essential for our target audience of Beneficiaries and potential collaborators who are interested in the work that CASL Trust has done. Moreover, we incorporated interactivity on the Project page that allows the user to focus their attention on each individual project and the purpose and impact of that specific project.
