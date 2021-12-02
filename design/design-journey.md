@@ -1540,17 +1540,23 @@ Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reac
 3. Increase the font size of the figure captions in the two galleries.
 4. Add a note on the "home" page to indicate that the full mission statement is on the "about" page.
 5. Transform the "tabs" on the mobile version of the "project" page into "accordions" so that the content for each project is readily displayed under the button for each project.
-6. Fixed layout and added white space to the About Page in order to improve readibility. 
+6. Fixed layout and added white space to the About Page in order to improve readibility.
+
 
 ## Final Notes to the Graders (Final Submission)
 > 1. Give us three specific strengths of your site that sets it apart from the previous website of the client (if applicable) and/or from other websites. Think of this as your chance to argue for the things you did really well.
 
-TODO
+- The theme of our website is informed by our user interviews. These interviews help us ground our design decisions in the thoughts and values of the intended audience. For instance, we elected the use of green and brown to connote the grassroots nature of CASL trust based on how the users feel about the objectives of the organization. For all of our pages, we adhere to the same color scheme and design patterns to ensure consistency across the pages.
+- In addition, our website has a more reasonable information architecture that makes it easier for users to navigate around the website and find information more quickly. Our website has a page solely dedicated to displaying projects that CASL Trust has been involved in. This is essential for our target audience of Beneficiaries and potential collaborators who are interested in the work that CASL Trust has done.
+- Moreover, we incorporated interactivity on the Project page that allows the user to focus their attention on each individual project and the purpose and impact of that specific project. This page also fulfills our user goal of showcasing specific projects that CASL Trust has completed.
 
 > 2. Tell us what you, as a team, learned while working on this project.
 
-TODO
+- Plan ahead and stick to internal deadlines: At the very beginning of the project, we set up a schedule for the tasks we need to accomplish throughout the project. We broke down the three milestones into micro-milestones and set internal deadlines. During the process, we did our best to adhere to the initial schedule. Planning ahead and sticking to internal deadlines helped our group complete the project in a steady and efficient way.
+- Communicate with team members. Effective communication is key to ensure that all team members are on the same page about the progress and expectations for our project. We learned that it’s important to document all the decisions we made and the reasoning behind them for further discussions. This is really crucial to ensuring the consistency of our project.
+- Git workflow: Our team’s previous experience with Git ranged from no experience at all to some basic experience with it. However, none of us had worked as extensively with it as this project required. As can probably be seen by our history, we have quite a lot of commits. We used the tool extensively. This was a learning process as we sometimes encountered conflicts when pushing, but as a team we always managed to resolve them (even when working remotely). We all learned a lot about this as a tool and all came to appreciate how useful it is. There were a few times when we looked back at earlier commits to reference previous code/design. At one stage we were a little worried about one particular merge conflict that we didn’t seem to be able to solve. However, we ended up unstaging those particular changes, and finally we could fetch and pull to resolve the conflict. This was a great learning experience.
+- Working/communicating with a real client: We built a website for a client from scratch and learned to make design choices that fit the needs of our clients’ audience. We were able to focus solely on developing the html, css, and javascript of the website since we were already given the content from our client. We maintained communication with our client to ensure that they were aware of design choices and involved in the website design.
 
 > 3. Tell us anything else you need us to know for when we're looking at the project.
 
-TODO
+The challenge of communicating with the client. Due to the network connection issues on our client’s side, it was a challenge for us to communicate with our client and get responses in time. We were worried at first; however, throughout the entire project, we worked out ways to communicate with our client, such as texting over a group chat and  recording design explanations. We learned that NGOs in developing countries often struggle to foster partnership with external collaborators due to unstable internet connection. We now have a better understanding of the challenges that such organizations face and ways to overcome such barriers of the digital divide.
