@@ -102,13 +102,11 @@ Below are the screenshots from the current website:
 > Your project should be ambitious, but not too large. A good rule-of-thumb is that you should have about 1 content-full page for each team member.
 > Explain why the website you will create for your client isn't too small and isn't too big. Explain why you think it's the right size for this project.
 
-Based on our conversation with the client, we have concluded that we should keep all 5 of the existing pages on the current website. These include the home page, the "about us" page, the "community solution" page, the "gallery" page, and the "contact us" page. The first four pages listed should include substantial content, while the last page ("contact us") will be less substantial in terms of scope.
+We decided to implement four full web pages for our client’s website which includes the “home” page, “about” page, “projects” page, and “gallery” page.
 
-In addition, we also decided that we should go ahead and implement a separate page for "donate." While there's a "donate" button on the current website, the button only leads back to the homepage. We believe such information should be re-organized as a separate page.
+We decided to merge the “about” page and “contact us” page on the original website, and change the “community solution” page to the “projects” page dedicated to introducing the projects of CASL Trust. The “gallery” page would be a page to display all the photos of CASL Trust events and related frontline news.
 
-Furthermore, for all of these pages, we strive to incorporate interactivity on all pages to better enhance the user experience.
-
-With the aformentioned plan, we will have 6 pages in total with 4 substantial pages (the home page, the "about us" page, the "community solution" page, the "gallery" page) and 2 less substantial pages (the "contact us" page and the "donate" page). We believe the scope of this project is adequately ambitious for a team of four people.
+Furthermore, for all of four pages, we strive to incorporate interactivity on all pages to better enhance the user experience.
 
 
 ## Client Goals
@@ -1544,12 +1542,17 @@ Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reac
 ## Final Notes to the Graders
 > 1. Give us three specific strengths of your site that sets it apart from the previous website of the client (if applicable) and/or from other websites. Think of this as your chance to argue for the things you did really well.
 
-1. Our website has a page solely dedicated to displaying projects that CASL Trust has been involved in. This is essential for our target audience of Beneficiaries and potential collaborators who are interested in the work that CASL Trust has done. Moreover, we incorporated interactivity on the Project page that allows the user to focus their attention on each individual project and the purpose and impact of that specific project.
+- The theme of our website is informed by our user interviews. These interviews help us ground our design decisions in the thoughts and values of the intended audience. For instance, we elected the use of green and brown to connote the grassroots nature of CASL trust based on how the users feel about the objectives of the organization. For all of our pages, we adhere to the same color scheme and design patterns to ensure consistency across the pages.
+- In addition, our website has a more reasonable information architecture that makes it easier for users to navigate around the website and find information more quickly. Our website has a page solely dedicated to displaying projects that CASL Trust has been involved in. This is essential for our target audience of Beneficiaries and potential collaborators who are interested in the work that CASL Trust has done.
+- Moreover, we incorporated interactivity on the Project page that allows the user to focus their attention on each individual project and the purpose and impact of that specific project. This page also fulfills our user goal of showcasing specific projects that CASL Trust has completed.
 
 > 2. Tell us what you, as a team, learned while working on this project.
 
-TODO
+- Plan ahead and stick to internal deadlines: At the very beginning of the project, we set up a schedule for the tasks we need to accomplish throughout the project. We broke down the three milestones into micro-milestones and set internal deadlines. During the process, we did our best to adhere to the initial schedule. Planning ahead and sticking to internal deadlines helped our group complete the project in a steady and efficient way.
+- Communicate with team members. Effective communication is key to ensure that all team members are on the same page about the progress and expectations for our project. We learned that it’s important to document all the decisions we made and the reasoning behind them for further discussions. This is really crucial to ensuring the consistency of our project.
+- Git workflow: Our team’s previous experience with Git ranged from no experience at all to some basic experience with it. However, none of us had worked as extensively with it as this project required. As can probably be seen by our history, we have quite a lot of commits. We used the tool extensively. This was a learning process as we sometimes encountered conflicts when pushing, but as a team we always managed to resolve them (even when working remotely). We all learned a lot about this as a tool and all came to appreciate how useful it is. There were a few times when we looked back at earlier commits to reference previous code/design. At one stage we were a little worried about one particular merge conflict that we didn’t seem to be able to solve. However, we ended up unstaging those particular changes, and finally we could fetch and pull to resolve the conflict. This was a great learning experience.
+- Working/communicating with a real client: We built a website for a client from scratch and learned to make design choices that fit the needs of our clients’ audience. We were able to focus solely on developing the html, css, and javascript of the website since we were already given the content from our client. We maintained communication with our client to ensure that they were aware of design choices and involved in the website design.
 
 > 3. Tell us anything else you need us to know for when we're looking at the project.
 
-TODO
+The challenge of communicating with the client. Due to the network connection issues on our client’s side, it was a challenge for us to communicate with our client and get responses in time. We were worried at first; however, throughout the entire project, we worked out ways to communicate with our client, such as texting over a group chat and  recording design explanations. We learned that NGOs in developing countries often struggle to foster partnership with external collaborators due to unstable internet connection. We now have a better understanding of the challenges that such organizations face and ways to overcome such barriers of the digital divide.
