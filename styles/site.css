@@ -673,31 +673,7 @@ button:hover {
   }
 }
 
-
-@media (max-width:800px min-width: 600px){
-  #project-desktop{
-    display: block;
-    }
-  #project-mobile{
-    display: none;
-    }
-  .tab{
-    flex-direction: column;
-  }
-  .box{
-    flex-direction: column;
-  }
-  .tab-design{
-    padding: 0px;
-    display: flex;
-    flex-direction: row;
-  }
-  .project-column{
-    padding: 0px;
-  }
-}
-
-@media (max-width: 600px){
+@media (max-width: 800px){
   #project-desktop{
     display: none;
     }
