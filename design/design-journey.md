@@ -1540,12 +1540,12 @@ Task 5: Find the name of the Founder Coordinator of CASL Trust. How can you reac
 3. Increase the font size of the figure captions in the two galleries.
 4. Add a note on the "home" page to indicate that the full mission statement is on the "about" page.
 5. Transform the "tabs" on the mobile version of the "project" page into "accordions" so that the content for each project is readily displayed under the button for each project.
-6. Fixed layout and added white space to the About Page in order to improve readibility. 
+6. Fixed layout and added white space to the About Page in order to improve readibility.
 
 ## Final Notes to the Graders (Final Submission)
 > 1. Give us three specific strengths of your site that sets it apart from the previous website of the client (if applicable) and/or from other websites. Think of this as your chance to argue for the things you did really well.
 
-TODO
+1. Our website has a page solely dedicated to displaying projects that CASL Trust has been involved in. This is essential for our target audience of Beneficiaries and potential collaborators who are interested in the work that CASL Trust has done. Moreover, we incorporated interactivity on the Project page that allows the user to focus their attention on each individual project and the purpose and impact of that specific project.
 
 > 2. Tell us what you, as a team, learned while working on this project.
 
