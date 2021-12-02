@@ -450,8 +450,9 @@ button:hover {
     margin: 10px 20px 10px 20px;
 }
 
-.cite {
+cite {
     font-size: 11pt;
+    text-align: center;
 }
 
 @media (min-width:800px){
@@ -685,7 +686,7 @@ button:hover {
   }
   .project-tab {
     display: inline;
-    margin: auto;s
+    margin: auto;
     text-align: left;
   }
 
