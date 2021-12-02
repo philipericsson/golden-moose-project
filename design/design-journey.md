@@ -102,13 +102,11 @@ Below are the screenshots from the current website:
 > Your project should be ambitious, but not too large. A good rule-of-thumb is that you should have about 1 content-full page for each team member.
 > Explain why the website you will create for your client isn't too small and isn't too big. Explain why you think it's the right size for this project.
 
-Based on our conversation with the client, we have concluded that we should keep all 5 of the existing pages on the current website. These include the home page, the "about us" page, the "community solution" page, the "gallery" page, and the "contact us" page. The first four pages listed should include substantial content, while the last page ("contact us") will be less substantial in terms of scope.
+We decided to implement four full web pages for our client’s website which includes the “home” page, “about” page, “projects” page, and “gallery” page.
 
-In addition, we also decided that we should go ahead and implement a separate page for "donate." While there's a "donate" button on the current website, the button only leads back to the homepage. We believe such information should be re-organized as a separate page.
+We decided to merge the “about” page and “contact us” page on the original website, and change the “community solution” page to the “projects” page dedicated to introducing the projects of CASL Trust. The “gallery” page would be a page to display all the photos of CASL Trust events and related frontline news.
 
-Furthermore, for all of these pages, we strive to incorporate interactivity on all pages to better enhance the user experience.
-
-With the aformentioned plan, we will have 6 pages in total with 4 substantial pages (the home page, the "about us" page, the "community solution" page, the "gallery" page) and 2 less substantial pages (the "contact us" page and the "donate" page). We believe the scope of this project is adequately ambitious for a team of four people.
+Furthermore, for all of four pages, we strive to incorporate interactivity on all pages to better enhance the user experience.
 
 
 ## Client Goals (Milestone 1)
